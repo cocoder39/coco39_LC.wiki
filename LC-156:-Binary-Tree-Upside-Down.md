@@ -9,20 +9,15 @@ TreeNode* upsideDownBinaryTree(TreeNode* root) {
             return nullptr;
         if (! root->left) //left most node
             return root;
-        
-        TreeNode* cur = root;
-        TreeNode* cur_left = root->left;
-        TreeNode* cur_right = root->right;
+
         TreeNode* top = upsideDownBinaryTree(root->left); //return the root of upsideDownBinaryTree
         
-        cur->left = nullptr;
-        cur->right = nullptr;
-        cur_left->left = cur_right;
-        cur_left->right = cur;
-        
+        root->left->left = root->right;
+        root->left->right = root;
+        root->left = nullptr;
+        root->right = nullptr;
         return top;
     }
 ````
 * Recursive function should return the root of the final `upsideDownBinaryTree` instead of the `upsideDownBinaryTree` of current left sub tree. The final root should be the left most leave node. 
-* Back up current `root` (`cur`), `root->left` (`cur_left`) and `root->right` (`cur_right`) since the `cur_left`'s left sub tree and right sub tree would be override by recursion.  
-* Clean up `cur`'s both children.
+* Clean up current `root`'s both children.
