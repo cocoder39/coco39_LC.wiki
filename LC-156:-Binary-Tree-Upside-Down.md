@@ -20,4 +20,4 @@ TreeNode* upsideDownBinaryTree(TreeNode* root) {
     }
 ````
 * Recursive function should return the root of the final `upsideDownBinaryTree` instead of the `upsideDownBinaryTree` of current left sub tree. The final root should be the left most leave node. 
-* Clean up current `root`'s both children.
+* Clean up current `root`'s both children links at the end.
