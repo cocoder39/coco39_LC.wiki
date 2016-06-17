@@ -1,6 +1,6 @@
 [https://leetcode.com/problems/unique-binary-search-trees/](LC96: Unique Binary Search Tree)
 
-Consider **DP** when you face a "**how many**" problem. 
+Consider **DP** when facing a "**how many**" problem. 
 Suppose G(n) is the number of unique BST, F(i, n) is the number of unique BST selecting i as the root.
 Thus G(n) = F(1, n) + F(2, n) + ... + F(n, n) where G(0) = 0, G(1) = 1.
 
