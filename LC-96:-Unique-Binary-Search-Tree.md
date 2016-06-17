@@ -1,4 +1,4 @@
-[https://leetcode.com/problems/unique-binary-search-trees/](Unique BST)
+[LC 96: Unique Binary Search Tree](https://leetcode.com/problems/unique-binary-search-trees/)
 
 Consider **DP** when facing a "**how many**" problem. 
 Suppose G(n) is the number of unique BST, F(i, n) is the number of unique BST selecting i as the root.
