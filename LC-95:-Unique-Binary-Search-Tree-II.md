@@ -1,6 +1,6 @@
 [LC 95: Unique Binary Search Tree II](https://leetcode.com/problems/unique-binary-search-trees-ii/)
 
-Main idea is same as [unique bst i](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) , here we divide and conquer by taking advantage of Tree structure.
+Main idea is same as [unique bst i](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) , here we divide and conquer the problem by taking advantage of Tree structure.
 
 ````
 class Solution {
