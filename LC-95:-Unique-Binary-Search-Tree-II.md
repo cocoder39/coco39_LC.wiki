@@ -39,3 +39,5 @@ private:
     }
 };
 ````
+
+One point is that the `helper()` function can either return `vector<TreeNode*>` or pass `vector<TreeNode*>` as an argument, return `TreeNode*` makes it complicated. Given left and right bounds, a bunch of unique BSTs will be generated rather than only one BST 
