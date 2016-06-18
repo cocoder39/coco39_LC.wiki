@@ -1,3 +1,4 @@
+Tree
 * [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
 
 > * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M)
