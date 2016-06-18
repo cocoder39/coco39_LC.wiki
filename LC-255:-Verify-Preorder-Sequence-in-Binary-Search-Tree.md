@@ -25,3 +25,20 @@ bool verifyPreorder(vector<int>& preorder) {
 * Once current element is greater than the top element of stack, current element (RIGHT) is guaranteed to be the root of the right sub tree of a previous element (PARENT). 
 * Pop PARENT and elements in its left sub tree out from stack. Update min bound with PARENT.  
 * Discarding PARENT and its left sub tree can be viewed as replacing PARENT and its left sub tree with its right sub tree
+
+Method 2: use input vector to mimic stack, T = O(N) and S = O(1)
+```
+bool verifyPreorder(vector<int>& preorder) {
+        int min = INT_MIN;
+        int i = -1;
+        for (auto num : preorder) {
+            if (num < min)
+                return false;
+            while (i >= 0 && num > preorder[i]) {
+                min = preorder[i--];
+            }
+            preorder[++i] = num;
+        }
+        return true;
+}
+```
