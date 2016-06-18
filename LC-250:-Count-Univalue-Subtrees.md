@@ -30,3 +30,16 @@ private:
     int cnt = 0;
 };
 ````
+
+Pay attentation to the difference between 
+```
+int left = isUnival(root->left);
+        int right = isUnival(root->right);
+        if (left && right) {
+        }
+```
+and 
+```
+if (isUnival(root->left) && isUnival(root->right)) {
+}
+```
