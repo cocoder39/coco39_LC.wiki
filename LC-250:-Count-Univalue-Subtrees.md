@@ -34,8 +34,8 @@ private:
 Pay attentation to the difference between 
 ```
 int left = isUnival(root->left);
-        int right = isUnival(root->right);
-        if (left && right) {
+int right = isUnival(root->right);
+if (left && right) {
         }
 ```
 and 
