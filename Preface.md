@@ -6,6 +6,7 @@ Binary Tree
 BST
 * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M) [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
 * [verify preorder bst](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-255:-Verify-Preorder-Sequence-in-Binary-Search-Tree) (H)
+* [closest bst value](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-270:-Closest-Binary-Search-Tree-Value) (E)
 
 DP
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
