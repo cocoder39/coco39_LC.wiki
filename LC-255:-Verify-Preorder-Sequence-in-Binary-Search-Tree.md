@@ -22,7 +22,7 @@ bool verifyPreorder(vector<int>& preorder) {
 }
 ```
 
-* Traversal the vector and maintain a descending order stack. 
+* Traversal the vector and maintain a descending order stack. Such a stack can be viewed as pushing left most child of each level into stack. 
 * Once current element is greater than the top element of stack, current element (RIGHT) is guaranteed to be the root of the right sub tree of a previous element (PARENT). 
 * Pop PARENT and elements in its left sub tree out from stack. Update min bound with PARENT.  
 * Discarding PARENT and its left sub tree is equal to replacing PARENT and its left sub tree with its right sub tree
