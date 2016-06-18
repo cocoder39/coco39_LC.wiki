@@ -1,12 +1,27 @@
 [LC 255: Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/)
 
-[a good reference](https://segmentfault.com/a/1190000003874375)
+[a good reference with follow up](https://segmentfault.com/a/1190000003874375)
 
-Method 1: 
+Method 1: using stack, T = O(N), S = O(N) where N is the size of input vector
+Take a look at preorder bst [link]. 
+```
+bool verifyPreorder(vector<int>& preorder) {
+        stack<int> s;
+        int min = INT_MIN;
+        
+        for (auto num : preorder) {
+            if (num < min)
+                return false;
+            while (! s.empty() && num > s.top()) {
+                min = s.top();
+                s.pop();
+            }
+            s.push(num);
+        }
+        return true;
+}
+```
 
-1. if there exists only one element in sub array, return true.
-2. if there exists more than one elements in sub array: 
-
-   > * traversal to the end of sub array or
-   > * traversal to the element which is greater than current root val. It is the partition index of left sub tree and right sub tree. if there is element in right sub tree that is less than root, return false;
-
+* Traversal the vector and maintain a descending order stack. 
+* Once current element is greater than the top element of stack, current element (RIGHT) is guaranteed to be the root of the right sub tree of a previous element (PARENT). 
+* Pop PARENT and elements in its left sub tree out from stack. Update min bound with PARENT.  
