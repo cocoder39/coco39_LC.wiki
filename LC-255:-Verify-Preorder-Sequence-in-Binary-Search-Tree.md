@@ -1,5 +1,7 @@
 [LC 255: Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/)
 
+[a good reference](https://segmentfault.com/a/1190000003874375)
+
 Method 1: 
 
 1. if there exists only one element in sub array, return true.
