@@ -4,5 +4,5 @@ Binary Tree
 * [uniVal subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-250:-Count-Univalue-Subtrees) (M)
 
 BST
-> * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M)
-> * [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
+* [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M) [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
+* [verify preorder bst](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-255:-Verify-Preorder-Sequence-in-Binary-Search-Tree)
