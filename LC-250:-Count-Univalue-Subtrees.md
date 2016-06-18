@@ -18,8 +18,8 @@ private:
             return true;
         }
         
-        int left = isUnival(root->left);
-        int right = isUnival(root->right);
+        bool left = isUnival(root->left);
+        bool right = isUnival(root->right);
         if (left && right) {
             if((! root->left || root->val == root->left->val) && (! root->right || root->val == root->right->val)) {    
                 cnt++;
@@ -35,8 +35,8 @@ private:
 
 Pay attentation to the difference between 
 ```
-int left = isUnival(root->left);
-int right = isUnival(root->right);
+bool left = isUnival(root->left);
+bool right = isUnival(root->right);
 if (left && right) {
         }
 ```
