@@ -19,4 +19,4 @@ two pointers
 * [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
 
 sort
-* [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E)
+* [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E) [wiggle sort ii](https://github.com/PuChen0211/Leetcode-Note/wiki/324.-Wiggle-Sort-II) (H)
