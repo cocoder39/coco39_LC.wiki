@@ -21,4 +21,4 @@ two pointers
 sort
 * [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E) [wiggle sort ii](https://github.com/PuChen0211/Leetcode-Note/wiki/324.-Wiggle-Sort-II) (H)
 
-* [meeting room](https://github.com/PuChen0211/Leetcode-Note/wiki/252.-Meeting-Rooms) (E)
+* [meeting room](https://github.com/PuChen0211/Leetcode-Note/wiki/252.-Meeting-Rooms) (E) [meeting room ii](https://github.com/PuChen0211/Leetcode-Note/wiki/253.-Meeting-Rooms-II) (M)
