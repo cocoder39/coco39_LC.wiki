@@ -16,4 +16,4 @@ math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
 
 two pointers
-* [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E)
+* [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
