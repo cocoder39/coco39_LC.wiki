@@ -2,10 +2,10 @@
 class UnionFind {
 public:
 	UnionFind (const int N) { 
-	        for (int i = 0; i < N; i++)
-		        id.push_back(i);
-		        sz.push_back(1);
-	        }
+	    for (int i = 0; i < N; i++)
+		    id.push_back(i);
+		    sz.push_back(1);
+	    }
 		
 		bool connected (const int p, const int q) { 
 			return root(p) == root(q);
