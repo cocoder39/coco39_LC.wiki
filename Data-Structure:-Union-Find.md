@@ -2,27 +2,27 @@
 class UnionFind {
 public:
 	UnionFind (const int N) { 
-	    for(int i=0; i<N; i++)
-		    id.push_back(i);
-			sz.push_back(1);
-		}
+	        for (int i = 0; i < N; i++)
+		        id.push_back(i);
+		        sz.push_back(1);
+	        }
 		
 		bool connected (const int p, const int q) { 
-			return root(p)==root(q);
+			return root(p) == root(q);
 		}
 		
 		void union_ (const int p, const int q) { 
-			int i=root(p);
-			int j=root(q);
-			if(i==j)	return;
+			int i = root(p);
+			int j = root(q);
+			if(i == j)	return;
 			
-			if (sz[i]<sz[j]) {
-				id[i]=j;
-				sz[j]+=sz[i];
+			if (sz[i] < sz[j]) {
+				id[i] = j;
+				sz[j] += sz[i];
 			}
 			else{
-				id[j]=i;
-				sz[i]+=sz[j];
+				id[j] = i;
+				sz[i] += sz[j];
 			}
 		}
 private:
