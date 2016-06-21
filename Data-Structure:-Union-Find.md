@@ -28,13 +28,13 @@ public:
 private:
     vector<int>	id;
 	vector<int> sz;
-	int root(int i) { 
+	int root (int i) { 
         //lg* N ~= O(1), number of times take lg N to 1. less than 5 in real world 
 		while (i != id[i]) { 	
             //make every other node in path points to its grandparent
             //flat the tree during finding root
-			id[i]=id[id[i]]; 
-			i=id[i];
+			id[i] = id[id[i]]; 
+			i = id[i];
 		}	
 		return i;
 	}
