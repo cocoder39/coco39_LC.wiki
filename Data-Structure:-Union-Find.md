@@ -30,7 +30,7 @@ private:
 	vector<int> sz;
 	int root (int i) { 
         //lg* N ~= O(1), number of times take lg N to 1. less than 5 in real world 
-		while (i != id[i]) { 	
+		while (i != id[i]) { // i == id[i] iff i is a root	 
             //make every other node in path points to its grandparent
             //flat the tree during finding root
 			id[i] = id[id[i]]; 
