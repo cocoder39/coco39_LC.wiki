@@ -1,5 +1,5 @@
 graph
-* [dfs reconstruct Itinerary](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary)
+* [dfs reconstruct Itinerary](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
 
 Binary Tree
 * [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
