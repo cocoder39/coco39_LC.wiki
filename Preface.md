@@ -4,6 +4,7 @@ graph
 
 dfs
 * [remove invalid parentheses backtracking](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
+* [longest increasing path dp](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
 
 union find
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
