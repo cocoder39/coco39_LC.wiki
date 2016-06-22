@@ -19,6 +19,9 @@ graph
 * [reconstruct itinerary dfs edges](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
 * [minimum height tree bfs topo ](https://github.com/PuChen0211/Leetcode-Note/wiki/310.-Minimum-Height-Trees) (M)
 
+dfs
+* [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E)
+
 sort
 * [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E) [wiggle sort ii](https://github.com/PuChen0211/Leetcode-Note/wiki/324.-Wiggle-Sort-II) (H)
 
