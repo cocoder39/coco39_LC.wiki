@@ -2,6 +2,7 @@
 
 Main idea is same as [unique bst i](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) , here we divide and conquer the problem by taking advantage of Tree structure.
 
+Supposing the time complexity of building a bst with n nodes is T(n), then T(n) = sum(T(i)*T(n - 1- i)) where 0 <= i <= n, which is exactly the recursive formula of [catalan number](https://en.wikipedia.org/wiki/Catalan_number). Thus T(n) = O(Catalan(n)). 
 ````
 class Solution {
 public:
