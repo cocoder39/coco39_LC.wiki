@@ -2,6 +2,9 @@ graph
 * [reconstruct itinerary dfs edges](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
 * [minimum height tree bfs topo ](https://github.com/PuChen0211/Leetcode-Note/wiki/310.-Minimum-Height-Trees) (M)
 
+dfs
+* [valid parentheses backtracking](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
+
 union find
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
 * [island ii](https://github.com/PuChen0211/Leetcode-Note/wiki/305.-Number-of-Islands-II) (M)
