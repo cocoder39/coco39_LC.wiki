@@ -1,16 +1,3 @@
-graph
-* [reconstruct itinerary dfs edges](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
-* [minimum height tree bfs topo ](https://github.com/PuChen0211/Leetcode-Note/wiki/310.-Minimum-Height-Trees) (M)
-
-backtracking
-* [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
-
-union find
-* [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
-* [island ii](https://github.com/PuChen0211/Leetcode-Note/wiki/305.-Number-of-Islands-II) (M)
-* [graph valid tree](https://github.com/PuChen0211/Leetcode-Note/wiki/261.-Graph-Valid-Tree) (E)
-* [Number of Connected Components in an Undirected Graph](https://github.com/PuChen0211/Leetcode-Note/wiki/323.-Number-of-Connected-Components-in-an-Undirected-Graph) (E)
-
 Binary Tree
 * [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
 * [upside down binary tree](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-156:-Binary-Tree-Upside-Down) (H)
@@ -22,19 +9,35 @@ BST
 * [closest bst value](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-270:-Closest-Binary-Search-Tree-Value) (E) [closest bst value ii](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (E)
 * [valid bst](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (E) [largest bst](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) (H)
 
-DP
-* [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
-* [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
+union find
+* [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
+* [island ii](https://github.com/PuChen0211/Leetcode-Note/wiki/305.-Number-of-Islands-II) (M)
+* [graph valid tree](https://github.com/PuChen0211/Leetcode-Note/wiki/261.-Graph-Valid-Tree) (E)
+* [Number of Connected Components in an Undirected Graph](https://github.com/PuChen0211/Leetcode-Note/wiki/323.-Number-of-Connected-Components-in-an-Undirected-Graph) (E)
 
-math
-* [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
-
-two pointers
-* [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
+graph
+* [reconstruct itinerary dfs edges](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
+* [minimum height tree bfs topo ](https://github.com/PuChen0211/Leetcode-Note/wiki/310.-Minimum-Height-Trees) (M)
 
 sort
 * [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E) [wiggle sort ii](https://github.com/PuChen0211/Leetcode-Note/wiki/324.-Wiggle-Sort-II) (H)
 
 * [meeting room](https://github.com/PuChen0211/Leetcode-Note/wiki/252.-Meeting-Rooms) (E) [meeting room ii](https://github.com/PuChen0211/Leetcode-Note/wiki/253.-Meeting-Rooms-II) (M)
 * [meeting point](https://github.com/PuChen0211/Leetcode-Note/wiki/296.-Best-Meeting-Point) (E)
+
+two pointers
+* [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
+
+DP
+* [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
+* [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
+
+backtracking
+* [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
+
+math
+* [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
+
+
+
 
