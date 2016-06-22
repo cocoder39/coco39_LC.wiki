@@ -6,6 +6,7 @@ union find
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
 * [island ii](https://github.com/PuChen0211/Leetcode-Note/wiki/305.-Number-of-Islands-II) (M)
 * [graph valid tree](https://github.com/PuChen0211/Leetcode-Note/wiki/261.-Graph-Valid-Tree) (E)
+* [Number of Connected Components in an Undirected Graph](https://github.com/PuChen0211/Leetcode-Note/wiki/323.-Number-of-Connected-Components-in-an-Undirected-Graph) (E)
 
 Binary Tree
 * [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
