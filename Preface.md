@@ -22,8 +22,8 @@ graph
 dfs
 * [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E)
 
-bfs 
-* [walls and gates](https://github.com/PuChen0211/Leetcode-Note/wiki/286.-Walls-and-Gates) (E)
+shortest distance bfs
+* [walls and gates](https://github.com/PuChen0211/Leetcode-Note/wiki/286.-Walls-and-Gates) (E) [shortest distance from all buildings](https://github.com/PuChen0211/Leetcode-Note/wiki/317.-Shortest-Distance-from-All-Buildings) (H)
 
 sort
 * [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E) [wiggle sort ii](https://github.com/PuChen0211/Leetcode-Note/wiki/324.-Wiggle-Sort-II) (H)
