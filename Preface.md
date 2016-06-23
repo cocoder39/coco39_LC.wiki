@@ -39,6 +39,7 @@ DP
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
 * [scramble string](https://github.com/PuChen0211/Leetcode-Note/wiki/87.-Scramble-String) (M)
 * [max square](https://github.com/PuChen0211/Leetcode-Note/wiki/221.-Maximal-Square) (E)
+* [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
 
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
