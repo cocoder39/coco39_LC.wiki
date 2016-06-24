@@ -41,6 +41,7 @@ DP
 * [max square](https://github.com/PuChen0211/Leetcode-Note/wiki/221.-Maximal-Square) (E)
 * [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
 * [paint fance](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) (M)
+* [paint house](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) (M)
 
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
