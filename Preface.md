@@ -40,6 +40,7 @@ DP
 * [scramble string](https://github.com/PuChen0211/Leetcode-Note/wiki/87.-Scramble-String) (M)
 * [max square](https://github.com/PuChen0211/Leetcode-Note/wiki/221.-Maximal-Square) (E)
 * [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
+* [paint fance](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) (M)
 
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
