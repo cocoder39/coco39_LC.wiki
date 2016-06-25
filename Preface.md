@@ -44,7 +44,8 @@ DP
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
 * [dungeon game](https://github.com/PuChen0211/Leetcode-Note/wiki/174.-Dungeon-Game) (H)
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
-
+* [burst balloons](https://github.com/PuChen0211/Leetcode-Note/wiki/312.-Burst-Balloons) (H)
+ 
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
 
