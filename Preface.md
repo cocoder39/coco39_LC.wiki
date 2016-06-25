@@ -50,6 +50,9 @@ DP
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
 
+greedy
+* [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H)
+
 math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
 
