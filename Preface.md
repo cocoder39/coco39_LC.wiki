@@ -46,6 +46,9 @@ DP
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
 * [burst balloons](https://github.com/PuChen0211/Leetcode-Note/wiki/312.-Burst-Balloons) (H)
 * [longest increasing sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/300.-Longest-Increasing-Subsequence) (M) [Russian envelopes](https://github.com/PuChen0211/Leetcode-Note/wiki/354.-Russian-Doll-Envelopes) (H)
+
+divide-and-conquer
+* [ways of adding parentheses ](https://github.com/PuChen0211/Leetcode-Note/wiki/241.-Different-Ways-to-Add-Parentheses) (M)
  
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
