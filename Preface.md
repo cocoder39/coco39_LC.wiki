@@ -53,6 +53,9 @@ backtracking
 greedy
 * [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H)
 
+string
+* [text justify](https://github.com/PuChen0211/Leetcode-Note/wiki/68.-Text-Justification) (H)
+
 math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
 
