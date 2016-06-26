@@ -32,6 +32,7 @@ sort
 
 two pointers
 * [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
+* [reverse vowels](https://github.com/PuChen0211/Leetcode-Note/wiki/345.-Reverse-Vowels-of-a-String) (E)
 
 DP
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
