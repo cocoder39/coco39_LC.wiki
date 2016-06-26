@@ -54,6 +54,7 @@ greedy
 * [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H)
 
 string
+* [shortest palindrome](https://github.com/PuChen0211/Leetcode-Note/wiki/214.-Shortest-Palindrome) (H)
 * [text justify](https://github.com/PuChen0211/Leetcode-Note/wiki/68.-Text-Justification) (H)
 * [int to words](https://github.com/PuChen0211/Leetcode-Note/wiki/273.-Integer-to-English-Words) (H)
 
