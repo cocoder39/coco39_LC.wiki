@@ -73,7 +73,7 @@ hash
 
 math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
-
+* [self cross](https://github.com/PuChen0211/Leetcode-Note/wiki/335.-Self-Crossing) (M)
 
 
 
