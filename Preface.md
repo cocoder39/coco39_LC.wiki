@@ -61,6 +61,9 @@ string
 bit operation
 * [bit and range](https://github.com/PuChen0211/Leetcode-Note/wiki/201.-Bitwise-AND-of-Numbers-Range) (E)
 
+array & matrix
+* [game of life](https://github.com/PuChen0211/Leetcode-Note/wiki/289.-Game-of-Life) (M)
+
 hash
 * [bulls and cows](https://github.com/PuChen0211/Leetcode-Note/wiki/299.-Bulls-and-Cows) (E)
 
