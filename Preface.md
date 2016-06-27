@@ -21,7 +21,7 @@ graph
 
 dfs
 * [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E)
-* [expression add op, string backtracking](https://github.com/PuChen0211/Leetcode-Note/wiki/282.-Expression-Add-Operators) (H)
+* [expression add op, string backtracking](https://github.com/PuChen0211/Leetcode-Note/wiki/282.-Expression-Add-Operators) (H) [additive num](https://github.com/PuChen0211/Leetcode-Note/wiki/306.-Additive-Number) (H)
 
 shortest distance bfs
 * [walls and gates](https://github.com/PuChen0211/Leetcode-Note/wiki/286.-Walls-and-Gates) (E) [shortest distance from all buildings](https://github.com/PuChen0211/Leetcode-Note/wiki/317.-Shortest-Distance-from-All-Buildings) (H)
