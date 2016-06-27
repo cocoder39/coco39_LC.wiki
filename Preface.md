@@ -65,6 +65,7 @@ string
 
 bit operation
 * [bit and range](https://github.com/PuChen0211/Leetcode-Note/wiki/201.-Bitwise-AND-of-Numbers-Range) (E)
+* [max product of word length](https://github.com/PuChen0211/Leetcode-Note/wiki/318.-Maximum-Product-of-Word-Lengths) (M)
 
 array & matrix
 * [game of life](https://github.com/PuChen0211/Leetcode-Note/wiki/289.-Game-of-Life) (M)
