@@ -13,7 +13,7 @@ The main idea is storing the cumulative value range by range instead of one by o
 
 ![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
 
-Once a value A[i] is updated, update the C[i] from i towards upper right. 
+Once a value A[i] is changed, update the C[i] from i towards upper right. 
 Once query(i), accumulate from C[i] towards lower left. 
 
 (1) lowbit(x) returns the value represented by the right most bit 1 of x. 
