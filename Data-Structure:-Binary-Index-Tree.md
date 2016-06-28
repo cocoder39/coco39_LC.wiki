@@ -22,7 +22,7 @@ int lowbit(int x) {
 }
 ```
 
-(2) query() returns the cumulative value. eg. cum[13] = cum[1101b] = tree[1101b] + tree[1100b] + tree[1000b]  
+(2) query() returns the cumulative value. eg. query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]  
 ```
 int query(int idx){
     int sum = 0;
