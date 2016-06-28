@@ -9,7 +9,7 @@ query();
 ```
 it it easy to implement `add()` with O(1) complexity, but the complexity of `query()` is O(n). Binary Index Tree (BIS) is used for this scenario. 
 
-The main idea is storing the cumulative value segment by segment instead of one by one. Then update the related segment instead of updating all cumulative value. It can optimize the query to O(log n)
+The main idea is storing the cumulative value range by range instead of one by one. Then update the related range instead of updating all cumulative value. It can optimize the query to O(log n)
 
 (1) lowbit(x) returns the value represented by the right most bit 1 of x. 
 when x = 5 = 010**1**b, lowbit(5) = 000**1**b = 1;
