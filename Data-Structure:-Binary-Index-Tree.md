@@ -13,7 +13,7 @@ The main idea is storing the cumulative value range by range instead of one by o
 
 ![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
 
-C[i] is the cumulative value from A[i - (i&-i)] to A[i]
+C[i] is the cumulative value from A[i - (i&-i) + 1] to A[i]
 Once a value A[i] is changed, update the C[i] from i towards upper right. 
 Once query(i), accumulate from C[i] towards lower left. 
 
