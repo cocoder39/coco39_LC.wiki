@@ -11,6 +11,8 @@ it it easy to implement `add()` with O(1) complexity, but the complexity of `que
 
 The main idea is storing the cumulative value range by range instead of one by one. Then update the related range instead of updating all cumulative value. It can optimize the query to O(log n)
 
+The idea is based on the fact that **all positive integers can be represented as sum of powers of 2**. For example 19 can be represented as 16 + 2 + 1. **Every node of BI Tree stores sum of n elements where n is a power of 2**. For example, in the above first diagram for getSum(), sum of first 12 elements can be obtained by sum of last 4 elements (from 9 to 12) plus sum of 8 elements (from 1 to 8). **The number of set bits in binary representation of a number n is O(Logn)**. Therefore, we traverse at-most O(Logn) nodes in both getSum() and update() operations. Time complexity of construction is **O(nLogn)** as it calls update() for all n elements.
+
 (1) lowbit(x) returns the value represented by the right most bit 1 of x. 
 when x = 5 = 010**1**b, lowbit(5) = 000**1**b = 1;
 when x = 12 = 1**1**00b, lowbit(12) = 0**1**00 = 8;
