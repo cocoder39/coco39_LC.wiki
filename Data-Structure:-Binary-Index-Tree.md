@@ -22,7 +22,7 @@ int lowbit(int x) {
 }
 ```
 
-(2) query()
+(2) query() returns the cumulative value. 
 ```
 int query(int idx){
     int sum = 0;
