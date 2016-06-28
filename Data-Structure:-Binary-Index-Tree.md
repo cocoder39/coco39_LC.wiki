@@ -11,7 +11,7 @@ it it easy to implement `add()` with O(1) complexity, but the complexity of `que
 
 The main idea is storing the cumulative value segment by segment instead of one by one. Then update the related segment instead of updating all cumulative value. It can optimize the query to O(log n)
 
-(1) lowbit(x) returns the right number represented by right most bit 1 of x. 
+(1) lowbit(x) returns the value represented by the right most bit 1 of x. 
 when x = 5 = 010**1**b, lowbit(5) = 000**1**b = 1;
 when x = 12 = 1**1**00b, lowbit(12) = 0**1**00 = 8;
 ```
