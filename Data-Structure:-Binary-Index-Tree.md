@@ -13,7 +13,8 @@ The main idea is storing the cumulative value range by range instead of one by o
 
 ![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
 
-C[i] is the cumulative value from A[i - (i&-i) + 1] to A[i]
+In bit, C[i]' siblings are C[i+(i&-i)] and C[i-(i&-i)]. Children under C[i] is from C[i+(i&-i)+1] to c[i-1]
+`C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. A[0] is a dummy node, which is used to represent the end of query
 Once a value A[i] is changed, update the C[i] from i towards upper right. 
 Once query(i), accumulate from C[i] towards lower left. 
 
