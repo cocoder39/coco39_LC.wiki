@@ -13,6 +13,9 @@ The main idea is storing the cumulative value range by range instead of one by o
 
 ![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
 
+Once a val arr[i] is updated, update the tree from i towards upper right. 
+Once query(i), accumulate from i towards lower left. 
+
 (1) lowbit(x) returns the value represented by the right most bit 1 of x. 
 when x = 5 = 010**1**b, lowbit(5) = 000**1**b = 1;
 when x = 12 = 1**1**00b, lowbit(12) = 0**1**00 = 8;
