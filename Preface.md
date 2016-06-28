@@ -19,6 +19,9 @@ graph
 * [reconstruct itinerary dfs edges](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
 * [minimum height tree bfs topo ](https://github.com/PuChen0211/Leetcode-Note/wiki/310.-Minimum-Height-Trees) (M)
 
+binary index tree
+* [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Binary-Index-Tree)
+
 dfs
 * [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E)
 * [expression add op, string backtracking](https://github.com/PuChen0211/Leetcode-Note/wiki/282.-Expression-Add-Operators) (H) [additive num](https://github.com/PuChen0211/Leetcode-Note/wiki/306.-Additive-Number) (H)
