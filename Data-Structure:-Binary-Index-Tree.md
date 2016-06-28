@@ -42,7 +42,7 @@ int query(int idx){
 ```
 void add(int idx ,int val){
     while (idx <= maxIdx){
-        tree[idx] += val;
+        C[idx] += val;
         idx += (idx & -idx);
     }
 }
