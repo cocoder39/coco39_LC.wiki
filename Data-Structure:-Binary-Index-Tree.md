@@ -21,17 +21,8 @@ int lowbit(int x) {
     return x & -x;
 }
 ```
-(2) add(int idx, int val) 
-```
-void add(int idx ,int val){
-    while (idx <= maxIdx){
-        tree[idx] += val;
-        idx += (idx & -idx);
-    }
-}
-```
 
-(3) query() returns the cumulative value. 
+(2) query() returns the cumulative value. eg. cum[13] = cum[1101b] = tree[1101b] + tree[1100b] + tree[1000b]  
 ```
 int query(int idx){
     int sum = 0;
@@ -40,5 +31,15 @@ int query(int idx){
         idx -= (idx & -idx);
     }
     return sum;
+}
+```
+
+(3) tree[0001b] += val, tree[0010b] += val, tree[0100b] += val, tree[1000b] += val
+```
+void add(int idx ,int val){
+    while (idx <= maxIdx){
+        tree[idx] += val;
+        idx += (idx & -idx);
+    }
 }
 ```
