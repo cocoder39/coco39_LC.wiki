@@ -21,6 +21,7 @@ graph
 
 binary index tree
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Binary-Index-Tree)
+* [count smaller after self](https://github.com/PuChen0211/Leetcode-Note/wiki/315.-Count-of-Smaller-Numbers-After-Self)
 
 dfs
 * [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E)
