@@ -7,3 +7,5 @@ add(arr[6], 8);
 query();
 
 it it easy to implement add() with O(1) complexity, but the complexity of query() is O(n). Binary Index Tree (BIS) is used for this scenario. 
+
+The main idea is storing the cumulative value segment by segment instead of one by one. Then update the related segment instead of updating all cumulative value. It can optimize the query to O(log n)
