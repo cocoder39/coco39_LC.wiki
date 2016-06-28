@@ -22,7 +22,8 @@ int lowbit(int x) {
 }
 ```
 
-(2) * `C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. 
+(2) BIT structure
+* `C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. 
 * Once `query(i)`, accumulate from `C[i]` towards lower left. `A[0]` is a dummy node, which is used to represent the end of query
 
 `query()` returns the cumulative value. eg. `query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]` 
