@@ -38,7 +38,7 @@ int query(int idx){
     return sum;
 }
 ```
-* Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. eg, tree[0001b] += val, tree[0010b] += val, tree[0100b] += val, tree[1000b] += val
+* Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. eg, C[0001b] += val, C[0010b] += val, C[0100b] += val, C[1000b] += val
 ```
 void add(int idx ,int val){
     while (idx <= maxIdx){
