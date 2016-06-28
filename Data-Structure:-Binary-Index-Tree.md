@@ -24,14 +24,14 @@ int lowbit(int x) {
 (2) add(int idx, int val) 
 ```
 void add(int idx ,int val){
-    while (idx <= MaxVal){
+    while (idx <= maxIdx){
         tree[idx] += val;
         idx += (idx & -idx);
     }
 }
 ```
 
-(2) query() returns the cumulative value. 
+(3) query() returns the cumulative value. 
 ```
 int query(int idx){
     int sum = 0;
