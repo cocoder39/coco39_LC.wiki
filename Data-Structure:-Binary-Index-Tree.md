@@ -26,22 +26,24 @@ int lowbit(int x) {
 * `C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. 
 * Once `query(i)`, accumulate from `C[i]` towards lower left. `A[0]` is a dummy node, which is used to represent the end of query
 
-`query()` returns the cumulative value. eg. `query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]` 
+eg. `query()` returns the cumulative value. eg. `query[13] = query[1101b] = C[1101b] + C[1100b] + C[1000b]` 
 
 ![binary index tree](http://s12.sinaimg.cn/mw690/001Tywzzgy6DWfD3PAf0b&690)
 
+* `C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. 
 ```
 int query(int idx){
     int sum = 0;
     while (idx > 0){
-        sum += tree[idx];
+        sum += C[idx];
         idx -= (idx & -idx);
     }
     return sum;
 }
 ```
+* Once `query(i)`, accumulate from `C[i]` towards lower left. `A[0]` is a dummy node, which is used to represent the end of query
 
-(3) tree[0001b] += val, tree[0010b] += val, tree[0100b] += val, tree[1000b] += val
+tree[0001b] += val, tree[0010b] += val, tree[0100b] += val, tree[1000b] += val
 ```
 void add(int idx ,int val){
     while (idx <= maxIdx){
