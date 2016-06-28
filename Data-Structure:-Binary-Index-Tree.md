@@ -28,7 +28,7 @@ int lowbit(int x) {
 
 `query()` returns the cumulative value. eg. `query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]` 
 
-![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
+![binary index tree](http://s12.sinaimg.cn/mw690/001Tywzzgy6DWfD3PAf0b&690)
 
 ```
 int query(int idx){
