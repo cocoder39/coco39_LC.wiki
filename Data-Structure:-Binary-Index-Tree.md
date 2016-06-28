@@ -27,6 +27,7 @@ int lowbit(int x) {
 * Once `query(i)`, accumulate from `C[i]` towards lower left. `A[0]` is a dummy node, which is used to represent the end of query
 
 `query()` returns the cumulative value. eg. `query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]` 
+
 ![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
 
 ```
