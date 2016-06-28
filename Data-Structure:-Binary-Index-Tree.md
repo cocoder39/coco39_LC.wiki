@@ -22,14 +22,12 @@ int lowbit(int x) {
 }
 ```
 
-(2) 
+(2) Once `C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. Once `A[i]` is changed, update `C[]` from `C[i]` towards upper right. 
+Once `query(i)`, accumulate from `C[i]` towards lower left. `A[0]` is a dummy node, which is used to represent the end of query
+
+`query()` returns the cumulative value. eg. `query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]` 
 ![binary index tree](http://img.voidcn.com/vcimg/000/002/385/810_be3_382.jpg)
 
-`C[i]` is the cumulative value from `A[i - (i&-i) + 1]` to `A[i]`. A[0] is a dummy node, which is used to represent the end of query
-Once a value A[i] is changed, update the C[i] from i towards upper right. 
-Once query(i), accumulate from C[i] towards lower left. 
-
-query() returns the cumulative value. eg. query[13] = query[1101b] = tree[1101b] + tree[1100b] + tree[1000b]  
 ```
 int query(int idx){
     int sum = 0;
