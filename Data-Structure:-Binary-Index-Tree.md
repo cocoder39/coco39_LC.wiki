@@ -14,6 +14,8 @@ The main idea is storing the cumulative value segment by segment instead of one 
 (1) lowbit(x) returns the value represented by the right most bit 1 of x. 
 when x = 5 = 010**1**b, lowbit(5) = 000**1**b = 1;
 when x = 12 = 1**1**00b, lowbit(12) = 0**1**00 = 8;
+
+It is achieved by following code. Since `-x = (binary complement of x) + 1`. The first bit 0 in `(binary complement of x)` (or say first 1 in x) would become 1 after execute `(binary complement of x) + 1`. Thus x & -x can detect the first bit 1 in x  
 ```
 int lowbit(int x) {
     return x & -x;
