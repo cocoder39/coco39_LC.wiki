@@ -7,7 +7,7 @@ BST
 * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M) [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
 * [verify preorder bst](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-255:-Verify-Preorder-Sequence-in-Binary-Search-Tree) (H)
 * [closest bst value](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-270:-Closest-Binary-Search-Tree-Value) (E) [closest bst value ii](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (E)
-* [valid bst](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (E) [largest bst](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) (H)
+* [valid bst](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (E) [largest bst](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) (H) 
 
 union find
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
@@ -22,7 +22,8 @@ graph
 binary index tree
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Binary-Index-Tree)
 * [count smaller after self](https://github.com/PuChen0211/Leetcode-Note/wiki/315.-Count-of-Smaller-Numbers-After-Self) (H)
-* [range sum - mutable](https://github.com/PuChen0211/Leetcode-Note/wiki/307.-Range-Sum-Query---Mutable) (M) [range sum - immutable](https://github.com/PuChen0211/Leetcode-Note/wiki/303.-Range-Sum-Query---Immutable) (E)
+* [range sum - mutable](https://github.com/PuChen0211/Leetcode-Note/wiki/307.-Range-Sum-Query---Mutable) (M) [2D range sum - mutable](https://github.com/PuChen0211/Leetcode-Note/wiki/308.-Range-Sum-Query-2D---Mutable) (H)
+[range sum - immutable](https://github.com/PuChen0211/Leetcode-Note/wiki/303.-Range-Sum-Query---Immutable) (E) 
 
 dfs
 * [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E)
