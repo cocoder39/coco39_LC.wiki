@@ -66,8 +66,9 @@ backtracking
 * [combination sum](https://github.com/PuChen0211/Leetcode-Note/wiki/39.-Combination-Sum) (E) [combination sum ii](https://github.com/PuChen0211/Leetcode-Note/wiki/40.-Combination-Sum-II) (E) [combination sum iii](https://github.com/PuChen0211/Leetcode-Note/wiki/216.-Combination-Sum-III) (E)
 
 greedy
-* [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H)
-
+* [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H) 
+* [patch array](https://github.com/PuChen0211/Leetcode-Note/wiki/330.-Patching-Array) (M)
+ 
 string
 * [shortest palindrome](https://github.com/PuChen0211/Leetcode-Note/wiki/214.-Shortest-Palindrome) (H) [palindrome pair](https://github.com/PuChen0211/Leetcode-Note/wiki/336.-Palindrome-Pairs) (H)
 * [text justify](https://github.com/PuChen0211/Leetcode-Note/wiki/68.-Text-Justification) (H)
