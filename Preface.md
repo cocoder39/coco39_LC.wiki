@@ -15,6 +15,9 @@ union find
 * [graph valid tree](https://github.com/PuChen0211/Leetcode-Note/wiki/261.-Graph-Valid-Tree) (E)
 * [Number of Connected Components in an Undirected Graph](https://github.com/PuChen0211/Leetcode-Note/wiki/323.-Number-of-Connected-Components-in-an-Undirected-Graph) (E)
 
+trie
+* [add and search word - design](https://github.com/PuChen0211/Leetcode-Note/wiki/211.-Add-and-Search-Word---Data-structure-design) (M)
+
 graph
 * [reconstruct itinerary dfs edges](https://github.com/PuChen0211/Leetcode-Note/wiki/332.-Reconstruct-Itinerary) (H)
 * [minimum height tree bfs topo ](https://github.com/PuChen0211/Leetcode-Note/wiki/310.-Minimum-Height-Trees) (M)
