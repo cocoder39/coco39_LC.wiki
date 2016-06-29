@@ -56,6 +56,7 @@ DP
 
 divide-and-conquer
 * [ways of adding parentheses ](https://github.com/PuChen0211/Leetcode-Note/wiki/241.-Different-Ways-to-Add-Parentheses) (M)
+* [count of range sum](https://github.com/PuChen0211/Leetcode-Note/wiki/327.-Count-of-Range-Sum) (H)
  
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
