@@ -85,7 +85,7 @@ array & matrix
 
 hash
 * [bulls and cows](https://github.com/PuChen0211/Leetcode-Note/wiki/299.-Bulls-and-Cows) (E)
-
+* [unique abbreviation](https://github.com/PuChen0211/Leetcode-Note/wiki/288.-Unique-Word-Abbreviation) (E)
 
 math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
