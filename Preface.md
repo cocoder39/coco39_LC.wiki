@@ -65,6 +65,7 @@ divide-and-conquer
 backtracking
 * [remove invalid parentheses dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/301.-Remove-Invalid-Parentheses) (M)
 * [combination sum](https://github.com/PuChen0211/Leetcode-Note/wiki/39.-Combination-Sum) (E) [combination sum ii](https://github.com/PuChen0211/Leetcode-Note/wiki/40.-Combination-Sum-II) (E) [combination sum iii](https://github.com/PuChen0211/Leetcode-Note/wiki/216.-Combination-Sum-III) (E)
+* [general abbr](https://github.com/PuChen0211/Leetcode-Note/wiki/320.-Generalized-Abbreviation) (M)
 
 greedy
 * [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H) 
