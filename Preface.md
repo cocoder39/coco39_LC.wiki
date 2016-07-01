@@ -79,6 +79,7 @@ string
 * [int to words](https://github.com/PuChen0211/Leetcode-Note/wiki/273.-Integer-to-English-Words) (H)
 * [word one distance](https://github.com/PuChen0211/Leetcode-Note/wiki/161.-One-Edit-Distance) (M)
 * [flip game](https://github.com/PuChen0211/Leetcode-Note/wiki/293.-Flip-Game) (E)
+* [encode and decode strings](https://github.com/PuChen0211/Leetcode-Note/wiki/271.-Encode-and-Decode-Strings) (E)
 
 bit operation
 * [bit and range](https://github.com/PuChen0211/Leetcode-Note/wiki/201.-Bitwise-AND-of-Numbers-Range) (E)
