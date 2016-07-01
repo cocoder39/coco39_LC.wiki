@@ -100,4 +100,4 @@ math
 design
 * [peeking iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/284.-Peeking-Iterator) (E)
 * [read4 ](https://github.com/PuChen0211/Leetcode-Note/wiki/157.-Read-N-Characters-Given-Read4) (H) [read4 ii](https://github.com/PuChen0211/Leetcode-Note/wiki/158.-Read-N-Characters-Given-Read4-II---Call-multiple-times) (H)
-* [zigzag iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/281.-Zigzag-Iterator) (M) [flatten 2d vector](https://github.com/PuChen0211/Leetcode-Note/wiki/251.-Flatten-2D-Vector) (E)
+* [zigzag iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/281.-Zigzag-Iterator) (M) [flatten 2d vector](https://github.com/PuChen0211/Leetcode-Note/wiki/251.-Flatten-2D-Vector) (E) [flatten nested iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/341.-Flatten-Nested-List-Iterator) (M)
