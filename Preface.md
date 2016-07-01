@@ -88,6 +88,7 @@ array & matrix
 * [game of life](https://github.com/PuChen0211/Leetcode-Note/wiki/289.-Game-of-Life) (M)
 * [find celebrity](https://github.com/PuChen0211/Leetcode-Note/wiki/277.-Find-the-Celebrity) (E)
 * [shortest word distance](https://github.com/PuChen0211/Leetcode-Note/wiki/243.-Shortest-Word-Distance) (E) [shortest word distance ii](https://github.com/PuChen0211/Leetcode-Note/wiki/244.-Shortest-Word-Distance-II) (E) [shortest word distance iii](https://github.com/PuChen0211/Leetcode-Note/wiki/245.-Shortest-Word-Distance-III) (E)
+* [sparse matrix mul](https://github.com/PuChen0211/Leetcode-Note/wiki/311.-Sparse-Matrix-Multiplication) (M)
 
 hash
 * [bulls and cows](https://github.com/PuChen0211/Leetcode-Note/wiki/299.-Bulls-and-Cows) (E)
