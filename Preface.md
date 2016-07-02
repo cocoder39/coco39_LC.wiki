@@ -3,6 +3,7 @@ Binary Tree
 * [upside down binary tree](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-156:-Binary-Tree-Upside-Down) (H)
 * [uniVal subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-250:-Count-Univalue-Subtrees) (M)
 * [verify preorder serialization of binary tree](https://github.com/PuChen0211/Leetcode-Note/wiki/331.-Verify-Preorder-Serialization-of-a-Binary-Tree) (M)
+* [vertical order traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (E)
 
 BST
 * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M) [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
