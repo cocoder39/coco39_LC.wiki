@@ -101,6 +101,7 @@ hash
 math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
 * [self cross](https://github.com/PuChen0211/Leetcode-Note/wiki/335.-Self-Crossing) (M)
+* [count number with unique digits](https://github.com/PuChen0211/Leetcode-Note/wiki/357.-Count-Numbers-with-Unique-Digits) (E)
 
 design
 * [peeking iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/284.-Peeking-Iterator) (E)
