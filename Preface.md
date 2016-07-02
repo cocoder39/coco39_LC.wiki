@@ -83,7 +83,7 @@ string
 * [flip game](https://github.com/PuChen0211/Leetcode-Note/wiki/293.-Flip-Game) (E)
 * [encode and decode strings](https://github.com/PuChen0211/Leetcode-Note/wiki/271.-Encode-and-Decode-Strings) (E)
 * [group shifted strings](https://github.com/PuChen0211/Leetcode-Note/wiki/249.-Group-Shifted-Strings) (E) [group anagrams strings](https://github.com/PuChen0211/Leetcode-Note/wiki/49.-Group-Anagrams) (E)
-* [strobogrammatic number](https://github.com/PuChen0211/Leetcode-Note/wiki/246.-Strobogrammatic-Number) (E)
+* [strobogrammatic number](https://github.com/PuChen0211/Leetcode-Note/wiki/246.-Strobogrammatic-Number) (E) [Strobogrammatic Number ii](https://github.com/PuChen0211/Leetcode-Note/wiki/247.-Strobogrammatic-Number-II) (M)
 
 bit operation
 * [bit and range](https://github.com/PuChen0211/Leetcode-Note/wiki/201.-Bitwise-AND-of-Numbers-Range) (E)
