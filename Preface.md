@@ -103,6 +103,7 @@ array & matrix
 hash
 * [bulls and cows](https://github.com/PuChen0211/Leetcode-Note/wiki/299.-Bulls-and-Cows) (E)
 * [unique abbreviation](https://github.com/PuChen0211/Leetcode-Note/wiki/288.-Unique-Word-Abbreviation) (E)
+* [logger rate limiter](https://github.com/PuChen0211/Leetcode-Note/wiki/359.-Logger-Rate-Limiter) (E)
 
 set
 * [data stream as disjoint intervals](https://github.com/PuChen0211/Leetcode-Note/wiki/352.-Data-Stream-as-Disjoint-Intervals) (M)
