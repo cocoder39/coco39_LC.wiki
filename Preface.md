@@ -101,6 +101,9 @@ hash
 * [bulls and cows](https://github.com/PuChen0211/Leetcode-Note/wiki/299.-Bulls-and-Cows) (E)
 * [unique abbreviation](https://github.com/PuChen0211/Leetcode-Note/wiki/288.-Unique-Word-Abbreviation) (E)
 
+set
+* [data stream as disjoint intervals](https://github.com/PuChen0211/Leetcode-Note/wiki/352.-Data-Stream-as-Disjoint-Intervals) (M)
+
 math
 * [bulb switcher](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-319:-Bulb-Switcher) (E)
 * [self cross](https://github.com/PuChen0211/Leetcode-Note/wiki/335.-Self-Crossing) (M)
