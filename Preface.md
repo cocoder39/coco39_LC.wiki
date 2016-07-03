@@ -46,6 +46,9 @@ two pointers
 * [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
 * [reverse vowels](https://github.com/PuChen0211/Leetcode-Note/wiki/345.-Reverse-Vowels-of-a-String) (E)
 
+binary search
+* [smallest rectangle enclosing black pixels](https://github.com/PuChen0211/Leetcode-Note/wiki/302.-Smallest-Rectangle-Enclosing-Black-Pixels) (M)
+
 DP
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
