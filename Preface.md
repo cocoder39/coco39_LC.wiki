@@ -53,6 +53,7 @@ two pointers
 
 binary search
 * [smallest rectangle enclosing black pixels](https://github.com/PuChen0211/Leetcode-Note/wiki/302.-Smallest-Rectangle-Enclosing-Black-Pixels) (M)
+* [valid perfect quare](https://github.com/PuChen0211/Leetcode-Note/wiki/367.-Valid-Perfect-Square) (E)
 
 DP
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
