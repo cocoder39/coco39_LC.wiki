@@ -80,6 +80,7 @@ backtracking
 * [flip game ii](https://github.com/PuChen0211/Leetcode-Note/wiki/294.-Flip-Game-II) (M)
 * [factor combinations](https://github.com/PuChen0211/Leetcode-Note/wiki/254.-Factor-Combinations) (M)
 * [Palindrome Permutation II](https://github.com/PuChen0211/Leetcode-Note/wiki/267.-Palindrome-Permutation-II) (M)
+* [android unlock pattern](https://github.com/PuChen0211/Leetcode-Note/wiki/351.-Android-Unlock-Patterns) (M)
 
 greedy
 * [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H) 
