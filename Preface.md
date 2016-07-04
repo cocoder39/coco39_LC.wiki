@@ -126,3 +126,4 @@ design
 * [zigzag iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/281.-Zigzag-Iterator) (M) [flatten 2d vector](https://github.com/PuChen0211/Leetcode-Note/wiki/251.-Flatten-2D-Vector) (E) [flatten nested iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/341.-Flatten-Nested-List-Iterator) (M)
 * [design twitter](https://github.com/PuChen0211/Leetcode-Note/wiki/355.-Design-Twitter) (M)
 * [tic-tac-toe](https://github.com/PuChen0211/Leetcode-Note/wiki/348.-Design-Tic-Tac-Toe) (E)
+* [snake game](https://github.com/PuChen0211/Leetcode-Note/wiki/353.-Design-Snake-Game) (E)
