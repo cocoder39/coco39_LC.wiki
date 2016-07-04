@@ -112,6 +112,7 @@ hash
 * [bulls and cows](https://github.com/PuChen0211/Leetcode-Note/wiki/299.-Bulls-and-Cows) (E)
 * [unique abbreviation](https://github.com/PuChen0211/Leetcode-Note/wiki/288.-Unique-Word-Abbreviation) (E)
 * [logger rate limiter](https://github.com/PuChen0211/Leetcode-Note/wiki/359.-Logger-Rate-Limiter) (E)
+* [line reflection](https://github.com/PuChen0211/Leetcode-Note/wiki/356.-Line-Reflection) (E)
 
 deque/sliding window
 * [design hit counter](https://github.com/PuChen0211/Leetcode-Note/wiki/362.-Design-Hit-Counter) (E)
