@@ -69,6 +69,7 @@ DP
 * [longest increasing sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/300.-Longest-Increasing-Subsequence) (M) [Russian envelopes](https://github.com/PuChen0211/Leetcode-Note/wiki/354.-Russian-Doll-Envelopes) (H) [increasing triplet subsequence](https://github.com/PuChen0211/Leetcode-Note/wiki/334.-Increasing-Triplet-Subsequence) (M)
 * [ugly number ii](https://github.com/PuChen0211/Leetcode-Note/wiki/264.-Ugly-Number-II) (E) [super ugly number](https://github.com/PuChen0211/Leetcode-Note/wiki/313.-Super-Ugly-Number) (M)
 * [largest divisible subset](https://github.com/PuChen0211/Leetcode-Note/wiki/368.-Largest-Divisible-Subset) (M)
+* [max sum of sub matrix no larger than k](https://github.com/PuChen0211/Leetcode-Note/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K) (H)
 
 divide-and-conquer
 * [ways of adding parentheses ](https://github.com/PuChen0211/Leetcode-Note/wiki/241.-Different-Ways-to-Add-Parentheses) (M)
