@@ -87,7 +87,8 @@ backtracking
 greedy
 * [remove duplicate letters](https://github.com/PuChen0211/Leetcode-Note/wiki/316.-Remove-Duplicate-Letters) (H) [create max number](https://github.com/PuChen0211/Leetcode-Note/wiki/321.-Create-Maximum-Number) (H) 
 * [patch array](https://github.com/PuChen0211/Leetcode-Note/wiki/330.-Patching-Array) (M)
- 
+* [rearrange string k distance apart](https://github.com/PuChen0211/Leetcode-Note/wiki/358.-Rearrange-String-k-Distance-Apart) (M)
+  
 string
 * [shortest palindrome](https://github.com/PuChen0211/Leetcode-Note/wiki/214.-Shortest-Palindrome) (H) [palindrome pair](https://github.com/PuChen0211/Leetcode-Note/wiki/336.-Palindrome-Pairs) (H)
 * [text justify](https://github.com/PuChen0211/Leetcode-Note/wiki/68.-Text-Justification) (H)
