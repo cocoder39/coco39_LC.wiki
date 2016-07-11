@@ -34,6 +34,9 @@ binary index tree
 * [range sum - mutable](https://github.com/PuChen0211/Leetcode-Note/wiki/307.-Range-Sum-Query---Mutable) (M) [2D range sum - mutable](https://github.com/PuChen0211/Leetcode-Note/wiki/308.-Range-Sum-Query-2D---Mutable) (H)
 [range sum - immutable](https://github.com/PuChen0211/Leetcode-Note/wiki/303.-Range-Sum-Query---Immutable) (E) [range addition](https://github.com/PuChen0211/Leetcode-Note/wiki/370.-Range-Addition) (H)
 
+heap
+* [find k pairs with smallest sums](https://github.com/PuChen0211/Leetcode-Note/wiki/373.-Find-K-Pairs-with-Smallest-Sums) (M)
+
 dfs
 * [nested integer](https://github.com/PuChen0211/Leetcode-Note/wiki/339.-Nested-List-Weight-Sum) (E) [nested list weight sum ii](https://github.com/PuChen0211/Leetcode-Note/wiki/364.-Nested-List-Weight-Sum-II) (M)
 * [expression add op, string backtracking](https://github.com/PuChen0211/Leetcode-Note/wiki/282.-Expression-Add-Operators) (H) [additive num](https://github.com/PuChen0211/Leetcode-Note/wiki/306.-Additive-Number) (H)
