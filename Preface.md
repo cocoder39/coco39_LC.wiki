@@ -1,5 +1,4 @@
-Linkedlist
-* [plus one](https://github.com/PuChen0211/Leetcode-Note/wiki/369.-Plus-One-Linked-List) (M)
+[Linked list](https://github.com/PuChen0211/Leetcode-Note/wiki/Linked-list)
 
 Binary Tree
 * [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
