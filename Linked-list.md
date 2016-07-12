@@ -19,3 +19,4 @@ fast and slow pointers
 
 delete
 * [237. Delete Node in a Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/237.-Delete-Node-in-a-Linked-List)
+* [203. Remove Linked List Elements](https://github.com/PuChen0211/Leetcode-Note/wiki/203.-Remove-Linked-List-Elements) (dummy)
