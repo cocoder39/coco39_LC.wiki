@@ -14,3 +14,4 @@ reverse
 
 fast and slow pointers
 * [141. Linked List Cycle](https://github.com/PuChen0211/Leetcode-Note/wiki/141.-Linked-List-Cycle)
+* [142. Linked List Cycle II](https://github.com/PuChen0211/Leetcode-Note/wiki/142.-Linked-List-Cycle-II)
