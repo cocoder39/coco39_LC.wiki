@@ -13,3 +13,4 @@ reverse
 > [25. Reverse Nodes in k Group](https://github.com/PuChen0211/Leetcode-Note/wiki/25.-Reverse-Nodes-in-k-Group) (dummy + reverse)
 
 fast and slow pointers
+* [141. Linked List Cycle](https://github.com/PuChen0211/Leetcode-Note/wiki/141.-Linked-List-Cycle)
