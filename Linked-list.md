@@ -11,3 +11,5 @@ reverse
 > [24. Swap Nodes in Pairs](https://github.com/PuChen0211/Leetcode-Note/wiki/24.-Swap-Nodes-in-Pairs)
 
 > [25. Reverse Nodes in k Group](https://github.com/PuChen0211/Leetcode-Note/wiki/25.-Reverse-Nodes-in-k-Group) (dummy + reverse)
+
+fast and slow pointers
