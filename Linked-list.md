@@ -5,3 +5,4 @@ dummy + two pointers
 reverse
 * [206. Reverse Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/206.-Reverse-Linked-List)
 * [92. Reverse Linked List II](https://github.com/PuChen0211/Leetcode-Note/wiki/92.-Reverse-Linked-List-II)
+* [234. Palindrome Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/234.-Palindrome-Linked-List)
