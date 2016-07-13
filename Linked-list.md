@@ -22,4 +22,4 @@ delete
 * [203. Remove Linked List Elements](https://github.com/PuChen0211/Leetcode-Note/wiki/203.-Remove-Linked-List-Elements) (dummy)
 
 merge
-* [21. Merge Two Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/21.-Merge-Two-Sorted-Lists)
+* [21. Merge Two Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/21.-Merge-Two-Sorted-Lists) (dummy + merge sort)
