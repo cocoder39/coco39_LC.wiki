@@ -29,5 +29,5 @@ sort
 * [86. Partition List](https://github.com/PuChen0211/Leetcode-Note/wiki/86.-Partition-List) (quick sort partition)
 * [147. Insertion Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/147.-Insertion-Sort-List) (insertion sort)
 
-copy
+deep copy
 * [138. Copy List with Random Pointer](https://github.com/PuChen0211/Leetcode-Note/wiki/138.-Copy-List-with-Random-Pointer)
