@@ -24,3 +24,4 @@ delete
 sort
 * [21. Merge Two Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/21.-Merge-Two-Sorted-Lists) (dummy + merge)
 * [23. Merge k Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/23.-Merge-k-Sorted-Lists) (merge 2  lists/ heap sort)
+* [148. Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/148.-Sort-List) (merge sort)
