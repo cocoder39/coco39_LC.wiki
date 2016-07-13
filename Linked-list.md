@@ -6,11 +6,10 @@ reverse
 * [206. Reverse Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/206.-Reverse-Linked-List) (dummy node)
 * [92. Reverse Linked List II](https://github.com/PuChen0211/Leetcode-Note/wiki/92.-Reverse-Linked-List-II) (dummy node)
 * [234. Palindrome Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/234.-Palindrome-Linked-List) (fast and slow pointers)
-* swap 
 
-> [24. Swap Nodes in Pairs](https://github.com/PuChen0211/Leetcode-Note/wiki/24.-Swap-Nodes-in-Pairs)
-
-> [25. Reverse Nodes in k Group](https://github.com/PuChen0211/Leetcode-Note/wiki/25.-Reverse-Nodes-in-k-Group) (dummy + reverse)
+reorder 
+* [24. Swap Nodes in Pairs](https://github.com/PuChen0211/Leetcode-Note/wiki/24.-Swap-Nodes-in-Pairs)
+* [25. Reverse Nodes in k Group](https://github.com/PuChen0211/Leetcode-Note/wiki/25.-Reverse-Nodes-in-k-Group) (dummy + reverse)
 
 fast and slow pointers
 * [141. Linked List Cycle](https://github.com/PuChen0211/Leetcode-Note/wiki/141.-Linked-List-Cycle)
