@@ -28,3 +28,6 @@ sort
 * [148. Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/148.-Sort-List) (merge sort)
 * [86. Partition List](https://github.com/PuChen0211/Leetcode-Note/wiki/86.-Partition-List) (quick sort partition)
 * [147. Insertion Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/147.-Insertion-Sort-List) (insertion sort)
+
+copy
+[138. Copy List with Random Pointer](https://github.com/PuChen0211/Leetcode-Note/wiki/138.-Copy-List-with-Random-Pointer)
