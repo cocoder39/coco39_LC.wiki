@@ -15,7 +15,7 @@ reverse
 fast and slow pointers
 * [141. Linked List Cycle](https://github.com/PuChen0211/Leetcode-Note/wiki/141.-Linked-List-Cycle)
 * [142. Linked List Cycle II](https://github.com/PuChen0211/Leetcode-Note/wiki/142.-Linked-List-Cycle-II)
-* [287. Find the Duplicate Number](https://github.com/PuChen0211/Leetcode-Note/wiki/287.-Find-the-Duplicate-Number)
+* [287. Find the Duplicate Number](https://github.com/PuChen0211/Leetcode-Note/wiki/287.-Find-the-Duplicate-Number) (add binary search solution later)
 
 delete
 * [237. Delete Node in a Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/237.-Delete-Node-in-a-Linked-List)
