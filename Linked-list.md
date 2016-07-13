@@ -31,4 +31,4 @@ sort
 
 deep copy
 * [138. Copy List with Random Pointer](https://github.com/PuChen0211/Leetcode-Note/wiki/138.-Copy-List-with-Random-Pointer) (dummy)
-* [133. Clone Graph](https://github.com/PuChen0211/Leetcode-Note/wiki/133.-Clone-Graph) (not linked list)
+* [133. Clone Graph](https://github.com/PuChen0211/Leetcode-Note/wiki/133.-Clone-Graph) (not linked list, dfs)
