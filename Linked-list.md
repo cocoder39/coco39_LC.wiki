@@ -1,6 +1,8 @@
-dummy + two pointers
-* [2. Add Two Numbers](https://github.com/PuChen0211/Leetcode-Note/wiki/2.-Add-Two-Numbers)
-* [369. Plus One Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/369.-Plus-One-Linked-List)
+two pointers
+* [2. Add Two Numbers](https://github.com/PuChen0211/Leetcode-Note/wiki/2.-Add-Two-Numbers) (dummy)
+* [369. Plus One Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/369.-Plus-One-Linked-List) (dummy)
+* [160. Intersection of Two Linked Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/160.-Intersection-of-Two-Linked-Lists) (142)
+
 
 reverse
 * [206. Reverse Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/206.-Reverse-Linked-List) (dummy node)
