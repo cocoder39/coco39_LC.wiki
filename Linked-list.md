@@ -11,6 +11,8 @@ reorder
 * [24. Swap Nodes in Pairs](https://github.com/PuChen0211/Leetcode-Note/wiki/24.-Swap-Nodes-in-Pairs)
 * [25. Reverse Nodes in k Group](https://github.com/PuChen0211/Leetcode-Note/wiki/25.-Reverse-Nodes-in-k-Group) (dummy + reverse)
 * [61. Rotate List](https://github.com/PuChen0211/Leetcode-Note/wiki/61.-Rotate-List)
+* [328. Odd Even Linked List](https://github.com/PuChen0211/Leetcode-Note/wiki/328.-Odd-Even-Linked-List)
+* [143. Reorder List](https://github.com/PuChen0211/Leetcode-Note/wiki/143.-Reorder-List)
 
 fast and slow pointers
 * [141. Linked List Cycle](https://github.com/PuChen0211/Leetcode-Note/wiki/141.-Linked-List-Cycle)
