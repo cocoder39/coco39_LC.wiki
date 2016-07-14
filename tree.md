@@ -1,12 +1,20 @@
-depth
-* [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs + divide and conquer + top-down)
-* [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs / bfs)
-* [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (bottom-up)
 
-level order
-* [102. Binary Tree Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/102.-Binary-Tree-Level-Order-Traversal) (dfs / bfs)
-* [107. Binary Tree Level Order Traversal II](https://github.com/PuChen0211/Leetcode-Note/wiki/107.-Binary-Tree-Level-Order-Traversal-II) 
-* [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
+dfs / bfs
+* depth
 
-invert
+> [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs + divide and conquer + top-down)
+
+> [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs / bfs)
+
+> [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (bottom-up)
+
+* level order
+
+> [102. Binary Tree Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/102.-Binary-Tree-Level-Order-Traversal) (dfs / bfs)
+
+> [107. Binary Tree Level Order Traversal II](https://github.com/PuChen0211/Leetcode-Note/wiki/107.-Binary-Tree-Level-Order-Traversal-II) 
+
+> [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
+
 * [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
+* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
