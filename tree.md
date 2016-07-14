@@ -18,3 +18,7 @@ dfs / bfs
 
 * [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
 * [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
+
+* LCA
+
+> [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (bottom-up)
