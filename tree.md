@@ -21,4 +21,4 @@ dfs / bfs
 
 * LCA
 
-> [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (bottom-up)
+> [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
