@@ -23,4 +23,4 @@ dfs / bfs
 
 > [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
 
-> [235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) (top-down)
+> [235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) (bst + top-down)
