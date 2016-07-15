@@ -42,6 +42,8 @@ traversal
 
 > [173. Binary Search Tree Iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/173.-Binary-Search-Tree-Iterator) (bst)
 
+> [285. Inorder Successor in BST](https://github.com/PuChen0211/Leetcode-Note/wiki/285.-Inorder-Successor-in-BST) (bst + recursion)
+
 * preorder
 
 * postorder
