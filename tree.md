@@ -35,7 +35,7 @@ dfs / bfs
 > [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (divide-and-conquer)
 
 order traversal
-* inorder
+* inorder bst
 
 > [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (iteration / morris)
 
