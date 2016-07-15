@@ -51,6 +51,8 @@ order traversal
 
 > [270. Closest Binary Search Tree Value](https://github.com/PuChen0211/Leetcode-Note/wiki/270.-Closest-Binary-Search-Tree-Value) ([272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
 
+> [230. Kth Smallest Element in a BST](https://github.com/PuChen0211/Leetcode-Note/wiki/230.-Kth-Smallest-Element-in-a-BST) ([272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
+
 * preorder
 
 * postorder
