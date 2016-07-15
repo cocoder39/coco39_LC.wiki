@@ -23,6 +23,7 @@ dfs / bfs
 > [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
 
 > [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
+
 * LCA
 
 > [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
