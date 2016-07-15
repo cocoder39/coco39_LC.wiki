@@ -35,6 +35,7 @@ dfs / bfs
 
 traversal
 * inorder
+> [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal)
 
 * preorder
 
