@@ -40,6 +40,8 @@ traversal
 
 > [98. Validate Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree)
 
+> [173. Binary Search Tree Iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/173.-Binary-Search-Tree-Iterator)
+
 * preorder
 
 * postorder
