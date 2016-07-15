@@ -16,9 +16,13 @@ dfs / bfs
 
 > [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
 
-* [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
-* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
+* divide-and-conquer
 
+> [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
+
+> [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
+
+> [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
 * LCA
 
 > [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
