@@ -31,6 +31,7 @@ dfs / bfs
 > [235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) (bst + top-down)
 
 * path sum
+
 > [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (divide-and-conquer)
 
 traversal
