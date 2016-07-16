@@ -45,7 +45,7 @@ order traversal
 
 > [285. Inorder Successor in BST](https://github.com/PuChen0211/Leetcode-Note/wiki/285.-Inorder-Successor-in-BST) (bst + recursion / iteration)
 
-> [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (bst + iteration+deque / recursion+stack)
+> [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (bst + iteration+deque / stack)
 
 > [270. Closest Binary Search Tree Value](https://github.com/PuChen0211/Leetcode-Note/wiki/270.-Closest-Binary-Search-Tree-Value) ([272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
 
