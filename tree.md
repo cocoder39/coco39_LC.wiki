@@ -32,7 +32,9 @@ dfs / bfs
 
 * path sum
 
-> [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (divide-and-conquer)
+> [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (dfs)
+
+> [113. Path Sum II](https://github.com/PuChen0211/Leetcode-Note/wiki/113.-Path-Sum-II) (dfs + backtracking)
 
 order traversal
 * inorder bst
