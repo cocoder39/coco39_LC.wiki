@@ -40,8 +40,10 @@ dfs / bfs
 
 > [257. Binary Tree Paths](https://github.com/PuChen0211/Leetcode-Note/wiki/257.-Binary-Tree-Paths) (dfs)
 
+> [124. Binary Tree Maximum Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/124.-Binary-Tree-Maximum-Path-Sum) (dfs)
+
 order traversal
-* inorder bst
+* inorder / bst
 
 > [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (iteration / morris)
 
