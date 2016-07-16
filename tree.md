@@ -53,4 +53,6 @@ order traversal
 
 * preorder
 
+> [144. Binary Tree Preorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/144.-Binary-Tree-Preorder-Traversal)
+
 * postorder
