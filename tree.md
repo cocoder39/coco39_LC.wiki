@@ -36,6 +36,10 @@ dfs / bfs
 
 > [113. Path Sum II](https://github.com/PuChen0211/Leetcode-Note/wiki/113.-Path-Sum-II) (dfs + backtracking)
 
+> [129. Sum Root to Leaf Numbers](https://github.com/PuChen0211/Leetcode-Note/wiki/129.-Sum-Root-to-Leaf-Numbers) (dfs)
+
+> [257. Binary Tree Paths](https://github.com/PuChen0211/Leetcode-Note/wiki/257.-Binary-Tree-Paths) (dfs)
+
 order traversal
 * inorder bst
 
