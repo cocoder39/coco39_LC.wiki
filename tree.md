@@ -24,6 +24,10 @@ path sum
 * [257. Binary Tree Paths](https://github.com/PuChen0211/Leetcode-Note/wiki/257.-Binary-Tree-Paths) (dfs)
 * [124. Binary Tree Maximum Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/124.-Binary-Tree-Maximum-Path-Sum) (dfs)
 
+populating next right pointers
+* [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
+* [117. Populating Next Right Pointers in Each Node II](https://github.com/PuChen0211/Leetcode-Note/wiki/117.-Populating-Next-Right-Pointers-in-Each-Node-II) (bfs + dummy)
+
 in/pre/post
 * [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (inorder, iteration / morris)
 * [98. Validate Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (inorder, iteration)
@@ -42,6 +46,3 @@ sequences to bst
 monotonic stack
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
 
-populating next right pointers
-* [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
-* [117. Populating Next Right Pointers in Each Node II](https://github.com/PuChen0211/Leetcode-Note/wiki/117.-Populating-Next-Right-Pointers-in-Each-Node-II) (bfs + dummy)
