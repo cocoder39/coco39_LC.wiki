@@ -39,4 +39,5 @@ recover bst
 * [105. Construct Binary Tree from Preorder and Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/105.-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal)
 * [106. Construct Binary Tree from Inorder and Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/106.-Construct-Binary-Tree-from-Inorder-and-Postorder-Traversal)
 
-[255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics monotonic stack)
+monotonic stack
+* [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
