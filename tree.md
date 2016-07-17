@@ -43,5 +43,5 @@ monotonic stack
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
 
 populating next right pointers
-* [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node)
-* [117. Populating Next Right Pointers in Each Node II](https://github.com/PuChen0211/Leetcode-Note/wiki/117.-Populating-Next-Right-Pointers-in-Each-Node-II) (dummy)
+* [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
+* [117. Populating Next Right Pointers in Each Node II](https://github.com/PuChen0211/Leetcode-Note/wiki/117.-Populating-Next-Right-Pointers-in-Each-Node-II) (bfs + dummy)
