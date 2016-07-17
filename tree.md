@@ -36,3 +36,5 @@ in/pre/post
 * [145. Binary Tree Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/145.-Binary-Tree-Postorder-Traversal) (postorder)
 
 recover bst
+* [105. Construct Binary Tree from Preorder and Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/105.-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal)
+* [106. Construct Binary Tree from Inorder and Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/106.-Construct-Binary-Tree-from-Inorder-and-Postorder-Traversal)
