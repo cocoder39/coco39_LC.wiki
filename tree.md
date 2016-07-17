@@ -39,6 +39,7 @@ inorder
 
 preorder
 * [144. Binary Tree Preorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/144.-Binary-Tree-Preorder-Traversal)
+* [114. Flatten Binary Tree to Linked List](https://github.com/PuChen0211/leetcodeNote/wiki/114.-Flatten-Binary-Tree-to-Linked-List)
 
 postorder
 * [145. Binary Tree Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/145.-Binary-Tree-Postorder-Traversal) 
