@@ -2,7 +2,6 @@ depth
 * [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs + divide and conquer + top-down)
 * [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs / bfs)
 * [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (bottom-up)
-* [366. Find Leaves of Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/366.-Find-Leaves-of-Binary-Tree/_edit) (bottom-up)
 
 path
 * [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (dfs)
@@ -22,6 +21,7 @@ level order
 * [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
 * [199. Binary Tree Right Side View](https://github.com/PuChen0211/leetcodeNote/wiki/199.-Binary-Tree-Right-Side-View) (dfs / bfs)
 * [314. Binary Tree Vertical Order Traversal](https://github.com/PuChen0211/leetcodeNote/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (bfs)
+* [366. Find Leaves of Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/366.-Find-Leaves-of-Binary-Tree) (dfs, bottom-up)
 
 populating next right pointers
 * [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
