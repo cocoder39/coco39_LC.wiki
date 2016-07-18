@@ -4,13 +4,11 @@
 
 Binary Tree
 * [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
-* [uniVal subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-250:-Count-Univalue-Subtrees) (M)
 * [vertical order traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (E)
 * [find leaves of binary tree](https://github.com/PuChen0211/Leetcode-Note/wiki/366.-Find-Leaves-of-Binary-Tree/_edit) (E)
 
 BST
 * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M) [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
-* [valid bst](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (E) [largest bst](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) (H) 
 
 union find
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
