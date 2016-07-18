@@ -2,10 +2,6 @@
 
 [Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
 
-Binary Tree
-* [vertical order traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (E)
-* [find leaves of binary tree](https://github.com/PuChen0211/Leetcode-Note/wiki/366.-Find-Leaves-of-Binary-Tree/_edit) (E)
-
 BST
 * [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (M) [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (M)
 
