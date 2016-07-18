@@ -48,6 +48,7 @@ postorder
 sequences to bst
 * [108. Convert Sorted Array to Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/108.-Convert-Sorted-Array-to-Binary-Search-Tree) (dfs + binary search)
 * [109. Convert Sorted List to Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/109.-Convert-Sorted-List-to-Binary-Search-Tree) (bottom-up)
+* [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (preorder)
 * [105. Construct Binary Tree from Preorder and Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/105.-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) (dfs)
 * [106. Construct Binary Tree from Inorder and Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/106.-Construct-Binary-Tree-from-Inorder-and-Postorder-Traversal) (dfs)
 
