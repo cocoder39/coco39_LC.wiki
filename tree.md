@@ -41,6 +41,7 @@ inorder
 
 preorder
 * [144. Binary Tree Preorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/144.-Binary-Tree-Preorder-Traversal)
+* [331. Verify Preorder Serialization of a Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/331.-Verify-Preorder-Serialization-of-a-Binary-Tree)
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (monotonic stack, vector mimics stack) 
 * [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (construct, reshape)
 
