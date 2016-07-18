@@ -9,8 +9,7 @@ level order
 * [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
 * [199. Binary Tree Right Side View](https://github.com/PuChen0211/leetcodeNote/wiki/199.-Binary-Tree-Right-Side-View) (dfs / bfs)
 
-divide-and-conquer
-* [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
+tree property
 * [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
 * [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
 * [222. Count Complete Tree Nodes](https://github.com/PuChen0211/leetcodeNote/wiki/222.-Count-Complete-Tree-Nodes) (dfs)
@@ -56,5 +55,6 @@ monotonic stack
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
 
 reshape 
+* [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
 * [114. Flatten Binary Tree to Linked List](https://github.com/PuChen0211/leetcodeNote/wiki/114.-Flatten-Binary-Tree-to-Linked-List) (preorder, morris / dfs+bottom-up) 
 * [156. Binary Tree Upside Down](https://github.com/PuChen0211/leetcodeNote/wiki/156.-Binary-Tree-Upside-Down) (recursion / iteration)
