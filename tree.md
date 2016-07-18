@@ -14,6 +14,7 @@ tree property
 * [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
 * [222. Count Complete Tree Nodes](https://github.com/PuChen0211/leetcodeNote/wiki/222.-Count-Complete-Tree-Nodes) (dfs)
 * [250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees) (dfs + bottom-up)
+* [333. Largest BST Subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) ([250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees))
 
 LCA
 * [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
@@ -34,7 +35,6 @@ inorder
 * [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (iteration / morris)
 * [99. Recover Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/99.-Recover-Binary-Search-Tree) (morris)
 * [98. Validate Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (iteration)
-* [333. Largest BST Subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) 
 * [173. Binary Search Tree Iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/173.-Binary-Search-Tree-Iterator) (iteration)
 * [285. Inorder Successor in BST](https://github.com/PuChen0211/Leetcode-Note/wiki/285.-Inorder-Successor-in-BST) (recursion / iteration)
 * [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (iteration+deque / stack)
