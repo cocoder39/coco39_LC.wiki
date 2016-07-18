@@ -45,17 +45,18 @@ preorder
 postorder
 * [145. Binary Tree Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/145.-Binary-Tree-Postorder-Traversal) 
 
-sequences to bst
+construct tree
 * [108. Convert Sorted Array to Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/108.-Convert-Sorted-Array-to-Binary-Search-Tree) (dfs + binary search)
 * [109. Convert Sorted List to Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/109.-Convert-Sorted-List-to-Binary-Search-Tree) (bottom-up)
-* [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (preorder)
+* [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (preorder, reshape)
 * [105. Construct Binary Tree from Preorder and Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/105.-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) (dfs)
 * [106. Construct Binary Tree from Inorder and Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/106.-Construct-Binary-Tree-from-Inorder-and-Postorder-Traversal) (dfs)
-
-monotonic stack
-* [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
 
 reshape 
 * [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
 * [114. Flatten Binary Tree to Linked List](https://github.com/PuChen0211/leetcodeNote/wiki/114.-Flatten-Binary-Tree-to-Linked-List) (preorder, morris / dfs+bottom-up) 
 * [156. Binary Tree Upside Down](https://github.com/PuChen0211/leetcodeNote/wiki/156.-Binary-Tree-Upside-Down) (recursion / iteration)
+
+monotonic stack
+* [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
+
