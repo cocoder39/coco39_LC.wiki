@@ -55,3 +55,6 @@ sequences to bst
 monotonic stack
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (vector mimics stack) 
 
+reshape 
+* [114. Flatten Binary Tree to Linked List](https://github.com/PuChen0211/leetcodeNote/wiki/114.-Flatten-Binary-Tree-to-Linked-List) (morris / dfs+bottom-up) 
+[156. Binary Tree Upside Down](https://github.com/PuChen0211/leetcodeNote/wiki/156.-Binary-Tree-Upside-Down) (recursion / iteration)
