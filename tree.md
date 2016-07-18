@@ -3,23 +3,6 @@ depth
 * [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs / bfs)
 * [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (bottom-up)
 
-level order
-* [102. Binary Tree Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/102.-Binary-Tree-Level-Order-Traversal) (dfs / bfs)
-* [107. Binary Tree Level Order Traversal II](https://github.com/PuChen0211/Leetcode-Note/wiki/107.-Binary-Tree-Level-Order-Traversal-II) 
-* [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
-* [199. Binary Tree Right Side View](https://github.com/PuChen0211/leetcodeNote/wiki/199.-Binary-Tree-Right-Side-View) (dfs / bfs)
-
-tree property
-* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
-* [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
-* [222. Count Complete Tree Nodes](https://github.com/PuChen0211/leetcodeNote/wiki/222.-Count-Complete-Tree-Nodes) (dfs)
-* [250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees) (dfs + bottom-up)
-* [333. Largest BST Subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) ([250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees))
-
-LCA
-* [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
-* [235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) (bst + top-down)
-
 path
 * [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (dfs)
 * [113. Path Sum II](https://github.com/PuChen0211/Leetcode-Note/wiki/113.-Path-Sum-II) (dfs + backtracking)
@@ -28,9 +11,26 @@ path
 * [124. Binary Tree Maximum Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/124.-Binary-Tree-Maximum-Path-Sum) (dfs)
 * [298. Binary Tree Longest Consecutive Sequence](https://github.com/PuChen0211/leetcodeNote/wiki/298.-Binary-Tree-Longest-Consecutive-Sequence)
 
+LCA
+* [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
+* [235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) (bst + top-down)
+
+level order
+* [102. Binary Tree Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/102.-Binary-Tree-Level-Order-Traversal) (dfs / bfs)
+* [107. Binary Tree Level Order Traversal II](https://github.com/PuChen0211/Leetcode-Note/wiki/107.-Binary-Tree-Level-Order-Traversal-II) 
+* [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
+* [199. Binary Tree Right Side View](https://github.com/PuChen0211/leetcodeNote/wiki/199.-Binary-Tree-Right-Side-View) (dfs / bfs)
+
 populating next right pointers
 * [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
 * [117. Populating Next Right Pointers in Each Node II](https://github.com/PuChen0211/Leetcode-Note/wiki/117.-Populating-Next-Right-Pointers-in-Each-Node-II) (bfs + dummy)
+
+tree property
+* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
+* [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
+* [222. Count Complete Tree Nodes](https://github.com/PuChen0211/leetcodeNote/wiki/222.-Count-Complete-Tree-Nodes) (dfs)
+* [250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees) (dfs + bottom-up)
+* [333. Largest BST Subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) ([250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees))
 
 inorder
 * [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (iteration / morris)
@@ -54,7 +54,6 @@ postorder
 construct tree
 * [108. Convert Sorted Array to Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/108.-Convert-Sorted-Array-to-Binary-Search-Tree) (dfs + binary search)
 * [109. Convert Sorted List to Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/109.-Convert-Sorted-List-to-Binary-Search-Tree) (bottom-up)
-
 * [105. Construct Binary Tree from Preorder and Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/105.-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) (dfs)
 * [106. Construct Binary Tree from Inorder and Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/106.-Construct-Binary-Tree-from-Inorder-and-Postorder-Traversal) (dfs)
 
