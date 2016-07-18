@@ -3,7 +3,6 @@
 [Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
 
 Binary Tree
-* [binary tree longest consecutive sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) (E)
 * [vertical order traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (E)
 * [find leaves of binary tree](https://github.com/PuChen0211/Leetcode-Note/wiki/366.-Find-Leaves-of-Binary-Tree/_edit) (E)
 
