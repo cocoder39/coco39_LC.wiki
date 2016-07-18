@@ -21,7 +21,7 @@ level order
 * [107. Binary Tree Level Order Traversal II](https://github.com/PuChen0211/Leetcode-Note/wiki/107.-Binary-Tree-Level-Order-Traversal-II) 
 * [103. Binary Tree Zigzag Level Order Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/103.-Binary-Tree-Zigzag-Level-Order-Traversal) (bfs)
 * [199. Binary Tree Right Side View](https://github.com/PuChen0211/leetcodeNote/wiki/199.-Binary-Tree-Right-Side-View) (dfs / bfs)
-* [vertical order traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (bfs)
+* [314. Binary Tree Vertical Order Traversal](https://github.com/PuChen0211/leetcodeNote/wiki/314.-Binary-Tree-Vertical-Order-Traversal) (bfs)
 
 populating next right pointers
 * [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
