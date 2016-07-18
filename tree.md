@@ -20,12 +20,13 @@ LCA
 * [236. Lowest Common Ancestor of a Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/236.-Lowest-Common-Ancestor-of-a-Binary-Tree) (dfs + bottom-up)
 * [235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) (bst + top-down)
 
-path sum
+path
 * [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (dfs)
 * [113. Path Sum II](https://github.com/PuChen0211/Leetcode-Note/wiki/113.-Path-Sum-II) (dfs + backtracking)
 * [129. Sum Root to Leaf Numbers](https://github.com/PuChen0211/Leetcode-Note/wiki/129.-Sum-Root-to-Leaf-Numbers) (dfs)
 * [257. Binary Tree Paths](https://github.com/PuChen0211/Leetcode-Note/wiki/257.-Binary-Tree-Paths) (dfs)
 * [124. Binary Tree Maximum Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/124.-Binary-Tree-Maximum-Path-Sum) (dfs)
+* [298. Binary Tree Longest Consecutive Sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-298:-Binary-Tree-Longest-Consecutive-Sequence) 
 
 populating next right pointers
 * [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
