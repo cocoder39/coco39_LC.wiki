@@ -5,6 +5,7 @@ DP
 
 max subarray
 * [121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock)
+* [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray)
 
 
 
