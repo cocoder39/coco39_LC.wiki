@@ -3,6 +3,9 @@ DP
 1D
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 
+max subarray
+* [121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock)
+
 
 
 
