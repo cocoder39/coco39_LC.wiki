@@ -1,5 +1,3 @@
-DP
-
 1D
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 
