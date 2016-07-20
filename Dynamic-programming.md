@@ -1,3 +1,12 @@
+problem
+* min/max value
+* valid/invalid
+* # valid solutions
+
+core:
+* initial state
+* state transition 
+
 1D
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 
