@@ -19,7 +19,7 @@ max subarray
 * [152. Maximum Product Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/152.-Maximum-Product-Subarray)
 
 regular expression
-* 
+* [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
 * 
 
 
