@@ -38,6 +38,7 @@ stock
 regular expression
 * [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
 * [44. Wildcard Matching](https://github.com/PuChen0211/leetcodeNote/wiki/44.-Wildcard-Matching) (add two pointers later)
+* [72. Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/72.-Edit-Distance) (rolling array)
 
 to do
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
