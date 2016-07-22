@@ -24,6 +24,11 @@ house robber
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
 * [213. House Robber II](https://github.com/PuChen0211/leetcodeNote/wiki/213.-House-Robber-II)
 
+
+* [256. Paint House](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) 
+* [265. Paint House II](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) 
+* [276. Paint Fence](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) 
+
 2D
 
 regular expression
@@ -36,7 +41,7 @@ to do
 * [scramble string](https://github.com/PuChen0211/Leetcode-Note/wiki/87.-Scramble-String) (M)
 * [max square](https://github.com/PuChen0211/Leetcode-Note/wiki/221.-Maximal-Square) (E)
 * [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
-* [paint fance](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) (M) [paint house](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) (M) [paint house ii](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) (M) 
+
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
 * [dungeon game](https://github.com/PuChen0211/Leetcode-Note/wiki/174.-Dungeon-Game) (H)
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
