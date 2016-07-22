@@ -9,7 +9,7 @@ core:
 
 1D
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
-* [unique bst ](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-96:-Unique-Binary-Search-Tree) (BST)
+* [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) (BST)
 * [unique bst ii](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-95:-Unique-Binary-Search-Tree-II) (BST)
 
 enumeration  
