@@ -11,7 +11,7 @@ core:
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 
 max subarray
-* [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray)
+* [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
 * [152. Maximum Product Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/152.-Maximum-Product-Subarray)
 
 stock
