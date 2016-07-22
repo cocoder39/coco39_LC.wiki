@@ -24,11 +24,9 @@ max subarray
 stock
 * [121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) ([53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray))
 * [122. Best Time to Buy and Sell Stock II](https://github.com/PuChen0211/leetcodeNote/wiki/122.-Best-Time-to-Buy-and-Sell-Stock-II) (greedy)
-* [123. Best Time to Buy and Sell Stock III](https://github.com/PuChen0211/leetcodeNote/wiki/123.-Best-Time-to-Buy-and-Sell-Stock-III) ([121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) / enumeration)
-* [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumeration)
-* [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumeration)
-
-
+* [123. Best Time to Buy and Sell Stock III](https://github.com/PuChen0211/leetcodeNote/wiki/123.-Best-Time-to-Buy-and-Sell-Stock-III) ([121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) / enumerate state)
+* [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumerate state)
+* [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
 
 2D
 
@@ -42,7 +40,6 @@ to do
 * [scramble string](https://github.com/PuChen0211/Leetcode-Note/wiki/87.-Scramble-String) (M)
 * [max square](https://github.com/PuChen0211/Leetcode-Note/wiki/221.-Maximal-Square) (E)
 * [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
-
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
 * [dungeon game](https://github.com/PuChen0211/Leetcode-Note/wiki/174.-Dungeon-Game) (H)
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
