@@ -10,22 +10,24 @@ core:
 1D
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 
-max subarray
-* [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
-* [152. Maximum Product Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/152.-Maximum-Product-Subarray)
-
-stock
-* [121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock)
-* [123. Best Time to Buy and Sell Stock III](https://github.com/PuChen0211/leetcodeNote/wiki/123.-Best-Time-to-Buy-and-Sell-Stock-III)
-* [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV)
-* [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown)
-
-house robber
+enumeration  
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
 * [213. House Robber II](https://github.com/PuChen0211/leetcodeNote/wiki/213.-House-Robber-II)
 * [256. Paint House](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) 
 * [265. Paint House II](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) (use input memory) 
 * [276. Paint Fence](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) 
+
+max subarray
+* [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
+* [152. Maximum Product Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/152.-Maximum-Product-Subarray)
+
+stock
+* [121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) ([53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray))
+* [123. Best Time to Buy and Sell Stock III](https://github.com/PuChen0211/leetcodeNote/wiki/123.-Best-Time-to-Buy-and-Sell-Stock-III) ([121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) / enumeration)
+* [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumeration)
+* [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumeration)
+
+
 
 2D
 
