@@ -42,6 +42,9 @@ string match
 * [72. Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/72.-Edit-Distance) (rolling array)
 * [161. One Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/161.-One-Edit-Distance) (two pointers)
 
+matrix
+*
+
 to do
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
