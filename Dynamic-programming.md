@@ -43,7 +43,9 @@ string match
 * [161. One Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/161.-One-Edit-Distance) (two pointers)
 
 matrix
-*
+* [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square)
+* [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack)
+* 
 
 to do
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
