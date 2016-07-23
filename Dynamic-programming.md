@@ -45,7 +45,7 @@ string match
 matrix
 * [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square)
 * [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack)
-* 
+* [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) ([84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
 
 to do
 * [count 1s](https://github.com/PuChen0211/Leetcode-Note/wiki/LC-338:-Counting-Bits) (E)
