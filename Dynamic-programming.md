@@ -39,8 +39,8 @@ stock
 2D
 
 path
-* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle)
-* [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths)
+* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) 
+* [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths) (rolling array, combination number)
 
 string match
 * [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
