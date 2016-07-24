@@ -38,6 +38,10 @@ stock
 
 2D
 
+path
+* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle)
+* [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths)
+
 string match
 * [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
 * [44. Wildcard Matching](https://github.com/PuChen0211/leetcodeNote/wiki/44.-Wildcard-Matching) (rolling array, add two pointers later)
