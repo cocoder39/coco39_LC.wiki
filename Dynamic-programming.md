@@ -42,6 +42,7 @@ path
 * [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) 
 * [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths) (rolling array, combination number)
 * [63. Unique Paths II](https://github.com/PuChen0211/leetcodeNote/wiki/63.-Unique-Paths-II) (rolling array)
+* [64. Minimum Path Sum](https://github.com/PuChen0211/leetcodeNote/wiki/64.-Minimum-Path-Sum) (rolling array)
 
 string match
 * [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
