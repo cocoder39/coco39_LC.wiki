@@ -10,6 +10,8 @@ core:
 1D
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 * [91. Decode Ways](https://github.com/PuChen0211/leetcodeNote/wiki/91.-Decode-Ways)
+* [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
+* [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
 
 [catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx))
 * [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) (BST)
@@ -33,10 +35,6 @@ stock
 * [123. Best Time to Buy and Sell Stock III](https://github.com/PuChen0211/leetcodeNote/wiki/123.-Best-Time-to-Buy-and-Sell-Stock-III) ([121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) / enumerate state)
 * [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumerate state)
 * [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
-
-dfs
-* [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
-* [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II)
 
 2D
 
