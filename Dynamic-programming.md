@@ -34,6 +34,9 @@ stock
 * [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumerate state)
 * [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
 
+dfs
+* [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
+
 2D
 
 string match
