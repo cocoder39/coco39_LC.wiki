@@ -75,7 +75,6 @@ string
 
 to do
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
-* [scramble string](https://github.com/PuChen0211/Leetcode-Note/wiki/87.-Scramble-String) (M)
 * [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
