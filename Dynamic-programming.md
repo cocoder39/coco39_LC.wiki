@@ -68,10 +68,10 @@ matrix
 * [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack)
 * [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) ([84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
 
-3d
+3D
 
 string 
-* [87. Scramble String](https://github.com/PuChen0211/leetcodeNote/wiki/87.-Scramble-String)
+* [87. Scramble String](https://github.com/PuChen0211/leetcodeNote/wiki/87.-Scramble-String) (recursion)
 
 to do
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
