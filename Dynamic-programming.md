@@ -13,6 +13,7 @@ core:
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
+* [279. Perfect Squares](https://github.com/PuChen0211/leetcodeNote/wiki/279.-Perfect-Squares)
 
 [catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx))
 * [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) (BST)
