@@ -51,6 +51,7 @@ string match
 * [44. Wildcard Matching](https://github.com/PuChen0211/leetcodeNote/wiki/44.-Wildcard-Matching) (rolling array, add two pointers later)
 * [72. Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/72.-Edit-Distance) (rolling array)
 * [161. One Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/161.-One-Edit-Distance) (two pointers)
+* [115. Distinct Subsequences](https://github.com/PuChen0211/leetcodeNote/wiki/115.-Distinct-Subsequences) (rolling array)
 
 matrix
 * [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square)
