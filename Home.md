@@ -1,1 +1,1 @@
-Welcome to the Leetcode-Note wiki!
+Welcome to the LeetcodeNote wiki!
