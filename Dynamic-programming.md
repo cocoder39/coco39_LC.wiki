@@ -91,6 +91,5 @@ to do
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
 * [burst balloons](https://github.com/PuChen0211/Leetcode-Note/wiki/312.-Burst-Balloons) (H)
-* [longest increasing sequence](https://github.com/PuChen0211/Leetcode-Note/wiki/300.-Longest-Increasing-Subsequence) (M) [Russian envelopes](https://github.com/PuChen0211/Leetcode-Note/wiki/354.-Russian-Doll-Envelopes) (H) [increasing triplet subsequence](https://github.com/PuChen0211/Leetcode-Note/wiki/334.-Increasing-Triplet-Subsequence) (M)
 * [largest divisible subset](https://github.com/PuChen0211/Leetcode-Note/wiki/368.-Largest-Divisible-Subset) (M)
 * [max sum of sub matrix no larger than k](https://github.com/PuChen0211/Leetcode-Note/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K) (H)
