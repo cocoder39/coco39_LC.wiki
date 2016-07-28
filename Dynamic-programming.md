@@ -25,6 +25,7 @@ math
 * [338. Counting Bits](https://github.com/PuChen0211/leetcodeNote/wiki/338.-Counting-Bits) ([191. Number of 1 Bits](https://github.com/PuChen0211/leetcodeNote/wiki/191.-Number-of-1-Bits))
 * [263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)
 * [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
+* [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
 
 [catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx))
 * [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) (BST)
