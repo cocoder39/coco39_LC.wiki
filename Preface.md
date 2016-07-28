@@ -2,7 +2,29 @@
 
 [Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
 
-[Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming)
+[Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) (28, 29)
+
+sort (30)
+
+binary search (31)
+
+dfs (1, 2)
+
+bfs (3)
+
+two pointers (4)
+
+graph (5)
+
+trie (6)
+
+string (7, 8)
+
+union find (9)
+
+binary index tree (10)
+
+
 
 union find
 * [data structure](https://github.com/PuChen0211/Leetcode-Note/wiki/Data-Structure:-Union-Find)
