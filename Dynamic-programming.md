@@ -11,12 +11,13 @@ core:
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
 * [91. Decode Ways](https://github.com/PuChen0211/leetcodeNote/wiki/91.-Decode-Ways)
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
+* [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
 
 string partition
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/leetcodeNote/wiki/131.-Palindrome-Partitioning) (backtracking)
-* [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II)
+* [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
 
 math
 * [279. Perfect Squares](https://github.com/PuChen0211/leetcodeNote/wiki/279.-Perfect-Squares) 
@@ -79,7 +80,6 @@ string
 
 to do
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
-* [coin change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (E)
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
 * [integer break](https://github.com/PuChen0211/Leetcode-Note/wiki/343.-Integer-Break) (E)
 * [burst balloons](https://github.com/PuChen0211/Leetcode-Note/wiki/312.-Burst-Balloons) (H)
