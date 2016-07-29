@@ -60,10 +60,10 @@ stock
 * [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
 
 2D
-[312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
+* [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
 
 math 
-[343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
+* [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
 
 path
 * [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) 
