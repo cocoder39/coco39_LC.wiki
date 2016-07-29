@@ -87,6 +87,9 @@ matrix
 * [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack)
 * [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) ([84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
 
+minmax
+* [375. Guess Number Higher or Lower II](https://github.com/PuChen0211/leetcodeNote/wiki/375.-Guess-Number-Higher-or-Lower-II)
+
 3D
 
 string 
