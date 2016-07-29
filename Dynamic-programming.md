@@ -26,7 +26,6 @@ math
 * [263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)
 * [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
-* [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break) （2d）
 
 longest increasing sequence
 * [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
@@ -61,6 +60,10 @@ stock
 * [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
 
 2D
+[312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
+
+math 
+[343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
 
 path
 * [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) 
