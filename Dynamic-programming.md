@@ -27,6 +27,7 @@ math
 * [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
 * [357. Count Numbers with Unique Digits](https://github.com/PuChen0211/leetcodeNote/wiki/357.-Count-Numbers-with-Unique-Digits)
+* [368. Largest Divisible Subset](https://github.com/PuChen0211/leetcodeNote/wiki/368.-Largest-Divisible-Subset)
 
 longest increasing sequence
 * [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
@@ -94,5 +95,4 @@ string
 to do
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
-* [largest divisible subset](https://github.com/PuChen0211/Leetcode-Note/wiki/368.-Largest-Divisible-Subset) (M)
 * [max sum of sub matrix no larger than k](https://github.com/PuChen0211/Leetcode-Note/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K) (H)
