@@ -49,6 +49,7 @@ enumeration
 range sum
 * [303. Range Sum Query Immutable](https://github.com/PuChen0211/leetcodeNote/wiki/303.-Range-Sum-Query---Immutable) 
 * [304. Range Sum Query 2D Immutable](https://github.com/PuChen0211/leetcodeNote/wiki/304.-Range-Sum-Query-2D---Immutable)
+* [363. Max Sum of Rectangle No Larger Than K](https://github.com/PuChen0211/leetcodeNote/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K)
 
 max subarray
 * [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
