@@ -14,7 +14,7 @@ core:
 * [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy)
 
-one step further (each valid result is a node, each contributor is a path from one node to another)
+one step further (each valid sum is a node, each contributor is a path from one node to another)
 * [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
 * [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV)
 
