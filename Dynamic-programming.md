@@ -7,16 +7,11 @@ core:
 * initial state
 * state transition 
 
-1D
-* [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs)
-* [91. Decode Ways](https://github.com/PuChen0211/leetcodeNote/wiki/91.-Decode-Ways)
-* [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
-* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
-* [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy)
-
-one step further (each valid sum is a node, each contributor is a path from one node to another)
-* [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
-* [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV)
+solution graph
+* [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs) (two branches)
+* [91. Decode Ways](https://github.com/PuChen0211/leetcodeNote/wiki/91.-Decode-Ways) (two branches)
+* [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (branches == input size) 
+* [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV) (branches == input size) 
 
 string partition
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
@@ -66,6 +61,11 @@ stock
 * [123. Best Time to Buy and Sell Stock III](https://github.com/PuChen0211/leetcodeNote/wiki/123.-Best-Time-to-Buy-and-Sell-Stock-III) ([121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) / enumerate state)
 * [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumerate state)
 * [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
+
+others
+* [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
+* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
+* [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy)
 
 2D
 * [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
