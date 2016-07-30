@@ -99,4 +99,3 @@ string
 to do
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy) (H)
-* [max sum of sub matrix no larger than k](https://github.com/PuChen0211/Leetcode-Note/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K) (H)
