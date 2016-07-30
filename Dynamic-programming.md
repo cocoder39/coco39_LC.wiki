@@ -10,8 +10,8 @@ core:
 solution graph
 * [70. Climbing Stairs](https://github.com/PuChen0211/leetcodeNote/wiki/70.-Climbing-Stairs) (two branches)
 * [91. Decode Ways](https://github.com/PuChen0211/leetcodeNote/wiki/91.-Decode-Ways) (two branches)
-* [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (branches == input size) 
-* [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV) (branches == input size) 
+* [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) (branch size == input size) 
+* [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV) (branch size == input size) 
 
 string partition
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
