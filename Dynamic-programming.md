@@ -12,9 +12,9 @@ core:
 * [91. Decode Ways](https://github.com/PuChen0211/leetcodeNote/wiki/91.-Decode-Ways)
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
 * [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
-* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
 * [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV)
- 
+* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
+
 string partition
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
