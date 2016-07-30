@@ -44,6 +44,7 @@ enumeration
 * [256. Paint House](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) 
 * [265. Paint House II](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) (use input memory) 
 * [276. Paint Fence](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) 
+* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
 
 range sum
 * [303. Range Sum Query Immutable](https://github.com/PuChen0211/leetcodeNote/wiki/303.-Range-Sum-Query---Immutable) 
@@ -63,7 +64,6 @@ stock
 
 others
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
-* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
 * [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy)
 
 2D
