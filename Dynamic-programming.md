@@ -13,6 +13,7 @@ core:
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
 * [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
 * [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
+* [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV)
  
 string partition
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
