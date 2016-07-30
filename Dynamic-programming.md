@@ -17,7 +17,6 @@ string partition
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/leetcodeNote/wiki/131.-Palindrome-Partitioning) (backtracking)
-* [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
 
 math
 * [279. Perfect Squares](https://github.com/PuChen0211/leetcodeNote/wiki/279.-Perfect-Squares) 
@@ -87,6 +86,7 @@ string match
 * [161. One Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/161.-One-Edit-Distance) (two pointers)
 * [115. Distinct Subsequences](https://github.com/PuChen0211/leetcodeNote/wiki/115.-Distinct-Subsequences) (rolling array)
 * [97. Interleaving String](https://github.com/PuChen0211/leetcodeNote/wiki/97.-Interleaving-String) (rolling array)
+* [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
 
 matrix
 * [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square)
