@@ -1,7 +1,5 @@
 quick sort
-*
 
-quick selection
 
 merge sort
 
