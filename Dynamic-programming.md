@@ -22,8 +22,8 @@ math
 * [279. Perfect Squares](https://github.com/PuChen0211/leetcodeNote/wiki/279.-Perfect-Squares) 
 * [204. Count Primes](https://github.com/PuChen0211/leetcodeNote/wiki/204.-Count-Primes)
 * [338. Counting Bits](https://github.com/PuChen0211/leetcodeNote/wiki/338.-Counting-Bits) ([191. Number of 1 Bits](https://github.com/PuChen0211/leetcodeNote/wiki/191.-Number-of-1-Bits))
-* [263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)
-* [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
+
+* [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)，[23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
 * [357. Count Numbers with Unique Digits](https://github.com/PuChen0211/leetcodeNote/wiki/357.-Count-Numbers-with-Unique-Digits)
 * [368. Largest Divisible Subset](https://github.com/PuChen0211/leetcodeNote/wiki/368.-Largest-Divisible-Subset)
