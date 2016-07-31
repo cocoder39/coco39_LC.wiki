@@ -80,6 +80,7 @@ void quickSort(vector<int>& a) {
 
 int main(){
     vector<int> a{7, 8, 30, 4, 5, 8, 19};
+    cout << quickSelect(a, 7) << endl;
     return 0;
 }
 ```
