@@ -4,7 +4,7 @@
 
 [Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) (28, 29)
 
-sort (30)
+[Sort](https://github.com/PuChen0211/leetcodeNote/wiki/Sort)
 
 binary search (31)
 
