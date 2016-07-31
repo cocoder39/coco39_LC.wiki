@@ -2,7 +2,7 @@
 
 [Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
 
-[Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) (28, 29)
+[Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) 
 
 [Sort](https://github.com/PuChen0211/leetcodeNote/wiki/Sort)
 
