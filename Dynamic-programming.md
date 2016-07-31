@@ -22,23 +22,23 @@ core:
 * [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)，[23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
 
+enumeration  
+* [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
+* [213. House Robber II](https://github.com/PuChen0211/leetcodeNote/wiki/213.-House-Robber-II)
+* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) 
+* [256. Paint House](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) 
+* [265. Paint House II](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) (use input memory) 
+* [276. Paint Fence](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) 
+
 longest increasing sequence
 * [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
 * [334. Increasing Triplet Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/334.-Increasing-Triplet-Subsequence)
 * [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
 
-[catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx))
-* [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) (BST)
-* [95. Unique Binary Search Trees II](https://github.com/PuChen0211/leetcodeNote/wiki/95.-Unique-Binary-Search-Trees-II) (recursion)
+recursion
+* [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) ([catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx)))
+* [95. Unique Binary Search Trees II](https://github.com/PuChen0211/leetcodeNote/wiki/95.-Unique-Binary-Search-Trees-II) 
 * [241. Different Ways to Add Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/241.-Different-Ways-to-Add-Parentheses) (not DP, recursion)
-
-enumeration  
-* [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
-* [213. House Robber II](https://github.com/PuChen0211/leetcodeNote/wiki/213.-House-Robber-II)
-* [256. Paint House](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) 
-* [265. Paint House II](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) (use input memory) 
-* [276. Paint Fence](https://github.com/PuChen0211/Leetcode-Note/wiki/276.-Paint-Fence) 
-* [376. Wiggle Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/376.-Wiggle-Subsequence) (dp / greedy)
 
 range sum
 * [303. Range Sum Query Immutable](https://github.com/PuChen0211/leetcodeNote/wiki/303.-Range-Sum-Query---Immutable) 
@@ -58,7 +58,7 @@ stock
 
 others
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
-* [boom enemy](https://github.com/PuChen0211/Leetcode-Note/wiki/361.-Bomb-Enemy)
+* [361. Bomb Enemy](https://github.com/PuChen0211/leetcodeNote/wiki/361.-Bomb-Enemy)
 
 2D
 * [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
