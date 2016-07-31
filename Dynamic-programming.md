@@ -30,11 +30,6 @@ enumeration
 * [256. Paint House](https://github.com/PuChen0211/Leetcode-Note/wiki/256.-Paint-House) 
 * [265. Paint House II](https://github.com/PuChen0211/Leetcode-Note/wiki/265.-Paint-House-II) (use input memory) 
 
-longest increasing sequence
-* [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
-* [334. Increasing Triplet Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/334.-Increasing-Triplet-Subsequence)
-* [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
-
 recursion
 * [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) ([catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx)))
 * [95. Unique Binary Search Trees II](https://github.com/PuChen0211/leetcodeNote/wiki/95.-Unique-Binary-Search-Trees-II) 
@@ -56,12 +51,18 @@ stock
 * [188. Best Time to Buy and Sell Stock IV](https://github.com/PuChen0211/leetcodeNote/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV) (Kadane algorithm / enumerate state)
 * [309. Best Time to Buy and Sell Stock with Cooldown](https://github.com/PuChen0211/leetcodeNote/wiki/309.-Best-Time-to-Buy-and-Sell-Stock-with-Cooldown) (enumerate state)
 
+longest increasing sequence
+* [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
+* [334. Increasing Triplet Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/334.-Increasing-Triplet-Subsequence)
+* [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
+
 others
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
 * [361. Bomb Enemy](https://github.com/PuChen0211/leetcodeNote/wiki/361.-Bomb-Enemy)
 
 2D
 * [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
+* [375. Guess Number Higher or Lower II](https://github.com/PuChen0211/leetcodeNote/wiki/375.-Guess-Number-Higher-or-Lower-II) (minmax)
 
 math 
 * [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
@@ -86,9 +87,6 @@ matrix
 * [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square)
 * [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack)
 * [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) ([84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
-
-minmax
-* [375. Guess Number Higher or Lower II](https://github.com/PuChen0211/leetcodeNote/wiki/375.-Guess-Number-Higher-or-Lower-II)
 
 3D
 
