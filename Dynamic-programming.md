@@ -62,8 +62,6 @@ others
 * [361. Bomb Enemy](https://github.com/PuChen0211/leetcodeNote/wiki/361.-Bomb-Enemy)
 
 2D
-* [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
-* [375. Guess Number Higher or Lower II](https://github.com/PuChen0211/leetcodeNote/wiki/375.-Guess-Number-Higher-or-Lower-II) (minmax)
 
 string match
 * [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
@@ -72,7 +70,6 @@ string match
 * [161. One Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/161.-One-Edit-Distance) (two pointers)
 * [115. Distinct Subsequences](https://github.com/PuChen0211/leetcodeNote/wiki/115.-Distinct-Subsequences) (rolling array)
 * [97. Interleaving String](https://github.com/PuChen0211/leetcodeNote/wiki/97.-Interleaving-String) (rolling array)
-* [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
 
 matrix
 * [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) (path)
@@ -83,6 +80,12 @@ matrix
 * [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square) (height)
 * [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack) 
 * [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) (height, [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
+
+1d to 2d
+* [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
+* [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
+* [375. Guess Number Higher or Lower II](https://github.com/PuChen0211/leetcodeNote/wiki/375.-Guess-Number-Higher-or-Lower-II) (minmax)
+
 
 3D
 
