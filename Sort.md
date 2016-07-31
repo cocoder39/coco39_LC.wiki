@@ -1,4 +1,4 @@
-quick sort
+[quick sort](https://github.com/PuChen0211/leetcodeNote/wiki/quick-sort)
 * [86. Partition List](https://github.com/PuChen0211/Leetcode-Note/wiki/86.-Partition-List) (partition)
 
 [merge sort](https://github.com/PuChen0211/leetcodeNote/wiki/merge-sort)
