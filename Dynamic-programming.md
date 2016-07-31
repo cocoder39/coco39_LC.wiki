@@ -21,6 +21,7 @@ core:
 * [204. Count Primes](https://github.com/PuChen0211/leetcodeNote/wiki/204.-Count-Primes)
 * [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)，[23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
+* [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
 
 enumeration  
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
@@ -64,16 +65,6 @@ others
 * [312. Burst Balloons](https://github.com/PuChen0211/leetcodeNote/wiki/312.-Burst-Balloons)
 * [375. Guess Number Higher or Lower II](https://github.com/PuChen0211/leetcodeNote/wiki/375.-Guess-Number-Higher-or-Lower-II) (minmax)
 
-math 
-* [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
-
-path
-* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) 
-* [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths) (rolling array, combination number)
-* [63. Unique Paths II](https://github.com/PuChen0211/leetcodeNote/wiki/63.-Unique-Paths-II) (rolling array)
-* [64. Minimum Path Sum](https://github.com/PuChen0211/leetcodeNote/wiki/64.-Minimum-Path-Sum) (rolling array)
-* [174. Dungeon Game](https://github.com/PuChen0211/leetcodeNote/wiki/174.-Dungeon-Game) (rolling array)
-
 string match
 * [10. Regular Expression Matching](https://github.com/PuChen0211/leetcodeNote/wiki/10.-Regular-Expression-Matching)
 * [44. Wildcard Matching](https://github.com/PuChen0211/leetcodeNote/wiki/44.-Wildcard-Matching) (rolling array, add two pointers later)
@@ -84,9 +75,14 @@ string match
 * [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
 
 matrix
-* [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square)
-* [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack)
-* [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) ([84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
+* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) (path)
+* [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths) (rolling array, combination number) (path)
+* [63. Unique Paths II](https://github.com/PuChen0211/leetcodeNote/wiki/63.-Unique-Paths-II) (path, rolling array)
+* [64. Minimum Path Sum](https://github.com/PuChen0211/leetcodeNote/wiki/64.-Minimum-Path-Sum) (path, rolling array)
+* [174. Dungeon Game](https://github.com/PuChen0211/leetcodeNote/wiki/174.-Dungeon-Game) (path, rolling array)
+* [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square) (height)
+* [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack) 
+* [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) (height, [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
 
 3D
 
