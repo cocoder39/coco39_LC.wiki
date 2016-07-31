@@ -1,3 +1,25 @@
+key words: array, comparison sort, unstable. average time is O(n * log n), worst time is O(n ^ 2)
+
+* choice of pivot
+
+choose min/max value from an already sorted causes worst-case. One better way is choosing the median of first, middle and last element. a even stronger tule, for larger arrays, is to pick median(median(first 1/3), median(middle 1/3), median(final 1/3))
+
+* repeated elements
+
+when all elements are equal, at each recursion, left partition is empty and right partition decrease by only one element. Hence time is O(n ^ 2). To solve this problem, a O(n) partition routine can separated the elements into three groups: less than pivot, equal to pivot, and greater than pivot. so only less-than and greater-than partitions need to be recursively sorted. In this way, we modify partition routine, which returns less-than index and greater-than index. 
+
+* worst case
+
+worst case occurs when the pivot divides the list into two sublists of size 0 and n - 1. It happens if pivot is the min/max element, or all elements are equal
+
+* average case
+
+T(n) = 2T(n/2) + O(n) = O(n * log n)
+
+* space complexity 
+
+in place sort an array, if O(log n) because of recursion call stack. 
+
 ```
 #include <iostream>
 #include <vector>
