@@ -21,6 +21,6 @@ interval
 * [252. Meeting Rooms](https://github.com/PuChen0211/leetcodeNote/wiki/252.-Meeting-Rooms) (greedy)
 * [253. Meeting Rooms II](https://github.com/PuChen0211/leetcodeNote/wiki/253.-Meeting-Rooms-II) (greedy / heap)
 * [56. Merge Intervals](https://github.com/PuChen0211/leetcodeNote/wiki/56.-Merge-Intervals)
-
+* [57. Insert Interval](https://github.com/PuChen0211/leetcodeNote/wiki/57.-Insert-Interval)
 
 
