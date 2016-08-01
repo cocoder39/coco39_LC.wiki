@@ -14,6 +14,9 @@ bucket sort
 insertion sort
 * [147. Insertion Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/147.-Insertion-Sort-List)
 
+customize comparator
+* [179. Largest Number](https://github.com/PuChen0211/leetcodeNote/wiki/179.-Largest-Number)
+
 
 
 
