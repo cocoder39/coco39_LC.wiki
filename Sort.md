@@ -18,8 +18,9 @@ customize comparator
 * [179. Largest Number](https://github.com/PuChen0211/leetcodeNote/wiki/179.-Largest-Number)
 
 interval
-*
-
+* [252. Meeting Rooms](https://github.com/PuChen0211/leetcodeNote/wiki/252.-Meeting-Rooms) (greedy)
+* [253. Meeting Rooms II](https://github.com/PuChen0211/leetcodeNote/wiki/253.-Meeting-Rooms-II) (greedy / heap)
+* [56. Merge Intervals](https://github.com/PuChen0211/leetcodeNote/wiki/56.-Merge-Intervals)
 
 
 
