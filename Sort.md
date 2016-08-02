@@ -16,6 +16,10 @@ bucket sort (linear time and space)
 insertion sort
 * [147. Insertion Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/147.-Insertion-Sort-List)
 
+wiggle sort
+* [296. Best Meeting Point](https://github.com/PuChen0211/leetcodeNote/wiki/280.-Wiggle-Sort)
+* [324. Wiggle Sort II](https://github.com/PuChen0211/leetcodeNote/wiki/324.-Wiggle-Sort-II)
+
 customize comparator
 * [179. Largest Number](https://github.com/PuChen0211/leetcodeNote/wiki/179.-Largest-Number)
 
