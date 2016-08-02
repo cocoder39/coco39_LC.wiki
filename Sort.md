@@ -10,6 +10,7 @@ heap sort
 * [23. Merge k Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/23.-Merge-k-Sorted-Lists) (merge 2  lists/ heap sort)
 
 bucket sort (linear time and space)
+* [274. H-Index](https://github.com/PuChen0211/leetcodeNote/wiki/274.-H-Index)
 * [164. Maximum Gap](https://github.com/PuChen0211/leetcodeNote/wiki/164.-Maximum-Gap)
 
 insertion sort
