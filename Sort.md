@@ -23,4 +23,6 @@ interval
 * [56. Merge Intervals](https://github.com/PuChen0211/leetcodeNote/wiki/56.-Merge-Intervals)
 * [57. Insert Interval](https://github.com/PuChen0211/leetcodeNote/wiki/57.-Insert-Interval)
 
-
+intersection
+* [349. Intersection of Two Arrays](https://github.com/PuChen0211/leetcodeNote/wiki/349.-Intersection-of-Two-Arrays)
+* [350. Intersection of Two Arrays II](https://github.com/PuChen0211/leetcodeNote/wiki/350.-Intersection-of-Two-Arrays-II)
