@@ -19,15 +19,14 @@ insertion sort
 
 wiggle sort
 * [280. Wiggle Sort](https://github.com/PuChen0211/leetcodeNote/wiki/280.-Wiggle-Sort)
-* [324. Wiggle Sort II](https://github.com/PuChen0211/leetcodeNote/wiki/324.-Wiggle-Sort-II)
+* [324. Wiggle Sort II](https://github.com/PuChen0211/leetcodeNote/wiki/324.-Wiggle-Sort-II) (find kth, three-way partition) 
 
 customize comparator
 * [179. Largest Number](https://github.com/PuChen0211/leetcodeNote/wiki/179.-Largest-Number)
 
 interval
 * [252. Meeting Rooms](https://github.com/PuChen0211/leetcodeNote/wiki/252.-Meeting-Rooms) (greedy)
-* [253. Meeting Rooms II](https://github.com/PuChen0211/leetcodeNote/wiki/253.-Meeting-Rooms-II) (find kth, three-way partition) 
-
+* [253. Meeting Rooms II](https://github.com/PuChen0211/leetcodeNote/wiki/253.-Meeting-Rooms-II) (greedy, heap)
 * [56. Merge Intervals](https://github.com/PuChen0211/leetcodeNote/wiki/56.-Merge-Intervals)
 * [57. Insert Interval](https://github.com/PuChen0211/leetcodeNote/wiki/57.-Insert-Interval)
 
