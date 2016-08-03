@@ -13,6 +13,7 @@ heap sort
 bucket sort (linear time and space)
 * [274. H-Index](https://github.com/PuChen0211/leetcodeNote/wiki/274.-H-Index)
 * [164. Maximum Gap](https://github.com/PuChen0211/leetcodeNote/wiki/164.-Maximum-Gap)
+* [296. Best Meeting Point](https://github.com/PuChen0211/Pu211_LC/wiki/296.-Best-Meeting-Point)
 
 insertion sort
 * [147. Insertion Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/147.-Insertion-Sort-List)
