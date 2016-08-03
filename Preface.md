@@ -6,7 +6,7 @@
 
 [Sort](https://github.com/PuChen0211/leetcodeNote/wiki/Sort)
 
-binary search (31)
+[Binary search](https://github.com/PuChen0211/Pu211_LC/wiki/Binary-search)
 
 dfs (1, 2)
 
@@ -57,13 +57,7 @@ dfs
 shortest distance bfs
 * [walls and gates](https://github.com/PuChen0211/Leetcode-Note/wiki/286.-Walls-and-Gates) (E) [shortest distance from all buildings](https://github.com/PuChen0211/Leetcode-Note/wiki/317.-Shortest-Distance-from-All-Buildings) (H)
 
-sort
-* [wiggle sort](https://github.com/PuChen0211/Leetcode-Note/wiki/280.-Wiggle-Sort) (E) [wiggle sort ii](https://github.com/PuChen0211/Leetcode-Note/wiki/324.-Wiggle-Sort-II) (H)
-* [meeting room](https://github.com/PuChen0211/Leetcode-Note/wiki/252.-Meeting-Rooms) (E) [meeting room ii](https://github.com/PuChen0211/Leetcode-Note/wiki/253.-Meeting-Rooms-II) (M)
-* [meeting point](https://github.com/PuChen0211/Leetcode-Note/wiki/296.-Best-Meeting-Point) (E)
-
 two pointers
-* [intersection of two arrays](https://github.com/PuChen0211/Leetcode-Note/wiki/349.-Intersection-of-Two-Arrays) (E) [intersection of two arrays ii](https://github.com/PuChen0211/Leetcode-Note/wiki/350.-Intersection-of-Two-Arrays-II) (E)
 * [reverse vowels](https://github.com/PuChen0211/Leetcode-Note/wiki/345.-Reverse-Vowels-of-a-String) (E)
 * [sort transformed array](https://github.com/PuChen0211/Leetcode-Note/wiki/360.-Sort-Transformed-Array) (E)
 
