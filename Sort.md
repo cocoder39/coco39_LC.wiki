@@ -1,6 +1,6 @@
 [quick sort](https://github.com/PuChen0211/leetcodeNote/wiki/quick-sort) ([wiki](https://en.wikipedia.org/wiki/Quicksort#Repeated_elements))
 * [86. Partition List](https://github.com/PuChen0211/Leetcode-Note/wiki/86.-Partition-List) (partition)
-* [75. Sort Colors](https://github.com/PuChen0211/leetcodeNote/wiki/75.-Sort-Colors) (partition repeated elements)
+* [75. Sort Colors](https://github.com/PuChen0211/leetcodeNote/wiki/75.-Sort-Colors) (three-way partition, repeated elements)
 * [215. Kth Largest Element in an Array](https://github.com/PuChen0211/leetcodeNote/wiki/215.-Kth-Largest-Element-in-an-Array) (two-way partition, binary search)
 
 [merge sort](https://github.com/PuChen0211/leetcodeNote/wiki/merge-sort)
@@ -26,7 +26,8 @@ customize comparator
 
 interval
 * [252. Meeting Rooms](https://github.com/PuChen0211/leetcodeNote/wiki/252.-Meeting-Rooms) (greedy)
-* [253. Meeting Rooms II](https://github.com/PuChen0211/leetcodeNote/wiki/253.-Meeting-Rooms-II) (greedy / heap)
+* [253. Meeting Rooms II](https://github.com/PuChen0211/leetcodeNote/wiki/253.-Meeting-Rooms-II) (find kth, three-way partition) 
+
 * [56. Merge Intervals](https://github.com/PuChen0211/leetcodeNote/wiki/56.-Merge-Intervals)
 * [57. Insert Interval](https://github.com/PuChen0211/leetcodeNote/wiki/57.-Insert-Interval)
 
