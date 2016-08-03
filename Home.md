@@ -1,1 +1,1 @@
-Welcome to Pu211 wiki!
+Welcome to Pu211_LC wiki!
