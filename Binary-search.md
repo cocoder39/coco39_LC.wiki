@@ -10,6 +10,7 @@ double
 
 matrix
 * [74. Search a 2D Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/74.-Search-a-2D-Matrix)
+* [240. Search a 2D Matrix II](https://github.com/PuChen0211/Pu211_LC/wiki/240.-Search-a-2D-Matrix-II)
 
 find Kth
 * [4. Median of Two Sorted Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/4.-Median-of-Two-Sorted-Arrays)
