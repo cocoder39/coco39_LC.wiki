@@ -1,5 +1,10 @@
+binary
 * [278. First Bad Version](https://github.com/PuChen0211/Pu211_LC/wiki/278.-First-Bad-Version)
 * [374. Guess Number Higher or Lower](https://github.com/PuChen0211/Pu211_LC/wiki/374.-Guess-Number-Higher-or-Lower)
+* [69. Sqrt(x)](https://github.com/PuChen0211/Pu211_LC/wiki/69.-Sqrt(x))
+
+double
+* [50. Pow(x, n)](https://github.com/PuChen0211/Pu211_LC/wiki/50.-Pow(x,-n))
 
 find Kth
 * [4. Median of Two Sorted Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/4.-Median-of-Two-Sorted-Arrays)
