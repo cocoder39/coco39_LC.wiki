@@ -2,6 +2,7 @@ binary
 * [278. First Bad Version](https://github.com/PuChen0211/Pu211_LC/wiki/278.-First-Bad-Version)
 * [374. Guess Number Higher or Lower](https://github.com/PuChen0211/Pu211_LC/wiki/374.-Guess-Number-Higher-or-Lower)
 * [69. Sqrt(x)](https://github.com/PuChen0211/Pu211_LC/wiki/69.-Sqrt(x))
+* [34. Search for a Range](https://github.com/PuChen0211/Pu211_LC/wiki/34.-Search-for-a-Range)
 
 double
 * [50. Pow(x, n)](https://github.com/PuChen0211/Pu211_LC/wiki/50.-Pow(x,-n))
