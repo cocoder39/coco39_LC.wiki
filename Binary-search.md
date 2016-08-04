@@ -8,5 +8,8 @@ double
 * [50. Pow(x, n)](https://github.com/PuChen0211/Pu211_LC/wiki/50.-Pow(x,-n))
 * [29. Divide Two Integers](https://github.com/PuChen0211/Pu211_LC/wiki/29.-Divide-Two-Integers)
 
+matrix
+* [74. Search a 2D Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/74.-Search-a-2D-Matrix)
+
 find Kth
 * [4. Median of Two Sorted Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/4.-Median-of-Two-Sorted-Arrays)
