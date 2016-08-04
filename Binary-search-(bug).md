@@ -8,3 +8,10 @@ there are several places we need pay attention when coding binary search.
 > case 2: 'mid = start + (end - start) / 2 >= start + 2 /2 > start', getting rid or above problem.
  
 > Since `start + (end - start) > start + (end - start) / 2`, `end > mid` in both cases
+
+a template is 
+```
+int start = 0, end = n - 1;
+int mid = start + (end - start) / 2;
+```
+both `start = mid` and `end = mid` are bug-free updating. 
