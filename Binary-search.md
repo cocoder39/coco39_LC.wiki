@@ -13,6 +13,8 @@ matrix
 * [240. Search a 2D Matrix II](https://github.com/PuChen0211/Pu211_LC/wiki/240.-Search-a-2D-Matrix-II)
 
 rotate sorted array
+* [153. Find Minimum in Rotated Sorted Array](https://github.com/PuChen0211/Pu211_LC/wiki/153.-Find-Minimum-in-Rotated-Sorted-Array)
+* [154. Find Minimum in Rotated Sorted Array II](https://github.com/PuChen0211/Pu211_LC/wiki/154.-Find-Minimum-in-Rotated-Sorted-Array-II)
 
 
 find Kth
