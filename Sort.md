@@ -8,7 +8,8 @@
 * [148. Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/148.-Sort-List) 
 
 heap sort
-* [23. Merge k Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/23.-Merge-k-Sorted-Lists) (merge 2  lists/ heap sort)
+* [23. Merge k Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/23.-Merge-k-Sorted-Lists) (merge 2  lists/ heap)
+* [378. Kth Smallest Element in a Sorted Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/378.-Kth-Smallest-Element-in-a-Sorted-Matrix) (comparator)
 
 bucket sort (linear time and space)
 * [274. H-Index](https://github.com/PuChen0211/leetcodeNote/wiki/274.-H-Index)
