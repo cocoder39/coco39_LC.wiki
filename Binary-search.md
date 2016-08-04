@@ -1,4 +1,4 @@
-binary
+[binary](https://github.com/PuChen0211/Pu211_LC/wiki/Binary-search-(bug))
 * [278. First Bad Version](https://github.com/PuChen0211/Pu211_LC/wiki/278.-First-Bad-Version)
 * [374. Guess Number Higher or Lower](https://github.com/PuChen0211/Pu211_LC/wiki/374.-Guess-Number-Higher-or-Lower)
 * [69. Sqrt(x)](https://github.com/PuChen0211/Pu211_LC/wiki/69.-Sqrt(x))
@@ -11,6 +11,9 @@ double
 matrix
 * [74. Search a 2D Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/74.-Search-a-2D-Matrix)
 * [240. Search a 2D Matrix II](https://github.com/PuChen0211/Pu211_LC/wiki/240.-Search-a-2D-Matrix-II)
+
+rotate sorted array
+
 
 find Kth
 * [4. Median of Two Sorted Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/4.-Median-of-Two-Sorted-Arrays)
