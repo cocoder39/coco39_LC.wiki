@@ -12,7 +12,7 @@ dfs (1, 2)
 
 bfs (3)
 
-* [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
+[Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 
 graph (5)
 
