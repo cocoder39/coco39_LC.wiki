@@ -8,9 +8,7 @@
 
 [Binary search](https://github.com/PuChen0211/Pu211_LC/wiki/Binary-search)
 
-dfs (1, 2)
-
-bfs (3)
+[DFS / BFS](https://github.com/PuChen0211/Pu211_LC/wiki/DFS---BFS)
 
 [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 
