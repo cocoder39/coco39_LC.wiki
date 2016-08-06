@@ -21,11 +21,11 @@ rotate sorted array
 * [33. Search in Rotated Sorted Array](https://github.com/PuChen0211/Pu211_LC/wiki/33.-Search-in-Rotated-Sorted-Array)
 * [81. Search in Rotated Sorted Array II](https://github.com/PuChen0211/Pu211_LC/wiki/81.-Search-in-Rotated-Sorted-Array-II)
 
-range sum
+range sum DP
 * [363. Max Sum of Rectangle No Larger Than K](https://github.com/PuChen0211/leetcodeNote/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K)
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum) (two pointers / binary search)
 
-longest increasing sequence
+longest increasing sequence DP
 * [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
 * [334. Increasing Triplet Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/334.-Increasing-Triplet-Subsequence)
 * [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
