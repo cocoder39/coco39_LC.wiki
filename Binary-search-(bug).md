@@ -23,5 +23,5 @@ template 2
 start = 0, end = n; //[start, end)
 while (start < end) //start == end when breaking
 ```
-`start = mid + 1`, `end = mid`, `end = mid + 1` are fine, but be careful about `start = mid`, where `mid` should come from `mid = start + (end - start + 1) / 2` rather than `mid = start + (end - start) / 2`
+maintain the open/close of searching range when updating `start` and `end`. `start = mid + 1`, `end = mid`, `end = mid + 1` are fine, but be careful about `start = mid`, where `mid` should come from `mid = start + (end - start + 1) / 2` rather than `mid = start + (end - start) / 2`. return `start` at the end.
 
