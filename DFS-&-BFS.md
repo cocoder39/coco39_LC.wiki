@@ -5,6 +5,6 @@ DFS
 combination
 
 permutation
-
+* [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
 
 BFS
