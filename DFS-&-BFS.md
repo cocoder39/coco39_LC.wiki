@@ -4,6 +4,7 @@ DFS
 
 combination
 * [77. Combinations](https://github.com/PuChen0211/Pu211_LC/wiki/77.-Combinations)
+* [39. Combination Sum](https://github.com/PuChen0211/Pu211_LC/wiki/39.-Combination-Sum)
 
 permutation
 * [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
