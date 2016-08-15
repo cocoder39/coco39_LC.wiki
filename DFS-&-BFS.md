@@ -5,10 +5,10 @@ DFS
 combination
 * [17. Letter Combinations of a Phone Number](https://github.com/PuChen0211/Pu211_LC/wiki/17.-Letter-Combinations-of-a-Phone-Number)
 * [22. Generate Parentheses](https://github.com/PuChen0211/Pu211_LC/wiki/22.-Generate-Parentheses)
-* [254. Factor Combinations](https://github.com/PuChen0211/Pu211_LC/wiki/254.-Factor-Combinations)
-* [77. Combinations](https://github.com/PuChen0211/Pu211_LC/wiki/77.-Combinations)
-* [39. Combination Sum](https://github.com/PuChen0211/Pu211_LC/wiki/39.-Combination-Sum)
-* [40. Combination Sum II](https://github.com/PuChen0211/Pu211_LC/wiki/40.-Combination-Sum-II)
+* [254. Factor Combinations](https://github.com/PuChen0211/Pu211_LC/wiki/254.-Factor-Combinations) (avoid duplication)
+* [77. Combinations](https://github.com/PuChen0211/Pu211_LC/wiki/77.-Combinations) 
+* [39. Combination Sum](https://github.com/PuChen0211/Pu211_LC/wiki/39.-Combination-Sum) (avoid duplication)
+* [40. Combination Sum II](https://github.com/PuChen0211/Pu211_LC/wiki/40.-Combination-Sum-II) (avoid duplication)
 
 permutation
 * [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
