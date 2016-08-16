@@ -1,7 +1,7 @@
 DFS
 
-* [200. Number of Islands](https://github.com/PuChen0211/Pu211_LC/wiki/200.-Number-of-Islands)
-* [79. Word Search](https://github.com/PuChen0211/Pu211_LC/wiki/79.-Word-Search)
+* [200. Number of Islands](https://github.com/PuChen0211/Pu211_LC/wiki/200.-Number-of-Islands) (follow up is union find)
+* [79. Word Search](https://github.com/PuChen0211/Pu211_LC/wiki/79.-Word-Search) (follow up is trie)
 * [294. Flip Game II](https://github.com/PuChen0211/Pu211_LC/wiki/294.-Flip-Game-II) (backtracking)
 
 combination
