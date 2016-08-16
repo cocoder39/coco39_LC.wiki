@@ -11,7 +11,7 @@ combination
 * [40. Combination Sum II](https://github.com/PuChen0211/Pu211_LC/wiki/40.-Combination-Sum-II) (avoid duplication)
 * [216. Combination Sum III](https://github.com/PuChen0211/Pu211_LC/wiki/216.-Combination-Sum-III)
 * [377. Combination Sum IV](https://github.com/PuChen0211/Pu211_LC/wiki/377.-Combination-Sum-IV) (dp / dfs)
-
+* [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 permutation
 * [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
 
