@@ -3,6 +3,7 @@ DFS
 * [200. Number of Islands](https://github.com/PuChen0211/Pu211_LC/wiki/200.-Number-of-Islands) (follow up is union find)
 * [79. Word Search](https://github.com/PuChen0211/Pu211_LC/wiki/79.-Word-Search) (follow up is trie)
 * [294. Flip Game II](https://github.com/PuChen0211/Pu211_LC/wiki/294.-Flip-Game-II) (backtracking)
+* [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 
 combination
 * [17. Letter Combinations of a Phone Number](https://github.com/PuChen0211/Pu211_LC/wiki/17.-Letter-Combinations-of-a-Phone-Number)
@@ -13,7 +14,6 @@ combination
 * [40. Combination Sum II](https://github.com/PuChen0211/Pu211_LC/wiki/40.-Combination-Sum-II) (avoid duplication)
 * [216. Combination Sum III](https://github.com/PuChen0211/Pu211_LC/wiki/216.-Combination-Sum-III)
 * [377. Combination Sum IV](https://github.com/PuChen0211/Pu211_LC/wiki/377.-Combination-Sum-IV) (dp / dfs)
-* [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 
 permutation
 * [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
