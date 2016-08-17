@@ -18,5 +18,6 @@ combination
 permutation
 * [31. Next Permutation](https://github.com/PuChen0211/Pu211_LC/wiki/31.-Next-Permutation)
 * [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
+* [47. Permutations II](https://github.com/PuChen0211/Pu211_LC/wiki/47.-Permutations-II)
 
 BFS
