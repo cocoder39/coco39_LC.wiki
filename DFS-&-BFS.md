@@ -16,6 +16,7 @@ combination
 * [377. Combination Sum IV](https://github.com/PuChen0211/Pu211_LC/wiki/377.-Combination-Sum-IV) (dp / dfs)
 
 permutation
+* [31. Next Permutation](https://github.com/PuChen0211/Pu211_LC/wiki/31.-Next-Permutation)
 * [46. Permutations](https://github.com/PuChen0211/Pu211_LC/wiki/46.-Permutations)
 
 BFS
