@@ -1,2 +1,5 @@
 sliding window
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum)
+
+delete
+* [27. Remove Element](https://leetcode.com/problems/remove-element/)
