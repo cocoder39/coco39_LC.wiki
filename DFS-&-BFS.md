@@ -21,4 +21,7 @@ permutation
 * [47. Permutations II](https://github.com/PuChen0211/Pu211_LC/wiki/47.-Permutations-II)
 * [60. Permutation Sequence](https://github.com/PuChen0211/Pu211_LC/wiki/60.-Permutation-Sequence)
 
+bitmask
+* [51. N-Queens](https://github.com/PuChen0211/Pu211_LC/wiki/51.-N-Queens)
+
 BFS
