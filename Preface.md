@@ -12,6 +12,8 @@
 
 [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 
+[Design](https://github.com/PuChen0211/Pu211_LC/wiki/Design)
+
 graph (5)
 
 trie (6)
