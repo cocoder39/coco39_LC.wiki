@@ -14,6 +14,8 @@
 
 [Design](https://github.com/PuChen0211/Pu211_LC/wiki/Design)
 
+[Bit wise](https://github.com/PuChen0211/Pu211_LC/wiki/Bit-wise)
+
 graph (5)
 
 trie (6)
