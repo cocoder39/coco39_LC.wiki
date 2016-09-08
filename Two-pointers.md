@@ -1,4 +1,5 @@
 sliding window
+* [28. Implement strStr()](https://github.com/PuChen0211/Pu211_LC/wiki/28.-Implement-strStr())
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum)
 
 delete
