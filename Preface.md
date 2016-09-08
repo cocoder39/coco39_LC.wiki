@@ -16,6 +16,8 @@
 
 [Bit wise](https://github.com/PuChen0211/Pu211_LC/wiki/Bit-wise)
 
+[Math](https://github.com/PuChen0211/Pu211_LC/wiki/Math)
+
 graph (5)
 
 trie (6)
