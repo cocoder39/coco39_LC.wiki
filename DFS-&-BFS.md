@@ -26,4 +26,6 @@ bitmask
 * [52. N Queens II](https://github.com/PuChen0211/Pu211_LC/wiki/52.-N-Queens-II)
 
 BFS
+
+shortest path
 * [127. Word Ladder](https://github.com/PuChen0211/Pu211_LC/wiki/127.-Word-Ladder)
