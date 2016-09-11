@@ -4,3 +4,4 @@ hash
 
 stack & queue
 * [232. Implement Queue using Stacks](https://github.com/PuChen0211/Pu211_LC/wiki/232.-Implement-Queue-using-Stacks)
+* [225. Implement Stack using Queues](https://github.com/PuChen0211/Pu211_LC/wiki/225.-Implement-Stack-using-Queues)
