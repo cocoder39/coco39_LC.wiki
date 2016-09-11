@@ -6,3 +6,6 @@ delete
 * [27. Remove Element](https://leetcode.com/problems/remove-element/)
 * [26. Remove Duplicates from Sorted Array](https://github.com/PuChen0211/Pu211_LC/wiki/26.-Remove-Duplicates-from-Sorted-Array)
 * [283. Move Zeroes](https://github.com/PuChen0211/Pu211_LC/wiki/283.-Move-Zeroes)
+
+tow sum
+* [1. Two Sum](https://github.com/PuChen0211/Pu211_LC/wiki/1.-Two-Sum)
