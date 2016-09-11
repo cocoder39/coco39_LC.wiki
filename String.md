@@ -1,1 +1,1 @@
-*
+[14. Longest Common Prefix](https://github.com/PuChen0211/Pu211_LC/wiki/14.-Longest-Common-Prefix)
