@@ -12,6 +12,8 @@
 
 [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 
+[String](https://github.com/PuChen0211/Pu211_LC/wiki/String)
+
 [Design](https://github.com/PuChen0211/Pu211_LC/wiki/Design)
 
 [Bit wise](https://github.com/PuChen0211/Pu211_LC/wiki/Bit-wise)
