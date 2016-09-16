@@ -20,13 +20,11 @@
 
 [Math](https://github.com/PuChen0211/Pu211_LC/wiki/Math)
 
+[Union find](https://github.com/PuChen0211/Pu211_LC/wiki/Union-find)
+
 graph (5)
 
 trie (6)
-
-string (7, 8)
-
-union find (9)
 
 binary index tree (10)
 
