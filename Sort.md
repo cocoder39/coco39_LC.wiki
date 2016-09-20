@@ -13,6 +13,7 @@ heap sort
 * [373. Find K Pairs with Smallest Sums](https://github.com/PuChen0211/Pu211_LC/wiki/373.-Find-K-Pairs-with-Smallest-Sums)
 
 bucket sort (linear time and space)
+* [49. Group Anagrams](https://github.com/PuChen0211/Pu211_LC/wiki/49.-Group-Anagrams)
 * [274. H-Index](https://github.com/PuChen0211/leetcodeNote/wiki/274.-H-Index)
 * [164. Maximum Gap](https://github.com/PuChen0211/leetcodeNote/wiki/164.-Maximum-Gap)
 * [296. Best Meeting Point](https://github.com/PuChen0211/Pu211_LC/wiki/296.-Best-Meeting-Point)
