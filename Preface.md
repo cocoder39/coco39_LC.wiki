@@ -22,6 +22,8 @@
 
 [Union find](https://github.com/PuChen0211/Pu211_LC/wiki/Union-find)
 
+[Array](https://github.com/PuChen0211/Pu211_LC/wiki/Array)
+
 graph (5)
 
 trie (6)
