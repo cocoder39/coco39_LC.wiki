@@ -1,5 +1,7 @@
 [14. Longest Common Prefix](https://github.com/PuChen0211/Pu211_LC/wiki/14.-Longest-Common-Prefix)
 
+for dirty problem, try a dirty example, then find out clue. 
+
 reverse
 * [344. Reverse String](https://github.com/PuChen0211/Pu211_LC/wiki/344.-Reverse-String) (two pointers, divid-and-conquer)
 * [189. Rotate Array](https://github.com/PuChen0211/Pu211_LC/wiki/189.-Rotate-Array)
