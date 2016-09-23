@@ -12,7 +12,7 @@
 
 [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 
-[String](https://github.com/PuChen0211/Pu211_LC/wiki/String)
+[Array & string](https://github.com/PuChen0211/Pu211_LC/wiki/Array-&-string)
 
 [Design](https://github.com/PuChen0211/Pu211_LC/wiki/Design)
 
@@ -21,8 +21,6 @@
 [Math](https://github.com/PuChen0211/Pu211_LC/wiki/Math)
 
 [Union find](https://github.com/PuChen0211/Pu211_LC/wiki/Union-find)
-
-[Array](https://github.com/PuChen0211/Pu211_LC/wiki/Array)
 
 graph (5)
 
