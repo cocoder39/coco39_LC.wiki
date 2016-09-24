@@ -1,5 +1,3 @@
-[14. Longest Common Prefix](https://github.com/PuChen0211/Pu211_LC/wiki/14.-Longest-Common-Prefix)
-
 for dirty problem, try a dirty example, then find out clue. 
 
 reverse
@@ -13,5 +11,6 @@ range
 * [228. Summary Ranges](https://github.com/PuChen0211/Pu211_LC/wiki/228.-Summary-Ranges) (dirty)
 
 intersection
+* [14. Longest Common Prefix](https://github.com/PuChen0211/Pu211_LC/wiki/14.-Longest-Common-Prefix)
 * [349. Intersection of Two Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/349.-Intersection-of-Two-Arrays) (hash, binary search, two pointers)
 * [350. Intersection of Two Arrays II](https://github.com/PuChen0211/Pu211_LC/wiki/350.-Intersection-of-Two-Arrays-II) (hash, binary search, two pointers)
