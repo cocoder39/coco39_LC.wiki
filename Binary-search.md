@@ -35,3 +35,4 @@ longest increasing sequence DP
 
 find Kth
 * [4. Median of Two Sorted Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/4.-Median-of-Two-Sorted-Arrays)
+* [295. Find Median from Data Stream](https://github.com/PuChen0211/Pu211_LC/wiki/295.-Find-Median-from-Data-Stream)
