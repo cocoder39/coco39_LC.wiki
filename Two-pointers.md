@@ -2,6 +2,7 @@ sliding window
 * [28. Implement strStr()](https://github.com/PuChen0211/Pu211_LC/wiki/28.-Implement-strStr())
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum)
 * [76. Minimum Window Substring](https://github.com/PuChen0211/Pu211_LC/wiki/76.-Minimum-Window-Substring)
+* [30. Substring with Concatenation of All Words](https://github.com/PuChen0211/Pu211_LC/wiki/30.-Substring-with-Concatenation-of-All-Words)
 
 delete
 * [27. Remove Element](https://leetcode.com/problems/remove-element/)
