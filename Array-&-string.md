@@ -17,3 +17,6 @@ intersection
 
 shuffle
 * [384. Shuffle an Array](https://github.com/PuChen0211/Pu211_LC/wiki/384.-Shuffle-an-Array)
+
+encode/decode
+* [171. Excel Sheet Column Number](https://github.com/PuChen0211/Pu211_LC/wiki/171.-Excel-Sheet-Column-Number)
