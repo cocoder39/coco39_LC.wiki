@@ -10,4 +10,6 @@ divide and conquer
 ```
 f(n, k) = (f(n - 1, k) + k) % n;
 f(1, k) = 0;
+
+f() return index starting from 0
 ```
