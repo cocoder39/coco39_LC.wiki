@@ -17,3 +17,6 @@ monotonic stack
 
 monotonic queue
 * [239. Sliding Window Maximum](https://github.com/PuChen0211/Pu211_LC/wiki/239.-Sliding-Window-Maximum)
+
+array
+* [348. Design Tic-Tac-Toe](https://github.com/PuChen0211/Pu211_LC/wiki/348.-Design-Tic-Tac-Toe)
