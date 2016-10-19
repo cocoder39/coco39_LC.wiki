@@ -16,3 +16,4 @@ monotonic stack
 * [321. Create Maximum Number](https://github.com/PuChen0211/leetcodeNote/wiki/321.-Create-Maximum-Number)
 
 monotonic queue
+* [239. Sliding Window Maximum](https://github.com/PuChen0211/Pu211_LC/wiki/239.-Sliding-Window-Maximum)
