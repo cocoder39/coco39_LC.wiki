@@ -3,6 +3,9 @@ There are n people standing in a circle waiting to be executed. The counting out
 For example, if n = 5 and k = 2, then the safe position is 3. Firstly, the person at position 2 is killed, then person at position 4 is killed, then person at position 1 is killed. Finally, the person at position 5 is killed. So the person at position 3 survives.
 If n = 7 and k = 3, then the safe position is 4. The persons at positions 3, 6, 2, 7, 5, 1 are killed in order, and person at position 4 survives.
 
+http://www.geeksforgeeks.org/josephus-problem-set-1-a-on-solution/
+https://www.quora.com/Can-someone-explain-the-Josephus-Problem-in-simpler-terms-Is-there-an-equation-to-solve-the-Josephus-Problem
+
 divide and conquer 
 ```
 f(n, k) = (f(n - 1, k) + k) % n;
