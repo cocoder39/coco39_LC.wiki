@@ -28,8 +28,6 @@ trie (6)
 
 binary index tree (10)
 
-[Greedy](https://github.com/PuChen0211/leetcodeNote/wiki/Greedy)
-
 
 
 union find
