@@ -15,9 +15,6 @@ intersection
 * [349. Intersection of Two Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/349.-Intersection-of-Two-Arrays) (hash, binary search, two pointers)
 * [350. Intersection of Two Arrays II](https://github.com/PuChen0211/Pu211_LC/wiki/350.-Intersection-of-Two-Arrays-II) (hash, binary search, two pointers)
 
-shuffle
-* [384. Shuffle an Array](https://github.com/PuChen0211/Pu211_LC/wiki/384.-Shuffle-an-Array)
-
 matrix
 * [73. Set Matrix Zeroes](https://github.com/PuChen0211/Pu211_LC/wiki/73.-Set-Matrix-Zeroes)
 * [54. Spiral Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/54.-Spiral-Matrix)
