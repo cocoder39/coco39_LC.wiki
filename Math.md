@@ -7,5 +7,5 @@ encode/decode
 geometric
 * [223. Rectangle Area](https://github.com/PuChen0211/Pu211_LC/wiki/223.-Rectangle-Area)
 
-sampling
+randomize 
 * [384. Shuffle an Array](https://github.com/PuChen0211/Pu211_LC/wiki/384.-Shuffle-an-Array)
