@@ -9,3 +9,4 @@ geometric
 
 randomize 
 * [384. Shuffle an Array](https://github.com/PuChen0211/Pu211_LC/wiki/384.-Shuffle-an-Array)
+* [398. Random Pick Index](https://github.com/PuChen0211/Pu211_LC/wiki/398.-Random-Pick-Index)
