@@ -25,7 +25,7 @@ rotate sorted array
 
 range sum DP
 * [363. Max Sum of Rectangle No Larger Than K](https://github.com/PuChen0211/leetcodeNote/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K)
-* [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum) (two pointers / binary search)
+* [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum) (two pointers / binary search) vs [325. Maximum Size Subarray Sum Equals k](https://github.com/PuChen0211/Pu211_LC/wiki/325.-Maximum-Size-Subarray-Sum-Equals-k) (consider negative or not)
 * [410. Split Array Largest Sum](https://github.com/PuChen0211/Pu211_LC/wiki/410.-Split-Array-Largest-Sum)
 
 longest increasing sequence DP
