@@ -22,3 +22,6 @@ matrix
 read4
 * [157. Read N Characters Given Read4](https://github.com/PuChen0211/Pu211_LC/wiki/157.-Read-N-Characters-Given-Read4)
 * [158. Read N Characters Given Read4 II - Call multiple times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/)
+
+array
+* [277. Find the Celebrity](https://github.com/PuChen0211/Pu211_LC/wiki/277.-Find-the-Celebrity)
