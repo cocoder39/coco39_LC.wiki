@@ -25,6 +25,10 @@ permutation
 * [267. Palindrome Permutation II](https://github.com/PuChen0211/Pu211_LC/wiki/267.-Palindrome-Permutation-II) ([266. Palindrome Permutation](https://github.com/PuChen0211/Pu211_LC/wiki/266.-Palindrome-Permutation) + [47. Permutations II](https://github.com/PuChen0211/Pu211_LC/wiki/47.-Permutations-II))
 * [60. Permutation Sequence](https://github.com/PuChen0211/Pu211_LC/wiki/60.-Permutation-Sequence)
 
+set
+* [78. Subsets](https://github.com/PuChen0211/Pu211_LC/wiki/78.-Subsets)
+* [90. Subsets II](https://github.com/PuChen0211/Pu211_LC/wiki/90.-Subsets-II)
+
 bitmask
 * [51. N-Queens](https://github.com/PuChen0211/Pu211_LC/wiki/51.-N-Queens)
 * [52. N Queens II](https://github.com/PuChen0211/Pu211_LC/wiki/52.-N-Queens-II)
