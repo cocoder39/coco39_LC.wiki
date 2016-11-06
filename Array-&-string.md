@@ -34,3 +34,6 @@ array
 
 compress and decompress
 * [38. Count and Say](https://github.com/PuChen0211/Pu211_LC/wiki/38.-Count-and-Say)
+
+text justification
+* [68. Text Justification](https://github.com/PuChen0211/Pu211_LC/wiki/68.-Text-Justification)
