@@ -22,7 +22,7 @@
 
 [Union find](https://github.com/PuChen0211/Pu211_LC/wiki/Union-find)
 
-graph (5)
+[Graph](https://github.com/PuChen0211/Pu211_LC/wiki/Graph)
 
 trie (6)
 
