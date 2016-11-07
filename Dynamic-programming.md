@@ -71,6 +71,7 @@ string match
 * [161. One Edit Distance](https://github.com/PuChen0211/leetcodeNote/wiki/161.-One-Edit-Distance) (two pointers)
 * [115. Distinct Subsequences](https://github.com/PuChen0211/leetcodeNote/wiki/115.-Distinct-Subsequences) (rolling array)
 * [97. Interleaving String](https://github.com/PuChen0211/leetcodeNote/wiki/97.-Interleaving-String) (rolling array)
+* [5. Longest Palindromic Substring](https://github.com/PuChen0211/Pu211_LC/wiki/5.-Longest-Palindromic-Substring)
 
 matrix
 * [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) (path)
