@@ -42,3 +42,4 @@ text justification
 stack
 * [227. Basic Calculator II](https://github.com/PuChen0211/Pu211_LC/wiki/227.-Basic-Calculator-II)
 * [224. Basic Calculator](https://github.com/PuChen0211/Pu211_LC/wiki/224.-Basic-Calculator)
+* [388. Longest Absolute File Path](https://github.com/PuChen0211/Pu211_LC/wiki/388.-Longest-Absolute-File-Path)
