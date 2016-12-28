@@ -19,7 +19,8 @@ dfs
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 
 tree
-* [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs, bfs)
+* [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs or bfs)
+* [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs or bfs)
 
 combination
 * [17. Letter Combinations of a Phone Number](https://github.com/PuChen0211/Pu211_LC/wiki/17.-Letter-Combinations-of-a-Phone-Number)
