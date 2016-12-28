@@ -1,14 +1,20 @@
-[Linked list](https://github.com/PuChen0211/Leetcode-Note/wiki/Linked-list)
+Data structure:
 
-[Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
+> [Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
+
+
+
+Algorithm:
+
+> [DFS & BFS](https://github.com/PuChen0211/Pu211_LC/wiki/DFS-&-BFS)
+
+[Linked list](https://github.com/PuChen0211/Leetcode-Note/wiki/Linked-list)
 
 [Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) 
 
 [Sort](https://github.com/PuChen0211/leetcodeNote/wiki/Sort)
 
 [Binary search](https://github.com/PuChen0211/Pu211_LC/wiki/Binary-search)
-
-[DFS & BFS](https://github.com/PuChen0211/Pu211_LC/wiki/DFS-&-BFS)
 
 [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 
