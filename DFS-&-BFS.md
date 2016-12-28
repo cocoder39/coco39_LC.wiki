@@ -11,7 +11,6 @@ shortest path
 * [126. Word Ladder II](https://github.com/PuChen0211/Pu211_LC/wiki/126.-Word-Ladder-II)
 
 dfs
-* [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs, bfs)
 * [419. Battleships in a Board](https://github.com/PuChen0211/Pu211_LC/wiki/419.-Battleships-in-a-Board)
 * [200. Number of Islands](https://github.com/PuChen0211/Pu211_LC/wiki/200.-Number-of-Islands) (follow up is union find)
 * [79. Word Search](https://github.com/PuChen0211/Pu211_LC/wiki/79.-Word-Search) (follow up is trie)
@@ -19,6 +18,8 @@ dfs
 * [294. Flip Game II](https://github.com/PuChen0211/Pu211_LC/wiki/294.-Flip-Game-II) (backtracking)
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 
+tree
+* [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs, bfs)
 
 combination
 * [17. Letter Combinations of a Phone Number](https://github.com/PuChen0211/Pu211_LC/wiki/17.-Letter-Combinations-of-a-Phone-Number)
