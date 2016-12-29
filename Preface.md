@@ -2,7 +2,7 @@ Data structure:
 
 > [Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/tree)
 
-
+> [Union find](https://github.com/PuChen0211/Pu211_LC/wiki/Union-find)
 
 Algorithm:
 
@@ -25,8 +25,6 @@ Algorithm:
 [Bit wise](https://github.com/PuChen0211/Pu211_LC/wiki/Bit-wise)
 
 [Math](https://github.com/PuChen0211/Pu211_LC/wiki/Math)
-
-[Union find](https://github.com/PuChen0211/Pu211_LC/wiki/Union-find)
 
 [Graph](https://github.com/PuChen0211/Pu211_LC/wiki/Graph)
 
