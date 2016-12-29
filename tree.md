@@ -5,7 +5,7 @@ depth
 * [366. Find Leaves of Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/366.-Find-Leaves-of-Binary-Tree) (dfs, bottom-up)
 
 tree property
-* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (dfs)
+* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (recursion + dfs or iteration + stack)
 * [101. Symmetric Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/101.-Symmetric-Tree) (dfs + top-down)
 * [222. Count Complete Tree Nodes](https://github.com/PuChen0211/leetcodeNote/wiki/222.-Count-Complete-Tree-Nodes) (dfs)
 * [250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees) (dfs + bottom-up)
