@@ -18,7 +18,7 @@ dfs
 * [294. Flip Game II](https://github.com/PuChen0211/Pu211_LC/wiki/294.-Flip-Game-II) (backtracking)
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 
-tree
+tree (divide-and-conquer)
 * [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs or bfs)
 * [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs or bfs)
 * [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (top-down dfs or bottom-up dfs)
