@@ -22,6 +22,7 @@ tree
 * [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs or bfs)
 * [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs or bfs)
 * [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (top-down dfs or bottom-up dfs)
+* [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree)
 
 matrix
 * [200. Number of Islands](https://github.com/PuChen0211/Pu211_LC/wiki/200.-Number-of-Islands) ([305. Number of Islands II](https://github.com/PuChen0211/Pu211_LC/wiki/305.-Number-of-Islands-II))
