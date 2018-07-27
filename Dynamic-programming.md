@@ -82,6 +82,7 @@ matrix
 * [221. Maximal Square](https://github.com/PuChen0211/leetcodeNote/wiki/221.-Maximal-Square) (height)
 * [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram) (not dp, monotonically increasing stack) 
 * [85. Maximal Rectangle](https://github.com/PuChen0211/leetcodeNote/wiki/85.-Maximal-Rectangle) (height, [84. Largest Rectangle in Histogram](https://github.com/PuChen0211/leetcodeNote/wiki/84.-Largest-Rectangle-in-Histogram))
+* [750. Number Of Corner Rectangles](https://github.com/PuChen0211/Pu211_LC/wiki/750.-Number-Of-Corner-Rectangles)
 
 1d to 2d
 * [132. Palindrome Partitioning II](https://github.com/PuChen0211/leetcodeNote/wiki/132.-Palindrome-Partitioning-II) 
