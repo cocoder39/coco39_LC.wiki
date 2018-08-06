@@ -22,6 +22,7 @@ core:
 * [264. Ugly Number II](https://github.com/PuChen0211/leetcodeNote/wiki/264.-Ugly-Number-II) ([263. Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/263.-Ugly-Number)，[23. Merge k Sorted Lists](https://github.com/PuChen0211/leetcodeNote/wiki/23.-Merge-k-Sorted-Lists))
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
 * [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
+* [413. Arithmetic Slices](https://github.com/PuChen0211/Pu211_LC/wiki/413.-Arithmetic-Slices)
 
 enumeration  
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
