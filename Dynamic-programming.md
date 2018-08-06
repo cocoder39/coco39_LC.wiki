@@ -73,6 +73,7 @@ string match
 * [115. Distinct Subsequences](https://github.com/PuChen0211/leetcodeNote/wiki/115.-Distinct-Subsequences) (rolling array)
 * [97. Interleaving String](https://github.com/PuChen0211/leetcodeNote/wiki/97.-Interleaving-String) (rolling array)
 * [5. Longest Palindromic Substring](https://github.com/PuChen0211/Pu211_LC/wiki/5.-Longest-Palindromic-Substring)
+* [712. Minimum ASCII Delete Sum for Two Strings](https://github.com/PuChen0211/Pu211_LC/wiki/712.-Minimum-ASCII-Delete-Sum-for-Two-Strings)
 
 matrix
 * [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) (path)
