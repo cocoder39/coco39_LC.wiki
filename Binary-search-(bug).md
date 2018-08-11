@@ -1,5 +1,5 @@
 there are several places we need pay attention when coding binary search. 
-
+1. while condition and its impact on shrinking the searching range
 * one is using `int mid = start + (end - start) / 2` in case of overflow caused by `int mid = (start + end) / 2`
 * sometimes we use `while (start < end)`, sometimes use `while (start + 1 < end)`. Pay attention to the difference. In the first case, `end - start >= 1` inside loop, while `end - start >= 2` in second case. The difference really matters. 
 
@@ -25,3 +25,7 @@ while (start < end) //start == end when breaking
 ```
 maintain the open/close of searching range when updating `start` and `end`. `start = mid + 1`, `end = mid`, `end = mid + 1` are fine, but be careful about `start = mid`, where `mid` should come from `mid = start + (end - start + 1) / 2` rather than `mid = start + (end - start) / 2`. return `start` at the end.
 
+2. while condition overflow
+ `start + 1 < end` or `start + 2 < end` could be overflow, so we need return the target as soon as we find the target in the while loop
+
+3 .pay attention to left and right boundaries. The final result might not be either left or right
