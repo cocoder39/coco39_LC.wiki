@@ -26,6 +26,6 @@ while (start < end) //start == end when breaking
 maintain the open/close of searching range when updating `start` and `end`. `start = mid + 1`, `end = mid`, `end = mid + 1` are fine, but be careful about `start = mid`, where `mid` should come from `mid = start + (end - start + 1) / 2` rather than `mid = start + (end - start) / 2`. return `start` at the end.
 
 2. while condition overflow
- `start + 1 < end` or `start + 2 < end` could be overflow, so we need return the target as soon as we find the target in the while loop
+ `start + 1 < end` or `start + 2 < end` could be overflow,( _so we need return the target as soon as we find the target in the while loop_) , or change it to `end - start > 1`
 
 3 .pay attention to left and right boundaries. The final result might not be either left or right
