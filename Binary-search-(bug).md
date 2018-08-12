@@ -1,3 +1,9 @@
+Use case:
+1. index is bounded and items are sorted
+2. items are not sorted, but are within a range. ex Find the Duplicate Number, 	
+Kth Smallest Element in a Sorted Matrix
+
+Implementation:
 there are several places we need pay attention when coding binary search. 
 1. while condition and its impact on shrinking the searching range
 * one is using `int mid = start + (end - start) / 2` in case of overflow caused by `int mid = (start + end) / 2`
