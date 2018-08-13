@@ -35,3 +35,8 @@ maintain the open/close of searching range when updating `start` and `end`. `sta
  `start + 1 < end` or `start + 2 < end` could be overflow,( _so we need return the target as soon as we find the target in the while loop_) , or change it to `end - start > 1`
 
 3 .pay attention to left and right boundaries. The final result might not be either left or right
+
+
+`high - low > 1` =====> `low < mid = low + (high - low) / 2 < high`
+1. high - low >= 2 ====>  low + (high - low) / 2 > low
+2. suppose high - low = 2k or 2k+1 where k >= 1, then high - mid = high - low - (high - low) / 2 == (high - low) - (high-low)/2 >= 2k - k = k >=1 so high > mid
