@@ -12,3 +12,6 @@ delete
 tow sum
 * [1. Two Sum](https://github.com/PuChen0211/Pu211_LC/wiki/1.-Two-Sum)
 * [15. 3Sum](https://github.com/PuChen0211/Pu211_LC/wiki/15.-3Sum)
+
+others
+* [88. Merge Sorted Array](https://github.com/PuChen0211/Pu211_LC/wiki/88.-Merge-Sorted-Array)
