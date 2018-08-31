@@ -18,6 +18,7 @@ bucket sort (linear time and space)
 * [164. Maximum Gap](https://github.com/PuChen0211/leetcodeNote/wiki/164.-Maximum-Gap)
 * [296. Best Meeting Point](https://github.com/PuChen0211/Pu211_LC/wiki/296.-Best-Meeting-Point)
 * [347. Top K Frequent Elements](https://github.com/PuChen0211/Pu211_LC/wiki/347.-Top-K-Frequent-Elements) (heap / bucket)
+* [451. Sort Characters By Frequency](https://github.com/PuChen0211/Pu211_LC/wiki/451.-Sort-Characters-By-Frequency)
 
 insertion sort
 * [147. Insertion Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/147.-Insertion-Sort-List)
