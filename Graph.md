@@ -1,5 +1,6 @@
 Topological sorting
 * [269. Alien Dictionary](https://github.com/PuChen0211/Pu211_LC/wiki/269.-Alien-Dictionary)
+* [207. Course Schedule](https://github.com/PuChen0211/Pu211_LC/wiki/207.-Course-Schedule)
 
 
 
