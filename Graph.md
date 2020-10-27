@@ -6,5 +6,6 @@ Topological sorting
 
 Dijkstra's
 * [743. Network Delay Time](https://github.com/PuChen0211/Pu211_LC/wiki/743.-Network-Delay-Time)
+* [1631. Path With Minimum Effort](https://github.com/PuChen0211/Pu211_LC/wiki/1631.-Path-With-Minimum-Effort)
 
 [261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree) (union find, dfs, bfs)
