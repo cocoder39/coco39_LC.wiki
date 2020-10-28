@@ -7,5 +7,6 @@ Topological sorting
 Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm#Using_a_priority_queue))
 * [743. Network Delay Time](https://github.com/PuChen0211/Pu211_LC/wiki/743.-Network-Delay-Time)
 * [1631. Path With Minimum Effort](https://github.com/PuChen0211/Pu211_LC/wiki/1631.-Path-With-Minimum-Effort)
+* [1514. Path with Maximum Probability](https://github.com/PuChen0211/Pu211_LC/wiki/1514.-Path-with-Maximum-Probability)
 
 [261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree) (union find, dfs, bfs)
