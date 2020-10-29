@@ -3,10 +3,12 @@ Topological sorting
 * [207. Course Schedule](https://github.com/PuChen0211/Pu211_LC/wiki/207.-Course-Schedule)
 * [210. Course Schedule II](https://github.com/PuChen0211/Pu211_LC/wiki/210.-Course-Schedule-II)
 
-
 Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm#Using_a_priority_queue))
 * [743. Network Delay Time](https://github.com/PuChen0211/Pu211_LC/wiki/743.-Network-Delay-Time)
 * [1631. Path With Minimum Effort](https://github.com/PuChen0211/Pu211_LC/wiki/1631.-Path-With-Minimum-Effort)
 * [1514. Path with Maximum Probability](https://github.com/PuChen0211/Pu211_LC/wiki/1514.-Path-with-Maximum-Probability)
+
+Bipartite
+* [785. Is Graph Bipartite?](https://github.com/PuChen0211/Pu211_LC/wiki/785.-Is-Graph-Bipartite%3F)
 
 [261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree) (union find, dfs, bfs)
