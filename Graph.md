@@ -11,4 +11,6 @@ Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_
 Bipartite
 * [785. Is Graph Bipartite?](https://github.com/PuChen0211/Pu211_LC/wiki/785.-Is-Graph-Bipartite%3F)
 
-[261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree) (union find, dfs, bfs)
+union find/dfs/bfs
+* [261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree)
+* [399. Evaluate Division](https://github.com/cocoder39/coco39_LC/wiki/399.-Evaluate-Division)
