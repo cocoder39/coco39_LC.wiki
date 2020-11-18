@@ -8,15 +8,14 @@ Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_
 * [1631. Path With Minimum Effort](https://github.com/PuChen0211/Pu211_LC/wiki/1631.-Path-With-Minimum-Effort)
 * [1514. Path with Maximum Probability](https://github.com/PuChen0211/Pu211_LC/wiki/1514.-Path-with-Maximum-Probability)
 
-union find/dfs/bfs
-* [261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree)
-* [399. Evaluate Division](https://github.com/cocoder39/coco39_LC/wiki/399.-Evaluate-Division)
-
 dfs/bfs
 * Bipartite
   * [785. Is Graph Bipartite?](https://github.com/PuChen0211/Pu211_LC/wiki/785.-Is-Graph-Bipartite%3F)
   * [886. Possible Bipartition](https://github.com/cocoder39/coco39_LC/wiki/886.-Possible-Bipartition)
-
+* can also be solved by union find
+  * [261. Graph Valid Tree](https://github.com/PuChen0211/Pu211_LC/wiki/261.-Graph-Valid-Tree)
+  * [399. Evaluate Division](https://github.com/cocoder39/coco39_LC/wiki/399.-Evaluate-Division)
+  * [323. Number of Connected Components in an Undirected Graph](https://github.com/cocoder39/coco39_LC/wiki/323.-Number-of-Connected-Components-in-an-Undirected-Graph)
 * [797. All Paths From Source to Target](https://github.com/cocoder39/coco39_LC/wiki/797.-All-Paths-From-Source-to-Target)
 * [133. Clone Graph](https://github.com/cocoder39/coco39_LC/wiki/133.-Clone-Graph)
 
