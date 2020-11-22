@@ -1,0 +1,1 @@
+[1665. Minimum Initial Energy to Finish Tasks](https://github.com/cocoder39/coco39_LC/wiki/1665.-Minimum-Initial-Energy-to-Finish-Tasks)
