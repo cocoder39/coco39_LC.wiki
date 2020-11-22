@@ -31,3 +31,5 @@ Algorithm:
 trie (6)
 
 binary index tree (10)
+
+[Greedy](https://github.com/cocoder39/coco39_LC/wiki/Greedy)
