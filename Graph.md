@@ -8,7 +8,7 @@ Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_
 * [1631. Path With Minimum Effort](https://github.com/PuChen0211/Pu211_LC/wiki/1631.-Path-With-Minimum-Effort)
 * [1514. Path with Maximum Probability](https://github.com/PuChen0211/Pu211_LC/wiki/1514.-Path-with-Maximum-Probability)
 
-multiple source bfs
+multiple sources bfs
 * [1162. As Far from Land as Possible](https://github.com/cocoder39/coco39_LC/wiki/1162.-As-Far-from-Land-as-Possible)
 
 dfs/bfs
