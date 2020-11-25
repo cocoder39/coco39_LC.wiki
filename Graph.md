@@ -7,6 +7,7 @@ Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_
 * [743. Network Delay Time](https://github.com/PuChen0211/Pu211_LC/wiki/743.-Network-Delay-Time)
 * [1631. Path With Minimum Effort](https://github.com/PuChen0211/Pu211_LC/wiki/1631.-Path-With-Minimum-Effort)
 * [1514. Path with Maximum Probability](https://github.com/PuChen0211/Pu211_LC/wiki/1514.-Path-with-Maximum-Probability)
+* [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://github.com/cocoder39/coco39_LC/wiki/1334.-Find-the-City-With-the-Smallest-Number-of-Neighbors-at-a-Threshold-Distance)
 
 multiple sources bfs
 * [1162. As Far from Land as Possible](https://github.com/cocoder39/coco39_LC/wiki/1162.-As-Far-from-Land-as-Possible)
