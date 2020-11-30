@@ -1,5 +1,9 @@
 for dirty problem, try a dirty example, then find out clue. 
 
+Prefix sum
+[problem list](https://leetcode.com/discuss/general-discussion/563022/prefix-sum-problems)
+* [1674. Minimum Moves to Make Array Complementary](https://github.com/cocoder39/coco39_LC/wiki/1674.-Minimum-Moves-to-Make-Array-Complementary)
+
 encode/decode
 * [171. Excel Sheet Column Number](https://github.com/PuChen0211/Pu211_LC/wiki/171.-Excel-Sheet-Column-Number)
 * [168. Excel Sheet Column Title](https://github.com/PuChen0211/Pu211_LC/wiki/168.-Excel-Sheet-Column-Title)
