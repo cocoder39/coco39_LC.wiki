@@ -10,6 +10,8 @@ Algorithm:
 
 [Linked list](https://github.com/PuChen0211/Leetcode-Note/wiki/Linked-list)
 
+[Heap](https://github.com/cocoder39/coco39_LC/wiki/Heap)
+
 [Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) 
 
 [Sort](https://github.com/PuChen0211/leetcodeNote/wiki/Sort)
