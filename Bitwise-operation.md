@@ -7,4 +7,5 @@
    * x = 0b1, x & (-x) = 0b1
    * x = 0b10, x & (-x) = 0b10
    * x = 0b11, x & (-x) = 0b1
+   * [1680. Concatenation of Consecutive Binary Numbers](https://github.com/cocoder39/coco39_LC/wiki/1680.-Concatenation-of-Consecutive-Binary-Numbers)
 
