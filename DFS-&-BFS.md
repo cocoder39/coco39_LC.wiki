@@ -9,6 +9,7 @@ bfs
 shortest path
 * [127. Word Ladder](https://github.com/PuChen0211/Pu211_LC/wiki/127.-Word-Ladder)
 * [126. Word Ladder II](https://github.com/PuChen0211/Pu211_LC/wiki/126.-Word-Ladder-II)
+* [1197. Minimum Knight Moves](https://github.com/cocoder39/coco39_LC/wiki/1197.-Minimum-Knight-Moves)
 
 dfs
 
