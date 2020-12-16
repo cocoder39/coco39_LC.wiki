@@ -100,3 +100,6 @@ string
 
 to do
 * [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
+
+Minimax
+* [877. Stone Game](https://github.com/cocoder39/coco39_LC/wiki/877.-Stone-Game)
