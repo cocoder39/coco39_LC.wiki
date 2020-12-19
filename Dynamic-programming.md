@@ -104,3 +104,4 @@ to do
 Minimax
 * [877. Stone Game](https://github.com/cocoder39/coco39_LC/wiki/877.-Stone-Game)
 * [1140. Stone Game II](https://github.com/cocoder39/coco39_LC/wiki/1140.-Stone-Game-II)
+* [1686. Stone Game VI](https://github.com/cocoder39/coco39_LC/wiki/1686.-Stone-Game-VI) (greedy)
