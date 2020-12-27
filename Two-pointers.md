@@ -3,6 +3,7 @@ sliding window
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum)
 * [76. Minimum Window Substring](https://github.com/PuChen0211/Pu211_LC/wiki/76.-Minimum-Window-Substring)
 * [30. Substring with Concatenation of All Words](https://github.com/PuChen0211/Pu211_LC/wiki/30.-Substring-with-Concatenation-of-All-Words)
+* [1423. Maximum Points You Can Obtain from Cards](https://github.com/cocoder39/coco39_LC/wiki/1423.-Maximum-Points-You-Can-Obtain-from-Cards)
 
 delete
 * [27. Remove Element](https://leetcode.com/problems/remove-element/)
