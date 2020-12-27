@@ -43,6 +43,8 @@ range sum
 * [363. Max Sum of Rectangle No Larger Than K](https://github.com/PuChen0211/leetcodeNote/wiki/363.-Max-Sum-of-Rectangle-No-Larger-Than-K)
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum) (two pointers / binary search)
 
+* [523. Continuous Subarray Sum](https://github.com/cocoder39/coco39_LC/wiki/523.-Continuous-Subarray-Sum) (prefix-sum + variant of 2-sum)
+
 max subarray
 * [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
 * [152. Maximum Product Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/152.-Maximum-Product-Subarray)
