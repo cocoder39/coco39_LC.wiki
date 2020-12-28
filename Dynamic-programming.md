@@ -23,6 +23,7 @@ core:
 * [313. Super Ugly Number](https://github.com/PuChen0211/leetcodeNote/wiki/313.-Super-Ugly-Number) (heap sort)
 * [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
 * [413. Arithmetic Slices](https://github.com/PuChen0211/Pu211_LC/wiki/413.-Arithmetic-Slices)
+* [1048. Longest String Chain](https://github.com/cocoder39/coco39_LC/wiki/1048.-Longest-String-Chain)
 
 enumeration  
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
