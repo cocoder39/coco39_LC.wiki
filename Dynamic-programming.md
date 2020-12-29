@@ -37,6 +37,7 @@ recursion
 * [96. Unique Binary Search Trees](https://github.com/PuChen0211/leetcodeNote/wiki/96.-Unique-Binary-Search-Trees) ([catalan number](https://en.wikipedia.org/wiki/Catalan_number) ([follow-ups](http://www.cppblog.com/liuhao/archive/2010/02/06/107367.aspx)))
 * [95. Unique Binary Search Trees II](https://github.com/PuChen0211/leetcodeNote/wiki/95.-Unique-Binary-Search-Trees-II) 
 * [241. Different Ways to Add Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/241.-Different-Ways-to-Add-Parentheses) (not DP, recursion)
+* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) (recursion + memo or dp)
 
 range sum
 * [303. Range Sum Query Immutable](https://github.com/PuChen0211/leetcodeNote/wiki/303.-Range-Sum-Query---Immutable) 
@@ -80,7 +81,6 @@ string match
 * [712. Minimum ASCII Delete Sum for Two Strings](https://github.com/PuChen0211/Pu211_LC/wiki/712.-Minimum-ASCII-Delete-Sum-for-Two-Strings)
 
 matrix
-* [120. Triangle](https://github.com/PuChen0211/leetcodeNote/wiki/120.-Triangle) (path)
 * [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths) (rolling array, combination number) (path)
 * [63. Unique Paths II](https://github.com/PuChen0211/leetcodeNote/wiki/63.-Unique-Paths-II) (path, rolling array)
 * [64. Minimum Path Sum](https://github.com/PuChen0211/leetcodeNote/wiki/64.-Minimum-Path-Sum) (path, rolling array)
