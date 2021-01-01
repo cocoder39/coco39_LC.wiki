@@ -49,6 +49,7 @@ permutation
 set
 * [78. Subsets](https://github.com/PuChen0211/Pu211_LC/wiki/78.-Subsets)
 * [90. Subsets II](https://github.com/PuChen0211/Pu211_LC/wiki/90.-Subsets-II) (dedupe)
+* [698. Partition to K Equal Sum Subsets](https://github.com/cocoder39/coco39_LC/wiki/698.-Partition-to-K-Equal-Sum-Subsets)
 
 bitmask
 * [51. N-Queens](https://github.com/PuChen0211/Pu211_LC/wiki/51.-N-Queens)
