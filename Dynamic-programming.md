@@ -2,9 +2,10 @@ How to identify a DP problem:
 1. optimal solution of a problem is constructed based on optimal solution of subproblems (same property as greedy)
 2. subproblems overlap: subproblems used to construct one problem may also be used to construct another problem
 
-recursion + memo:
+recursion + memo: Compared with DP, recursion is sometimes straightforward. With DP, you may get opportunity to reduce memory usage
 * [688. Knight Probability in Chessboard](https://github.com/cocoder39/coco39_LC/wiki/688.-Knight-Probability-in-Chessboard)
 * [494. Target Sum](https://github.com/cocoder39/coco39_LC/wiki/494.-Target-Sum)
+* [416. Partition Equal Subset Sum](https://github.com/cocoder39/coco39_LC/wiki/416.-Partition-Equal-Subset-Sum)
 
 
 problem
