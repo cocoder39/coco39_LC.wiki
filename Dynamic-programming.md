@@ -2,8 +2,9 @@ How to identify a DP problem:
 1. optimal solution of a problem is constructed based on optimal solution of subproblems (same property as greedy)
 2. subproblems overlap: subproblems used to construct one problem may also be used to construct another problem
 
-Base DP:
+recursion + memo:
 * [688. Knight Probability in Chessboard](https://github.com/cocoder39/coco39_LC/wiki/688.-Knight-Probability-in-Chessboard)
+* [494. Target Sum](https://github.com/cocoder39/coco39_LC/wiki/494.-Target-Sum)
 
 
 problem
