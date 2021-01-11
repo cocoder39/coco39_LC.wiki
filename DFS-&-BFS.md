@@ -20,7 +20,7 @@ dfs
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 * pruning
     * [1723. Find Minimum Time to Finish All Jobs](https://github.com/cocoder39/coco39_LC/wiki/1723.-Find-Minimum-Time-to-Finish-All-Jobs)
-    * [416. Partition Equal Subset Sum](https://github.com/cocoder39/coco39_LC/wiki/416.-Partition-Equal-Subset-Sum)
+    * [698. Partition to K Equal Sum Subsets](https://github.com/cocoder39/coco39_LC/wiki/698.-Partition-to-K-Equal-Sum-Subsets)([416. Partition Equal Subset Sum](https://github.com/cocoder39/coco39_LC/wiki/416.-Partition-Equal-Subset-Sum))
     * [473. Matchsticks to Square](https://github.com/cocoder39/coco39_LC/wiki/473.-Matchsticks-to-Square)
 
 tree (divide-and-conquer)
