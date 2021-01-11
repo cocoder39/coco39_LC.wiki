@@ -1,4 +1,7 @@
 [time complexity](https://en.wikipedia.org/wiki/Proof_of_O(log*n)_time_complexity_of_union%E2%80%93find): if m operations, either Union or Find, applied to n elements, the total run time is O(m log*n), where log* is the [iterated logarithm](https://en.wikipedia.org/wiki/Iterated_logarithm)
+
+ppt from Princeton U : https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/UnionFind.pdf
+
 ```
 class UnionFind {
 public:
