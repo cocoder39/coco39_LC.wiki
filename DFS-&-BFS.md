@@ -21,6 +21,7 @@ dfs
 * pruning
     * [1723. Find Minimum Time to Finish All Jobs](https://github.com/cocoder39/coco39_LC/wiki/1723.-Find-Minimum-Time-to-Finish-All-Jobs)
     * [416. Partition Equal Subset Sum](https://github.com/cocoder39/coco39_LC/wiki/416.-Partition-Equal-Subset-Sum)
+    * [473. Matchsticks to Square](https://github.com/cocoder39/coco39_LC/wiki/473.-Matchsticks-to-Square)
 
 tree (divide-and-conquer)
 * [104. Maximum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/104.-Maximum-Depth-of-Binary-Tree) (dfs or bfs)
