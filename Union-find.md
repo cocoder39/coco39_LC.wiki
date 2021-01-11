@@ -5,3 +5,4 @@
 
 swap elements
 * [1722. Minimize Hamming Distance After Swap Operations](https://github.com/cocoder39/coco39_LC/wiki/1722.-Minimize-Hamming-Distance-After-Swap-Operations)
+* [1202. Smallest String With Swaps](https://github.com/cocoder39/coco39_LC/wiki/1202.-Smallest-String-With-Swaps)
