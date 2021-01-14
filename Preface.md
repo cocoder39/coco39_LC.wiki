@@ -38,3 +38,6 @@ binary index tree (10)
 
 language:
 * [Python Notes](https://github.com/cocoder39/coco39_LC/wiki/Python-Notes)
+
+Terms
+* [Terms](https://github.com/cocoder39/coco39_LC/wiki/Terms)
