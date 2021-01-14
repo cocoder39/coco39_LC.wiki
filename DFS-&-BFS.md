@@ -60,3 +60,6 @@ set
 bitmask
 * [51. N-Queens](https://github.com/PuChen0211/Pu211_LC/wiki/51.-N-Queens)
 * [52. N Queens II](https://github.com/PuChen0211/Pu211_LC/wiki/52.-N-Queens-II)
+
+recursion
+* [341. Flatten Nested List Iterator](https://github.com/cocoder39/coco39_LC/wiki/341.-Flatten-Nested-List-Iterator)
