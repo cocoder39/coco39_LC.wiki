@@ -22,19 +22,15 @@ deque([3, 1, 2])
 ```
 
 sort
-
-custom comparator
-```
-return a negative value (< 0) when the left item should be sorted before the right item
-return a positive value (> 0) when the left item should be sorted after the right item
-return 0 when both the left and the right item have the same weight and should be ordered "equally" without precedence
-```
-
 ```
 from functools import cmp_to_key
 
 def cmp_func(x, y):
-            """Sorted by value of concatenated string increasingly."""
+            """
+            return a negative value (< 0) when the left item should be sorted before the right item
+            return a positive value (> 0) when the left item should be sorted after the right item
+            return 0 when both the left and the right item have the same weight and should be ordered "equally" without precedence
+            """
             if x + y > y + x:
                 return -1
             elif x == y:
