@@ -40,3 +40,19 @@ maintain the open/close of searching range when updating `start` and `end`. `sta
 `high - low > 1` =====> `low < mid = low + (high - low) / 2 < high`
 1. high - low >= 2 ====>  low + (high - low) / 2 > low
 2. suppose high - low = 2k or 2k+1 where k >= 1, then high - mid = high - low - (high - low) / 2 == (high - low) - (high-low)/2 >= 2k - k = k >=1 so high > mid
+
+a template
+```
+while low + 1 < high: # at least 3 elements 
+            mid = low + (high - low) // 2 # low+1 <= mid <= high-1
+            if nums[mid-1] < nums[mid] > nums[mid+1]:
+                return mid
+            elif nums[mid] < nums[mid-1]:
+                high = mid # don't use mid-1 to rule out mid since mid-1 may be equal to low (e.g., high == low), which is problematic as we assume high and low are different at the end
+            else: # nums[mid] < nums[mid+1]:
+                low = mid
+        
+if nums[low] < nums[high]:
+            return high
+return low
+```
