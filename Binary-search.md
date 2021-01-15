@@ -17,6 +17,7 @@ matrix
 * [74. Search a 2D Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/74.-Search-a-2D-Matrix)
 * [240. Search a 2D Matrix II](https://github.com/PuChen0211/Pu211_LC/wiki/240.-Search-a-2D-Matrix-II)
 * [1428. Leftmost Column with at Least a One](https://github.com/cocoder39/coco39_LC/wiki/1428.-Leftmost-Column-with-at-Least-a-One)
+* [378. Kth Smallest Element in a Sorted Matrix](https://github.com/cocoder39/coco39_LC/wiki/378.-Kth-Smallest-Element-in-a-Sorted-Matrix) (heap or binarySearch+LC.74)
 
 rotate sorted array
 * [153. Find Minimum in Rotated Sorted Array](https://github.com/PuChen0211/Pu211_LC/wiki/153.-Find-Minimum-in-Rotated-Sorted-Array)
