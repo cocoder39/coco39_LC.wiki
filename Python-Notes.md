@@ -41,3 +41,8 @@ def cmp_func(x, y):
 # Sort nums by cmp_func decreasingly.
 nums.sort(key = functools.cmp_to_key(cmp_func))
 ```
+
+heap
+```
+time complexity of `heapq.heapify()` is O(N) instead of O(log N)
+```
