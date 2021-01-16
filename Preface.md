@@ -15,6 +15,7 @@ Algorithm:
 * [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 * [Binary search](https://github.com/PuChen0211/Pu211_LC/wiki/Binary-search)
 * [Greedy](https://github.com/cocoder39/coco39_LC/wiki/Greedy)
+* [Random and Sampling](https://github.com/cocoder39/coco39_LC/wiki/Random-and-Sampling)
 
 Others
 * [Array & string](https://github.com/PuChen0211/Pu211_LC/wiki/Array-&-string)
