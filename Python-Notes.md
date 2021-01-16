@@ -6,6 +6,13 @@ dictionary value is mutable
 {3: [3, 4, 5]}
 ```
 
+Counter
+```
+>>> s = collections.Counter('gallahad')
+>>> print(s)
+Counter({'a': 3, 'l': 2, 'h': 1, 'g': 1, 'd': 1})
+```
+
 deque
 ```
 >>> queue = collections.deque()
