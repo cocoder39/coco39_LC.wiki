@@ -56,3 +56,8 @@ time complexity of `heapq.heapify()` is O(N) instead of O(log N)
 
 deep copy
 * list: `new_list = old_list[:]` or `new_list = old_list.copy()`
+
+random
+* random.random() gives you a random floating point number in the range [0.0, 1.0)
+* random.uniform(a, b) gives you a random floating point number in the range [a, b]
+* random.randrange(a,b) gives you a random integer number in the range [a, b)
