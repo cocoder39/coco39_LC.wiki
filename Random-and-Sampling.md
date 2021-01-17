@@ -8,4 +8,5 @@ Rejection Sampling
 
 Reservoir Sampling
 * [398. Random Pick Index](https://github.com/cocoder39/coco39_LC/wiki/398.-Random-Pick-Index)
+* [382. Linked List Random Node](https://github.com/cocoder39/coco39_LC/wiki/382.-Linked-List-Random-Node)
 
