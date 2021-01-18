@@ -61,3 +61,13 @@ random
 * random.random() gives you a random floating point number in the range [0.0, 1.0)
 * random.uniform(a, b) gives you a random floating point number in the range [a, b]
 * random.randrange(a,b) gives you a random integer number in the range [a, b)
+
+Constructor
+```
+class Solution:
+    def __init__(self, a):
+        self.a = a
+    
+    def func(self, n: int) -> int:
+        return n - self.a
+```
