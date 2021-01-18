@@ -6,6 +6,7 @@ Data structure:
 * [Graph](https://github.com/PuChen0211/Pu211_LC/wiki/Graph)
 * trie (6)
 * binary index tree (10)
+* [Stack and Queue](https://github.com/cocoder39/coco39_LC/wiki/Stack-and-Queue)
 
 Algorithm:
 * [DFS & BFS](https://github.com/PuChen0211/Pu211_LC/wiki/DFS-&-BFS)
