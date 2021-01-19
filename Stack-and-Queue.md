@@ -2,3 +2,6 @@ Monotonically Increasing Stack
 * [84. Largest Rectangle in Histogram](https://github.com/cocoder39/coco39_LC/wiki/84.-Largest-Rectangle-in-Histogram)
 * [85. Maximal Rectangle](https://github.com/cocoder39/coco39_LC/wiki/85.-Maximal-Rectangle)
 * [1727. Largest Submatrix With Rearrangements](https://github.com/cocoder39/coco39_LC/wiki/1727.-Largest-Submatrix-With-Rearrangements)
+
+stack
+* [636. Exclusive Time of Functions](https://github.com/cocoder39/coco39_LC/wiki/636.-Exclusive-Time-of-Functions)
