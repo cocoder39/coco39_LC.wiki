@@ -5,4 +5,9 @@ Hard
 Medium
 * [1042. Flower Planting With No Adjacent](https://github.com/cocoder39/coco39_LC/wiki/1042.-Flower-Planting-With-No-Adjacent)
 * [134. Gas Station](https://github.com/cocoder39/coco39_LC/wiki/134.-Gas-Station)
+
+
+k apart rearrangement
 * [621. Task Scheduler](https://github.com/cocoder39/coco39_LC/wiki/621.-Task-Scheduler)
+* [358. Rearrange String k Distance Apart](https://github.com/cocoder39/coco39_LC/wiki/358.-Rearrange-String-k-Distance-Apart)
+* [767. Reorganize String](https://github.com/cocoder39/coco39_LC/wiki/767.-Reorganize-String)
