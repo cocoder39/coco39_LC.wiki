@@ -71,3 +71,10 @@ class Solution:
     def func(self, n: int) -> int:
         return n - self.a
 ```
+
+split
+```
+>>> s = "1:end:5"
+>>> print(s.split(':'))
+['1', 'end', '5']
+```
