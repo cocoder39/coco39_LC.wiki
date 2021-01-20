@@ -33,6 +33,7 @@ read4
 array
 * [277. Find the Celebrity](https://github.com/PuChen0211/Pu211_LC/wiki/277.-Find-the-Celebrity)
 * [670. Maximum Swap](https://github.com/cocoder39/coco39_LC/wiki/670.-Maximum-Swap)
+* [249. Group Shifted Strings](https://github.com/cocoder39/coco39_LC/wiki/249.-Group-Shifted-Strings)
 
 compress and decompress
 * [38. Count and Say](https://github.com/PuChen0211/Pu211_LC/wiki/38.-Count-and-Say)
