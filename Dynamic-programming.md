@@ -6,6 +6,7 @@ recursion + memo: Compared with DP, recursion is sometimes straightforward. With
 * [688. Knight Probability in Chessboard](https://github.com/cocoder39/coco39_LC/wiki/688.-Knight-Probability-in-Chessboard)
 * [494. Target Sum](https://github.com/cocoder39/coco39_LC/wiki/494.-Target-Sum)
 * [416. Partition Equal Subset Sum](https://github.com/cocoder39/coco39_LC/wiki/416.-Partition-Equal-Subset-Sum)
+* [329. Longest Increasing Path in a Matrix](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) 
 
 
 problem
@@ -111,9 +112,6 @@ matrix
 
 string 
 * [87. Scramble String](https://github.com/PuChen0211/leetcodeNote/wiki/87.-Scramble-String) (recursion)
-
-to do
-* [longest increasing path dfs](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) (M)
 
 Minimax
 * [877. Stone Game](https://github.com/cocoder39/coco39_LC/wiki/877.-Stone-Game)
