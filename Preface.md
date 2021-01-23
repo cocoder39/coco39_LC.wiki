@@ -5,7 +5,7 @@ Data structure:
 * [Heap](https://github.com/cocoder39/coco39_LC/wiki/Heap)
 * [Graph](https://github.com/PuChen0211/Pu211_LC/wiki/Graph)
 * trie (6)
-* binary index tree (10)
+* [Binary Index tree](https://github.com/cocoder39/coco39_LC/wiki/Binary-Index-Tree)
 * [Stack and Queue](https://github.com/cocoder39/coco39_LC/wiki/Stack-and-Queue)
 
 Algorithm:
@@ -18,7 +18,7 @@ Algorithm:
 * [Greedy](https://github.com/cocoder39/coco39_LC/wiki/Greedy)
 * [Random and Sampling](https://github.com/cocoder39/coco39_LC/wiki/Random-and-Sampling)
 
-Others
+Misc
 * [Array & string](https://github.com/PuChen0211/Pu211_LC/wiki/Array-&-string)
 * [Design](https://github.com/PuChen0211/Pu211_LC/wiki/Design)
 * [Bit wise](https://github.com/PuChen0211/Pu211_LC/wiki/Bit-wise)
