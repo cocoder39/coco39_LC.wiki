@@ -1,3 +1,14 @@
+Notes 2020:
+
+binary index tree: a implicit data structure implemented via a flat array
+
+1. why `idx -= (idx & -idx)` for query and `idx += (idx & -idx)` for update
+* QUERY: for prefix_sum, each node (eg, index i) represents range sum from [0:i]. For binary index tree, each node (eg, index i) represents range sum [j:i] where j may not be 0. EG, To query sum from [0:1101b] we need to sum up (binaryIndexTree[1101b], binaryIndexTree[1100b], binaryIndexTree[1000b]) where binaryIndexTree[1000b] is sum of range [1:8], binaryIndexTree[1100b] is sum of range [9:12], and binaryIndexTree[1101b] is [13]
+* UPDATE: in order to update value at index 1b, we will need to update binaryIndexTree[1b], binaryIndexTree[10b], binaryIndexTree[100b] and so on because binaryIndexTree[10b] represents range sum [1:2] and binaryIndexTree[100b] represents range sum [1:4]. So if there is an update at index 1 we need to also update other related indexes
+2. index 0 is skipped
+
+======================================================================================================
+
 Given an array `a[]`. Considering two methods: `add(arr[i], n)` which increases `a[i]` by `n`, and `query(L, R)` which returns the cumulative value of `arr[L] + arr[L + 1] + .. arr[R]`.
 
 Consider following queries:
