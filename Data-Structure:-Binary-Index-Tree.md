@@ -7,6 +7,8 @@ binary index tree: a implicit data structure implemented via a flat array
 * UPDATE: in order to update value at index 1b, we will need to update binaryIndexTree[1b], binaryIndexTree[10b], binaryIndexTree[100b] and so on because binaryIndexTree[10b] represents range sum [1:2] and binaryIndexTree[100b] represents range sum [1:4]. So if there is an update at index 1 we need to also update other related indexes
 2. index 0 is skipped
 
+reference: https://www.topcoder.com/community/competitive-programming/tutorials/binary-indexed-trees/
+
 ======================================================================================================
 
 Given an array `a[]`. Considering two methods: `add(arr[i], n)` which increases `a[i]` by `n`, and `query(L, R)` which returns the cumulative value of `arr[L] + arr[L + 1] + .. arr[R]`.
