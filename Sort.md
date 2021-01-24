@@ -6,7 +6,7 @@
 [merge sort](https://github.com/PuChen0211/leetcodeNote/wiki/merge-sort)
 * [21. Merge Two Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/21.-Merge-Two-Sorted-Lists) (merge)
 * [148. Sort List](https://github.com/PuChen0211/Leetcode-Note/wiki/148.-Sort-List) 
-* Inversion count
+* Inversion count (can also be solved with BIT and BST)
     * [315. Count of Smaller Numbers After Self](https://github.com/cocoder39/coco39_LC/wiki/315.-Count-of-Smaller-Numbers-After-Self)
     * [493. Reverse Pairs](https://github.com/cocoder39/coco39_LC/wiki/493.-Reverse-Pairs)
 
