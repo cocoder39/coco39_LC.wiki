@@ -23,9 +23,6 @@ Misc
 * [Design](https://github.com/PuChen0211/Pu211_LC/wiki/Design)
 * [Bit wise](https://github.com/PuChen0211/Pu211_LC/wiki/Bit-wise)
 * [Math](https://github.com/PuChen0211/Pu211_LC/wiki/Math)
-
-language:
 * [Python Notes](https://github.com/cocoder39/coco39_LC/wiki/Python-Notes)
-
-Terms
 * [Terms](https://github.com/cocoder39/coco39_LC/wiki/Terms)
+* [English](https://github.com/cocoder39/coco39_LC/wiki/English)
