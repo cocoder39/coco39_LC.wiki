@@ -9,6 +9,7 @@
 * Inversion count (can also be solved with BIT and BST)
     * [315. Count of Smaller Numbers After Self](https://github.com/cocoder39/coco39_LC/wiki/315.-Count-of-Smaller-Numbers-After-Self)
     * [493. Reverse Pairs](https://github.com/cocoder39/coco39_LC/wiki/493.-Reverse-Pairs)
+    * [327. Count of Range Sum](https://github.com/cocoder39/coco39_LC/wiki/327.-Count-of-Range-Sum)
 
 heap sort
 * [23. Merge k Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/23.-Merge-k-Sorted-Lists) (merge 2  lists/ heap)
