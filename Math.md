@@ -9,3 +9,6 @@ randomize
 
 attractor
 * [1041. Robot Bounded In Circle](https://github.com/cocoder39/coco39_LC/wiki/1041.-Robot-Bounded-In-Circle)
+
+Greatest common divisor
+[149. Max Points on a Line](https://github.com/cocoder39/coco39_LC/wiki/149.-Max-Points-on-a-Line) (use gcd to consolidate pairs used to represent a ratio)
