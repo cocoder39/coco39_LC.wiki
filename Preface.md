@@ -4,7 +4,7 @@ Data structure:
 * [Linked list](https://github.com/PuChen0211/Leetcode-Note/wiki/Linked-list)
 * [Heap](https://github.com/cocoder39/coco39_LC/wiki/Heap)
 * [Graph](https://github.com/PuChen0211/Pu211_LC/wiki/Graph)
-* trie (6)
+* [Trie](https://github.com/cocoder39/coco39_LC/wiki/Trie)
 * [Binary Index tree](https://github.com/cocoder39/coco39_LC/wiki/Binary-Index-Tree)
 * [Stack and Queue](https://github.com/cocoder39/coco39_LC/wiki/Stack-and-Queue)
 
