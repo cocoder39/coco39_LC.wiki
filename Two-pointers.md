@@ -20,5 +20,6 @@ tow sum
 interesting math proof
 * [11. Container With Most Water](https://github.com/PuChen0211/Pu211_LC/wiki/11.-Container-With-Most-Water)
 
-others
+Misc
 * [88. Merge Sorted Array](https://github.com/PuChen0211/Pu211_LC/wiki/88.-Merge-Sorted-Array)
+* [1775. Equal Sum Arrays With Minimum Number of Operations](https://github.com/cocoder39/coco39_LC/wiki/1775.-Equal-Sum-Arrays-With-Minimum-Number-of-Operations)
