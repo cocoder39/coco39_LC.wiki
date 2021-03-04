@@ -1,5 +1,8 @@
 * [218. The Skyline Problem](https://github.com/cocoder39/coco39_LC/wiki/218.-The-Skyline-Problem)
+
+Merge intervals
 * [56. Merge Intervals](https://github.com/cocoder39/coco39_LC/wiki/56.-Merge-Intervals)
+* [57. Insert Interval](https://github.com/cocoder39/coco39_LC/wiki/57.-Insert-Interval)
 
 Boundary Count
 * [732. My Calendar III](https://github.com/cocoder39/coco39_LC/wiki/732.-My-Calendar-III)
