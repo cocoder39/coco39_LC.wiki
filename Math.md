@@ -12,3 +12,6 @@ attractor
 
 Greatest common divisor
 * [149. Max Points on a Line](https://github.com/cocoder39/coco39_LC/wiki/149.-Max-Points-on-a-Line) (use gcd to consolidate pairs used to represent a ratio)
+
+divisor
+* [829. Consecutive Numbers Sum](https://github.com/cocoder39/coco39_LC/wiki/829.-Consecutive-Numbers-Sum)
