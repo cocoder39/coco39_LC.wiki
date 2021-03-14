@@ -74,9 +74,10 @@ longest increasing sequence
 * [300. Longest Increasing Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/300.-Longest-Increasing-Subsequence) (dp / binary search)
 * [334. Increasing Triplet Subsequence](https://github.com/PuChen0211/leetcodeNote/wiki/334.-Increasing-Triplet-Subsequence)
 * [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
-* [646. Maximum Length of Pair Chain](https://github.com/cocoder39/coco39_LC/wiki/646.-Maximum-Length-of-Pair-Chain)
+* Interval Scheduling
+    * [646. Maximum Length of Pair Chain](https://github.com/cocoder39/coco39_LC/wiki/646.-Maximum-Length-of-Pair-Chain)
 
-others
+Misc
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
 * [361. Bomb Enemy](https://github.com/PuChen0211/leetcodeNote/wiki/361.-Bomb-Enemy)
 
