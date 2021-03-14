@@ -76,6 +76,7 @@ longest increasing sequence
 * [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
 * Interval Scheduling
     * [646. Maximum Length of Pair Chain](https://github.com/cocoder39/coco39_LC/wiki/646.-Maximum-Length-of-Pair-Chain)
+    * [1235. Maximum Profit in Job Scheduling](https://github.com/cocoder39/coco39_LC/wiki/1235.-Maximum-Profit-in-Job-Scheduling)
 
 Misc
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
