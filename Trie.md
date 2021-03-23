@@ -2,6 +2,6 @@
 * [212. Word Search II](https://github.com/cocoder39/coco39_LC/wiki/212.-Word-Search-II) (use trie to prune in backtracking)
 
 
-bit manipulation
+bit prefix
 * [1803. Count Pairs With XOR in a Range](https://github.com/cocoder39/coco39_LC/wiki/1803.-Count-Pairs-With-XOR-in-a-Range)
 
