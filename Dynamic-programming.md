@@ -35,6 +35,7 @@ core:
 * [343. Integer Break](https://github.com/PuChen0211/leetcodeNote/wiki/343.-Integer-Break)
 * [413. Arithmetic Slices](https://github.com/PuChen0211/Pu211_LC/wiki/413.-Arithmetic-Slices)
 * [1048. Longest String Chain](https://github.com/cocoder39/coco39_LC/wiki/1048.-Longest-String-Chain)
+* [1787. Make the XOR of All Segments Equal to Zero](https://github.com/cocoder39/coco39_LC/wiki/1787.-Make-the-XOR-of-All-Segments-Equal-to-Zero)
 
 enumeration  
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
