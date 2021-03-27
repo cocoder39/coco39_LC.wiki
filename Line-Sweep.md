@@ -3,6 +3,7 @@
 Merge intervals
 * [56. Merge Intervals](https://github.com/cocoder39/coco39_LC/wiki/56.-Merge-Intervals)
 * [57. Insert Interval](https://github.com/cocoder39/coco39_LC/wiki/57.-Insert-Interval)
+* [759. Employee Free Time](https://github.com/cocoder39/coco39_LC/wiki/759.-Employee-Free-Time)
 
 Boundary Count
 * [732. My Calendar III](https://github.com/cocoder39/coco39_LC/wiki/732.-My-Calendar-III)
