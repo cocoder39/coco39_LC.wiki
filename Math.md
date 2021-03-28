@@ -1,11 +1,8 @@
 * [202. Happy Number](https://github.com/PuChen0211/Pu211_LC/wiki/202.-Happy-Number)
+* [1806. Minimum Number of Operations to Reinitialize a Permutation](https://github.com/cocoder39/coco39_LC/wiki/1806.-Minimum-Number-of-Operations-to-Reinitialize-a-Permutation)
 
 geometric
 * [223. Rectangle Area](https://github.com/PuChen0211/Pu211_LC/wiki/223.-Rectangle-Area)
-
-randomize 
-* [384. Shuffle an Array](https://github.com/PuChen0211/Pu211_LC/wiki/384.-Shuffle-an-Array)
-* [398. Random Pick Index](https://github.com/PuChen0211/Pu211_LC/wiki/398.-Random-Pick-Index)
 
 attractor
 * [1041. Robot Bounded In Circle](https://github.com/cocoder39/coco39_LC/wiki/1041.-Robot-Bounded-In-Circle)
