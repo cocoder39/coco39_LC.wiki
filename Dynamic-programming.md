@@ -23,7 +23,6 @@ core:
 * [338. Counting Bits](https://github.com/PuChen0211/leetcodeNote/wiki/338.-Counting-Bits) ([191. Number of 1 Bits](https://github.com/PuChen0211/leetcodeNote/wiki/191.-Number-of-1-Bits))
 * [357. Count Numbers with Unique Digits](https://github.com/PuChen0211/leetcodeNote/wiki/357.-Count-Numbers-with-Unique-Digits)
 * [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
-* [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV) 
 * [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/leetcodeNote/wiki/131.-Palindrome-Partitioning) (backtracking)
@@ -128,3 +127,5 @@ Knapsack Problem
 * Bounded Knapsack Problem
 * Unbounded Knapsack problem
     * [518. Coin Change 2](https://github.com/cocoder39/coco39_LC/wiki/518.-Coin-Change-2)
+    * [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV) 
+
