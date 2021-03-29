@@ -122,3 +122,7 @@ Minimax
 * [1140. Stone Game II](https://github.com/cocoder39/coco39_LC/wiki/1140.-Stone-Game-II)
 * [1686. Stone Game VI](https://github.com/cocoder39/coco39_LC/wiki/1686.-Stone-Game-VI) (greedy)
 * [1690. Stone Game VII](https://github.com/cocoder39/coco39_LC/wiki/1690.-Stone-Game-VII)
+
+0-1 Knapsack problem
+
+Repeatable Knapsack problem
