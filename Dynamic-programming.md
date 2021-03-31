@@ -132,4 +132,4 @@ Knapsack Problem
 Jump Game (dp or greedy kinda of like BFS)
 * [45. Jump Game II](https://github.com/cocoder39/coco39_LC/wiki/45.-Jump-Game-II)
 * [1326. Minimum Number of Taps to Open to Water a Garden](https://github.com/cocoder39/coco39_LC/wiki/1326.-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden)
-* 
+* [1024. Video Stitching](https://github.com/cocoder39/coco39_LC/wiki/1024.-Video-Stitching)
