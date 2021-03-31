@@ -129,3 +129,7 @@ Knapsack Problem
     * [518. Coin Change 2](https://github.com/cocoder39/coco39_LC/wiki/518.-Coin-Change-2)
     * [377. Combination Sum IV](https://github.com/PuChen0211/leetcodeNote/wiki/377.-Combination-Sum-IV) 
 
+Jump Game (dp or greedy kinda of like BFS)
+* [45. Jump Game II](https://github.com/cocoder39/coco39_LC/wiki/45.-Jump-Game-II)
+* [1326. Minimum Number of Taps to Open to Water a Garden](https://github.com/cocoder39/coco39_LC/wiki/1326.-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden)
+* 
