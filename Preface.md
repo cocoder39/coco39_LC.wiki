@@ -13,7 +13,7 @@ Algorithm:
 * [Divide and Conquer](https://github.com/cocoder39/coco39_LC/wiki/Divide-and-Conquer)
 * [Dynamic programming](https://github.com/PuChen0211/leetcodeNote/wiki/Dynamic-programming) 
 * [Sort](https://github.com/PuChen0211/leetcodeNote/wiki/Sort)
-* [Two pointers](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
+* [Two pointers/ Sliding window](https://github.com/PuChen0211/Pu211_LC/wiki/Two-pointers)
 * [Binary search](https://github.com/PuChen0211/Pu211_LC/wiki/Binary-search)
 * [Greedy](https://github.com/cocoder39/coco39_LC/wiki/Greedy)
 * [Random and Sampling](https://github.com/cocoder39/coco39_LC/wiki/Random-and-Sampling)
