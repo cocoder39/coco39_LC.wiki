@@ -47,6 +47,10 @@ stack
 * [224. Basic Calculator](https://github.com/PuChen0211/Pu211_LC/wiki/224.-Basic-Calculator)
 * [388. Longest Absolute File Path](https://github.com/PuChen0211/Pu211_LC/wiki/388.-Longest-Absolute-File-Path)
 
+propagation
+* [1840. Maximum Building Height](https://github.com/cocoder39/coco39_LC/wiki/1840.-Maximum-Building-Height)
+
+
 Misc
 * [287. Find the Duplicate Number](https://github.com/cocoder39/coco39_LC/wiki/287.-Find-the-Duplicate-Number) (in-place modification, fast-slow pointers, binary search)
 * [1146. Snapshot Array](https://github.com/cocoder39/coco39_LC/wiki/1146.-Snapshot-Array)
