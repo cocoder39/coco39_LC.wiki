@@ -7,6 +7,7 @@ sliding window
 * [340. Longest Substring with At Most K Distinct Characters](https://github.com/cocoder39/coco39_LC/wiki/340.-Longest-Substring-with-At-Most-K-Distinct-Characters)
 * [395. Longest Substring with At Least K Repeating Characters](https://github.com/cocoder39/coco39_LC/wiki/395.-Longest-Substring-with-At-Least-K-Repeating-Characters)
 * [1839. Longest Substring Of All Vowels in Order](https://github.com/cocoder39/coco39_LC/wiki/1839.-Longest-Substring-Of-All-Vowels-in-Order)
+* [1838. Frequency of the Most Frequent Element](https://github.com/cocoder39/coco39_LC/wiki/1838.-Frequency-of-the-Most-Frequent-Element)
 
 delete
 * [27. Remove Element](https://leetcode.com/problems/remove-element/)
