@@ -7,6 +7,8 @@ Data structure:
 * [Trie](https://github.com/cocoder39/coco39_LC/wiki/Trie)
 * [Binary Index tree](https://github.com/cocoder39/coco39_LC/wiki/Binary-Index-Tree)
 * [Stack and Queue](https://github.com/cocoder39/coco39_LC/wiki/Stack-and-Queue)
+* [TreeMap](https://github.com/cocoder39/coco39_LC/wiki/TreeMap)
+
 
 Algorithm:
 * [DFS & BFS](https://github.com/PuChen0211/Pu211_LC/wiki/DFS-&-BFS)
