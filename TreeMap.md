@@ -1,1 +1,1 @@
-TBD
+[1825. Finding MK Average](https://github.com/cocoder39/coco39_LC/wiki/1825.-Finding-MK-Average)
