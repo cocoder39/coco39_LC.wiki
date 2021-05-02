@@ -1,1 +1,3 @@
+python threading: https://docs.python.org/3/library/threading.html#:~:text=A%20reentrant%20lock%20is%20a,state%20used%20by%20primitive%20locks.
+
 * [1279. Traffic Light Controlled Intersection](https://github.com/cocoder39/coco39_LC/wiki/1279.-Traffic-Light-Controlled-Intersection)
