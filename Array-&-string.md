@@ -50,6 +50,11 @@ stack
 propagation
 * [1840. Maximum Building Height](https://github.com/cocoder39/coco39_LC/wiki/1840.-Maximum-Building-Height)
 
+Permutation
+* [31. Next Permutation](https://github.com/cocoder39/coco39_LC/wiki/31.-Next-Permutation)
+* [1850. Minimum Adjacent Swaps to Reach the Kth Smallest Number](https://github.com/cocoder39/coco39_LC/wiki/1850.-Minimum-Adjacent-Swaps-to-Reach-the-Kth-Smallest-Number)
+* [60. Permutation Sequence](https://github.com/cocoder39/coco39_LC/wiki/60.-Permutation-Sequence)
+
 
 Misc
 * [287. Find the Duplicate Number](https://github.com/cocoder39/coco39_LC/wiki/287.-Find-the-Duplicate-Number) (in-place modification, fast-slow pointers, binary search)
