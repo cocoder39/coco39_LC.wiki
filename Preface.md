@@ -31,3 +31,4 @@ Misc
 * [English](https://github.com/cocoder39/coco39_LC/wiki/English)
 * [Logical and Maintainable](https://github.com/cocoder39/coco39_LC/wiki/Logical-and-Maintainable)
 * [Heuristic](https://github.com/cocoder39/coco39_LC/wiki/Heuristic)
+* [Concurrency](https://github.com/cocoder39/coco39_LC/wiki/Concurrency)
