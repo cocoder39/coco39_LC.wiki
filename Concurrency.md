@@ -3,3 +3,4 @@ python threading: https://docs.python.org/3/library/threading.html#:~:text=A%20r
 * [1279. Traffic Light Controlled Intersection](https://github.com/cocoder39/coco39_LC/wiki/1279.-Traffic-Light-Controlled-Intersection)
 * [1114. Print in Order](https://github.com/cocoder39/coco39_LC/wiki/1114.-Print-in-Order)
 * [1188. Design Bounded Blocking Queue](https://github.com/cocoder39/coco39_LC/wiki/1188.-Design-Bounded-Blocking-Queue)
+* [1226. The Dining Philosophers](https://github.com/cocoder39/coco39_LC/wiki/1226.-The-Dining-Philosophers)
