@@ -7,3 +7,4 @@ python threading: https://docs.python.org/3/library/threading.html#:~:text=A%20r
 * [1188. Design Bounded Blocking Queue](https://github.com/cocoder39/coco39_LC/wiki/1188.-Design-Bounded-Blocking-Queue)
 * [1226. The Dining Philosophers](https://github.com/cocoder39/coco39_LC/wiki/1226.-The-Dining-Philosophers)
 * [1117. Building H2O](https://github.com/cocoder39/coco39_LC/wiki/1117.-Building-H2O)
+* [1242. Web Crawler Multithreaded](https://github.com/cocoder39/coco39_LC/wiki/1242.-Web-Crawler-Multithreaded)
