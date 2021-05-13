@@ -2,3 +2,7 @@
 
 save memory
 * [Find out repeated number in array](https://github.com/PuChen0211/Pu211_LC/wiki/Find-out-repeated-number-in-array)
+
+complement
+* [751. IP to CIDR](https://github.com/cocoder39/coco39_LC/wiki/751.-IP-to-CIDR)
+* [1680. Concatenation of Consecutive Binary Numbers](https://github.com/cocoder39/coco39_LC/wiki/1680.-Concatenation-of-Consecutive-Binary-Numbers)
