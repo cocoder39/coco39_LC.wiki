@@ -60,3 +60,4 @@ Misc
 * [287. Find the Duplicate Number](https://github.com/cocoder39/coco39_LC/wiki/287.-Find-the-Duplicate-Number) (in-place modification, fast-slow pointers, binary search)
 * [1146. Snapshot Array](https://github.com/cocoder39/coco39_LC/wiki/1146.-Snapshot-Array)
 * [755. Pour Water](https://github.com/cocoder39/coco39_LC/wiki/755.-Pour-Water)
+* [336. Palindrome Pairs](https://github.com/cocoder39/coco39_LC/wiki/336.-Palindrome-Pairs)
