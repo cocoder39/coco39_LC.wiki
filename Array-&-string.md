@@ -61,3 +61,4 @@ Misc
 * [1146. Snapshot Array](https://github.com/cocoder39/coco39_LC/wiki/1146.-Snapshot-Array)
 * [755. Pour Water](https://github.com/cocoder39/coco39_LC/wiki/755.-Pour-Water)
 * [336. Palindrome Pairs](https://github.com/cocoder39/coco39_LC/wiki/336.-Palindrome-Pairs)
+* [1257. Smallest Common Region](https://github.com/cocoder39/coco39_LC/wiki/1257.-Smallest-Common-Region)
