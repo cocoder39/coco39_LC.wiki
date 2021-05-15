@@ -4,6 +4,8 @@
 
 x2: "x squared", x3: "x cubed
 
+5!: "5 factorial"
+
 
 Reference: 
 * [How to read exponential expression](https://english.stackexchange.com/questions/74169/how-to-read-exponential-expressions-e-g-216)
