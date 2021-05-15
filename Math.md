@@ -16,3 +16,6 @@ Greatest common divisor
 
 divisor
 * [829. Consecutive Numbers Sum](https://github.com/cocoder39/coco39_LC/wiki/829.-Consecutive-Numbers-Sum)
+
+Mathematical reasoning
+* [1058. Minimize Rounding Error to Meet Target](https://github.com/cocoder39/coco39_LC/wiki/1058.-Minimize-Rounding-Error-to-Meet-Target)
