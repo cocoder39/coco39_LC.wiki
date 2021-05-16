@@ -7,6 +7,7 @@ recursion + memo: Compared with DP, recursion is sometimes straightforward. With
 * [494. Target Sum](https://github.com/cocoder39/coco39_LC/wiki/494.-Target-Sum)
 * [416. Partition Equal Subset Sum](https://github.com/cocoder39/coco39_LC/wiki/416.-Partition-Equal-Subset-Sum)
 * [329. Longest Increasing Path in a Matrix](https://github.com/PuChen0211/Leetcode-Note/wiki/329.-Longest-Increasing-Path-in-a-Matrix) 
+* [1866. Number of Ways to Rearrange Sticks With K Sticks Visible](https://github.com/cocoder39/coco39_LC/wiki/1866.-Number-of-Ways-to-Rearrange-Sticks-With-K-Sticks-Visible)
 
 
 problem
