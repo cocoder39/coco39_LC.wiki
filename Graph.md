@@ -1,3 +1,13 @@
+Graph problem breakdown
+* directed vs undirected
+* weighted vs unweighted
+* cyclic vs acyclic
+
+Approach
+* unweighted graph -> BFS
+* weighted graph -> Dijkstra
+* negative weight and negative weighted cycles -> Bellman Ford
+
 Topolog
 * Topological sorting
     * [269. Alien Dictionary](https://github.com/PuChen0211/Pu211_LC/wiki/269.-Alien-Dictionary)
