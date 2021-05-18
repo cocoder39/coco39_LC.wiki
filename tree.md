@@ -60,6 +60,7 @@ construct tree
 * [109. Convert Sorted List to Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/109.-Convert-Sorted-List-to-Binary-Search-Tree) (bottom-up)
 * [105. Construct Binary Tree from Preorder and Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/105.-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) (dfs)
 * [106. Construct Binary Tree from Inorder and Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/106.-Construct-Binary-Tree-from-Inorder-and-Postorder-Traversal) (dfs)
+* [1382. Balance a Binary Search Tree](https://github.com/cocoder39/coco39_LC/wiki/1382.-Balance-a-Binary-Search-Tree) (inorder traverse + divide-and-conquer)
 
 reshape 
 * [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
