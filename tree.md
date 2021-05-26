@@ -50,7 +50,6 @@ inorder
 preorder
 * [144. Binary Tree Preorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/144.-Binary-Tree-Preorder-Traversal)
 * [331. Verify Preorder Serialization of a Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/331.-Verify-Preorder-Serialization-of-a-Binary-Tree)
-* [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (construct, reshape)
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (monotonic stack, vector mimics stack) 
 
 postorder
@@ -67,6 +66,10 @@ reshape
 * [226. Invert Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/226.-Invert-Binary-Tree) (dfs / bfs)
 * [114. Flatten Binary Tree to Linked List](https://github.com/PuChen0211/leetcodeNote/wiki/114.-Flatten-Binary-Tree-to-Linked-List) (preorder, morris / dfs+bottom-up) 
 * [156. Binary Tree Upside Down](https://github.com/PuChen0211/leetcodeNote/wiki/156.-Binary-Tree-Upside-Down) (recursion / iteration)
+
+Serialization/De-serialization
+* [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (pre-order, construct, reshape)
+* [428. Serialize and Deserialize N ary Tree](https://github.com/cocoder39/coco39_LC/wiki/428.-Serialize-and-Deserialize-N-ary-Tree)
 
 divide-and-conquer
 * [450. Delete Node in a BST](https://github.com/PuChen0211/Pu211_LC/wiki/450.-Delete-Node-in-a-BST)
