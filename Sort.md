@@ -17,6 +17,7 @@ heap sort
 * [373. Find K Pairs with Smallest Sums](https://github.com/PuChen0211/Pu211_LC/wiki/373.-Find-K-Pairs-with-Smallest-Sums)
 * [347. Top K Frequent Elements](https://github.com/PuChen0211/Pu211_LC/wiki/347.-Top-K-Frequent-Elements)
 * [295. Find Median from Data Stream](https://github.com/cocoder39/coco39_LC/wiki/295.-Find-Median-from-Data-Stream)
+* [1882. Process Tasks Using Servers](https://github.com/cocoder39/coco39_LC/wiki/1882.-Process-Tasks-Using-Servers)
 
 bucket sort (linear time and space)
 * [49. Group Anagrams](https://github.com/PuChen0211/Pu211_LC/wiki/49.-Group-Anagrams)
