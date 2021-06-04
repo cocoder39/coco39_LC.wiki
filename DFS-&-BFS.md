@@ -24,6 +24,7 @@ dfs
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/Pu211_LC/wiki/131.-Palindrome-Partitioning) (dp, dfs)
 * [489. Robot Room Cleaner](https://github.com/cocoder39/coco39_LC/wiki/489.-Robot-Room-Cleaner)
 * [827. Making A Large Island](https://github.com/cocoder39/coco39_LC/wiki/827.-Making-A-Large-Island) (uf is also an option)
+* [490. The Maze](https://github.com/cocoder39/coco39_LC/wiki/490.-The-Maze)
 
 
 Distribute elements to K buckets (dfs + pruning)
