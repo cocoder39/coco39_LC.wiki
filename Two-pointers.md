@@ -8,6 +8,7 @@ sliding window
 * [395. Longest Substring with At Least K Repeating Characters](https://github.com/cocoder39/coco39_LC/wiki/395.-Longest-Substring-with-At-Least-K-Repeating-Characters)
 * [1839. Longest Substring Of All Vowels in Order](https://github.com/cocoder39/coco39_LC/wiki/1839.-Longest-Substring-Of-All-Vowels-in-Order)
 * [1838. Frequency of the Most Frequent Element](https://github.com/cocoder39/coco39_LC/wiki/1838.-Frequency-of-the-Most-Frequent-Element)
+* [1888. Minimum Number of Flips to Make the Binary String Alternating](https://github.com/cocoder39/coco39_LC/wiki/1888.-Minimum-Number-of-Flips-to-Make-the-Binary-String-Alternating)
 
 delete
 * [27. Remove Element](https://leetcode.com/problems/remove-element/)
