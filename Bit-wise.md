@@ -6,3 +6,7 @@ save memory
 complement
 * [751. IP to CIDR](https://github.com/cocoder39/coco39_LC/wiki/751.-IP-to-CIDR)
 * [1680. Concatenation of Consecutive Binary Numbers](https://github.com/cocoder39/coco39_LC/wiki/1680.-Concatenation-of-Consecutive-Binary-Numbers)
+
+prefix1 ^ prefix2 = substring
+* [1915. Number of Wonderful Substrings](https://github.com/cocoder39/coco39_LC/wiki/1915.-Number-of-Wonderful-Substrings)
+
