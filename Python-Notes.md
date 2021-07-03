@@ -6,6 +6,25 @@ dictionary value is mutable
 {3: [3, 4, 5]}
 ```
 
+iterate dict
+reference: https://realpython.com/iterate-through-dictionary-python/
+```
+>>> for key in a_dict:
+>>>     print(key, '->', a_dict[key])
+
+>>> for item in a_dict.items():
+>>>     print(item)
+
+>>> for key, value in a_dict.items():
+>>>     print(key, '->', value)
+
+>>> for key in a_dict.keys():
+>>>     print(key, '->', a_dict[key])
+
+>>> for value in a_dict.values():
+>>>     print(value)
+```
+
 Counter
 ```
 >>> s = collections.Counter('gallahad')
