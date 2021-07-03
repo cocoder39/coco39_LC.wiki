@@ -95,3 +95,14 @@ list extend
 [1, 2, 3, 4, 5, 6]
 ```
 
+private method
+```
+# Declaring public method
+def fun(self):
+    print("Public method")
+  
+# Declaring private method
+def __fun(self):
+    print("Private method")
+```
+
