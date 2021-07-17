@@ -84,6 +84,7 @@ longest increasing sequence
 Misc
 * [32. Longest Valid Parentheses](https://github.com/PuChen0211/leetcodeNote/wiki/32.-Longest-Valid-Parentheses) (stack invalid index / dp extends gap)
 * [361. Bomb Enemy](https://github.com/PuChen0211/leetcodeNote/wiki/361.-Bomb-Enemy)
+* [1931. Painting a Grid With Three Different Colors](https://github.com/cocoder39/coco39_LC/wiki/1931.-Painting-a-Grid-With-Three-Different-Colors) (bit mask + dfs + dp)
 
 2D
 
