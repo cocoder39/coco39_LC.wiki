@@ -138,3 +138,6 @@ Jump Game (dp or greedy kinda of like BFS)
 * [1326. Minimum Number of Taps to Open to Water a Garden](https://github.com/cocoder39/coco39_LC/wiki/1326.-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden)
 * [1024. Video Stitching](https://github.com/cocoder39/coco39_LC/wiki/1024.-Video-Stitching)
 * [1871. Jump Game VII](https://github.com/cocoder39/coco39_LC/wiki/1871.-Jump-Game-VII)
+
+左右双向dp
+* [1937. Maximum Number of Points with Cost](https://github.com/cocoder39/coco39_LC/wiki/1937.-Maximum-Number-of-Points-with-Cost)
