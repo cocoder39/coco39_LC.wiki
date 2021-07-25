@@ -141,3 +141,4 @@ Jump Game (dp or greedy kinda of like BFS)
 
 左右双向dp
 * [1937. Maximum Number of Points with Cost](https://github.com/cocoder39/coco39_LC/wiki/1937.-Maximum-Number-of-Points-with-Cost)
+* [42. Trapping Rain Water](https://github.com/cocoder39/coco39_LC/wiki/42.-Trapping-Rain-Water)
