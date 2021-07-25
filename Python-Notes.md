@@ -125,3 +125,7 @@ def __fun(self):
     print("Private method")
 ```
 
+Reference
+* Main method and import: https://www.educative.io/edpresso/what-is-the-main-method-in-python?affiliate_id=5082902844932096&utm_source=google&utm_medium=cpc&utm_campaign=grokking-ci&utm_term=&utm_campaign=Grokking+Coding+Interview+-+USA%2B&utm_source=adwords&utm_medium=ppc&hsa_acc=5451446008&hsa_cam=1871092258&hsa_grp=84009716779&hsa_ad=396821895536&hsa_src=g&hsa_tgt=aud-470210443636:dsa-1287243227899&hsa_kw=&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gclid=Cj0KCQjw9O6HBhCrARIsADx5qCTDdxeMpVlZYq6glt_ggA6IjNCJnYpZM4WV_0FlVRIzyy0SYrJjsFAaAkTWEALw_wcB
+* Unit Testing: https://realpython.com/python-testing/
+* Google Python Style Guidance: https://google.github.io/styleguide/pyguide.html
