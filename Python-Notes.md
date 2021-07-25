@@ -74,6 +74,7 @@ time complexity of `heapq.heapify()` is O(N) instead of O(log N)
 ```
 
 deep copy
+https://stackoverflow.com/questions/17873384/how-to-deep-copy-a-list
 * list: `new_list = old_list[:]` or `new_list = old_list.copy()`
 
 random
