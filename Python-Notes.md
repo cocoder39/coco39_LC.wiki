@@ -73,9 +73,10 @@ heap
 time complexity of `heapq.heapify()` is O(N) instead of O(log N)
 ```
 
-deep copy
-https://stackoverflow.com/questions/17873384/how-to-deep-copy-a-list
-* list: `new_list = old_list[:]` or `new_list = old_list.copy()`
+deep copy https://stackoverflow.com/questions/17873384/how-to-deep-copy-a-list
+* copy.deepcopy()
+* list: `new_list = old_list[:]` or `new_list = old_list.copy()` are shallow copies
+  * they do not recursively makes copies of the inner objects. It only makes a copy of the outermost list, while still referencing the inner lists from the previous variable, hence, when you mutate the inner lists, the change is reflected in both the original list and the shallow copy. But the outer layer is a deep copy. Overall, don't rely on this for deep copy
 
 random
 * random.random() gives you a random floating point number in the range [0.0, 1.0)
