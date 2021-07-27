@@ -47,6 +47,15 @@ deque([3, 1, 2])
 >>> 
 ```
 
+set
+```
+>>> a = set([1,2,3])
+>>> b = [1,2,3,4]
+>>> a.update(b)
+>>> a
+{1, 2, 3, 4}
+```
+
 sort
 ```
 from functools import cmp_to_key
