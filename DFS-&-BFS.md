@@ -14,6 +14,7 @@ shortest path
 * [317. Shortest Distance from All Buildings](https://github.com/cocoder39/coco39_LC/wiki/317.-Shortest-Distance-from-All-Buildings)
 * [675. Cut Off Trees for Golf Event](https://github.com/cocoder39/coco39_LC/wiki/675.-Cut-Off-Trees-for-Golf-Event)
 * [847. Shortest Path Visiting All Nodes](https://github.com/cocoder39/coco39_LC/wiki/847.-Shortest-Path-Visiting-All-Nodes)
+* [815. Bus Routes](https://github.com/cocoder39/coco39_LC/wiki/815.-Bus-Routes)
 
 dfs
 
