@@ -23,6 +23,7 @@ Dijkstra's ([wiki pq implementation](https://en.wikipedia.org/wiki/Dijkstra%27s_
 * [787. Cheapest Flights Within K Stops](https://github.com/cocoder39/coco39_LC/wiki/787.-Cheapest-Flights-Within-K-Stops) (limited node count shorted path) (bellman-ford) (dp)
 * [505. The Maze II](https://github.com/cocoder39/coco39_LC/wiki/505.-The-Maze-II)
 * [499. The Maze III](https://github.com/cocoder39/coco39_LC/wiki/499.-The-Maze-III)
+* [542. 01 Matrix](https://github.com/cocoder39/coco39_LC/wiki/542.-01-Matrix)
 
 multiple sources bfs
 * [1162. As Far from Land as Possible](https://github.com/cocoder39/coco39_LC/wiki/1162.-As-Far-from-Land-as-Possible)
