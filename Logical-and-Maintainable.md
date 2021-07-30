@@ -4,4 +4,5 @@ Key capabilities to demonstrate:
 
 * [68. Text Justification](https://github.com/cocoder39/coco39_LC/wiki/68.-Text-Justification)
 * [8. String to Integer (atoi)](https://github.com/cocoder39/coco39_LC/wiki/8.-String-to-Integer-(atoi))
+* [388. Longest Absolute File Path](https://github.com/cocoder39/coco39_LC/wiki/388.-Longest-Absolute-File-Path)
 
