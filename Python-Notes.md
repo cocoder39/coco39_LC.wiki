@@ -75,6 +75,14 @@ def cmp_func(x, y):
         
 # Sort nums by cmp_func decreasingly.
 nums.sort(key = functools.cmp_to_key(cmp_func))
+
+```
+
+```
+>>> data = [(1,2,3),(1,2,1),(1,1,4)]
+>>> sorted(data, key=lambda d: (d[0],d[1]), reverse=False)
+[(1, 1, 4), (1, 2, 3), (1, 2, 1)]
+
 ```
 
 heap
