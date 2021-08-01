@@ -6,6 +6,13 @@ dictionary value is mutable
 {3: [3, 4, 5]}
 ```
 
+default valu
+```
+>>> d = {1: 4}
+>>> d.get(2, 4)
+4
+```
+
 iterate dict
 reference: https://realpython.com/iterate-through-dictionary-python/
 ```
