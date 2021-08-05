@@ -9,3 +9,7 @@ stack
 * [636. Exclusive Time of Functions](https://github.com/cocoder39/coco39_LC/wiki/636.-Exclusive-Time-of-Functions)
 * [1209. Remove All Adjacent Duplicates in String II](https://github.com/cocoder39/coco39_LC/wiki/1209.-Remove-All-Adjacent-Duplicates-in-String-II)
 * [739. Daily Temperatures](https://github.com/cocoder39/coco39_LC/wiki/739.-Daily-Temperatures)
+
+Parser
+* [341. Flatten Nested List Iterator](https://github.com/cocoder39/coco39_LC/wiki/341.-Flatten-Nested-List-Iterator)
+* [385. Mini Parser](https://github.com/cocoder39/coco39_LC/wiki/385.-Mini-Parser)
