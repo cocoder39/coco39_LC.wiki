@@ -4,6 +4,7 @@ Monotonically Increasing Stack (appending 0 to original array to purge stack) ht
 * [1727. Largest Submatrix With Rearrangements](https://github.com/cocoder39/coco39_LC/wiki/1727.-Largest-Submatrix-With-Rearrangements)
 * [1856. Maximum Subarray Min Product](https://github.com/cocoder39/coco39_LC/wiki/1856.-Maximum-Subarray-Min-Product)
 * [42. Trapping Rain Water](https://github.com/cocoder39/coco39_LC/wiki/42.-Trapping-Rain-Water)
+* [739. Daily Temperatures](https://github.com/cocoder39/coco39_LC/wiki/739.-Daily-Temperatures)
 
 stack
 * [636. Exclusive Time of Functions](https://github.com/cocoder39/coco39_LC/wiki/636.-Exclusive-Time-of-Functions)
