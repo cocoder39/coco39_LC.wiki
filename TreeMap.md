@@ -1,1 +1,2 @@
-[1825. Finding MK Average](https://github.com/cocoder39/coco39_LC/wiki/1825.-Finding-MK-Average)
+* [1825. Finding MK Average](https://github.com/cocoder39/coco39_LC/wiki/1825.-Finding-MK-Average)
+* [2276. Count Integers in Intervals](https://github.com/cocoder39/coco39_LC/wiki/2276.-Count-Integers-in-Intervals)
