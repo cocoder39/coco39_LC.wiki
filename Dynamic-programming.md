@@ -59,6 +59,7 @@ range sum
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum) (two pointers / binary search)
 
 * [523. Continuous Subarray Sum](https://github.com/cocoder39/coco39_LC/wiki/523.-Continuous-Subarray-Sum) (prefix-sum + variant of 2-sum)
+* [560. Subarray Sum Equals K](https://github.com/cocoder39/coco39_LC/wiki/560.-Subarray-Sum-Equals-K) (prefix-sum + variant of 2-sum)
 
 max subarray
 * [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
