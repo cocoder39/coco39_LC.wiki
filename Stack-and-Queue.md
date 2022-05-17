@@ -12,6 +12,9 @@ stack
 * [739. Daily Temperatures](https://github.com/cocoder39/coco39_LC/wiki/739.-Daily-Temperatures)
 * [921. Minimum Add to Make Parentheses Valid](https://github.com/cocoder39/coco39_LC/wiki/921.-Minimum-Add-to-Make-Parentheses-Valid)
 
+Using stack to parse expression (logical & maintainable)
+* [394. Decode String](https://github.com/cocoder39/coco39_LC/wiki/394.-Decode-String)
+
 Parser
 * [341. Flatten Nested List Iterator](https://github.com/cocoder39/coco39_LC/wiki/341.-Flatten-Nested-List-Iterator)
 * [385. Mini Parser](https://github.com/cocoder39/coco39_LC/wiki/385.-Mini-Parser)
