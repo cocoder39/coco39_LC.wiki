@@ -11,3 +11,5 @@ Key capabilities to demonstrate:
 
 Duplication handling
 * [923. 3Sum With Multiplicity](https://github.com/cocoder39/coco39_LC/wiki/923.-3Sum-With-Multiplicity)
+
+* [54. Spiral Matrix](https://github.com/cocoder39/coco39_LC/wiki/54.-Spiral-Matrix)
