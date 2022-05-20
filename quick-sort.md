@@ -1,4 +1,4 @@
-key words: array, comparison sort, unstable. average time is O(n * log n), worst time is O(n ^ 2)
+key words: array, comparison sort, unstable. average time is O(n * log n), worst time is O(n ^ 2) when partition is unbalanced (1 vs n-1 -> 1 vs n-2). The space complexity is from recursion stack, which is O(log n) on avg but O(n) in the worst case.
 
 * choice of pivot
 
