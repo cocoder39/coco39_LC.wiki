@@ -1,5 +1,7 @@
 key words: array, comparison sort, unstable. average time is O(n * log n), worst time is O(n ^ 2) when partition is unbalanced (1 vs n-1 -> 1 vs n-2). The space complexity is from recursion stack, which is O(log n) on avg but O(n) in the worst case.
 
+reference https://www.interviewbit.com/tutorial/quicksort-algorithm/#:~:text=Space%20Complexity%20of%20Quick%20sort,order%20O(log%20n)%20.
+
 * choice of pivot
 
 choose min/max value from an already sorted causes worst-case. One better way is choosing the median of first, middle and last element. a even stronger tule, for larger arrays, is to pick median(median(first 1/3), median(middle 1/3), median(final 1/3))
