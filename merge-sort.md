@@ -1,3 +1,5 @@
+Time complexity is O(n * log n) and space complexity is O(n) Notes: O(log n) space for call stack and O(n) for auxiliary space
+
 ```
 #include <iostream>
 #include <vector>
