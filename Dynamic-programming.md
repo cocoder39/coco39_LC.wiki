@@ -25,8 +25,6 @@ core:
 * [338. Counting Bits](https://github.com/PuChen0211/leetcodeNote/wiki/338.-Counting-Bits) ([191. Number of 1 Bits](https://github.com/PuChen0211/leetcodeNote/wiki/191.-Number-of-1-Bits))
 * [357. Count Numbers with Unique Digits](https://github.com/PuChen0211/leetcodeNote/wiki/357.-Count-Numbers-with-Unique-Digits)
 * [322. Coin Change](https://github.com/PuChen0211/Leetcode-Note/wiki/322.-Coin-Change) 
-* [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
-* [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
 * [131. Palindrome Partitioning](https://github.com/PuChen0211/leetcodeNote/wiki/131.-Palindrome-Partitioning) (backtracking)
 * [279. Perfect Squares](https://github.com/PuChen0211/leetcodeNote/wiki/279.-Perfect-Squares) 
 * [368. Largest Divisible Subset](https://github.com/PuChen0211/leetcodeNote/wiki/368.-Largest-Divisible-Subset)
@@ -37,6 +35,11 @@ core:
 * [413. Arithmetic Slices](https://github.com/PuChen0211/Pu211_LC/wiki/413.-Arithmetic-Slices)
 * [1048. Longest String Chain](https://github.com/cocoder39/coco39_LC/wiki/1048.-Longest-String-Chain)
 * [1787. Make the XOR of All Segments Equal to Zero](https://github.com/cocoder39/coco39_LC/wiki/1787.-Make-the-XOR-of-All-Segments-Equal-to-Zero)
+
+word break
+* [139. Word Break](https://github.com/PuChen0211/leetcodeNote/wiki/139.-Word-Break)
+* [140. Word Break II](https://github.com/PuChen0211/leetcodeNote/wiki/140.-Word-Break-II) (dfs)
+* [472. Concatenated Words](https://github.com/cocoder39/coco39_LC/wiki/472.-Concatenated-Words)
 
 enumeration  
 * [198. House Robber](https://github.com/PuChen0211/leetcodeNote/wiki/198.-House-Robber)
