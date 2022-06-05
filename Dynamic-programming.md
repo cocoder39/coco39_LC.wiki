@@ -82,7 +82,6 @@ longest increasing sequence
 * [354. Russian Doll Envelopes](https://github.com/PuChen0211/leetcodeNote/wiki/354.-Russian-Doll-Envelopes)
 * Interval Scheduling
     * [646. Maximum Length of Pair Chain](https://github.com/cocoder39/coco39_LC/wiki/646.-Maximum-Length-of-Pair-Chain)
-    * [1235. Maximum Profit in Job Scheduling](https://github.com/cocoder39/coco39_LC/wiki/1235.-Maximum-Profit-in-Job-Scheduling)
 * [1626. Best Team With No Conflicts](https://github.com/cocoder39/coco39_LC/wiki/1626.-Best-Team-With-No-Conflicts)
 
 Misc
@@ -132,6 +131,7 @@ Minimax
 
 Knapsack Problem
 * 0-1 Knapsack Problem
+    * [1235. Maximum Profit in Job Scheduling](https://github.com/cocoder39/coco39_LC/wiki/1235.-Maximum-Profit-in-Job-Scheduling)
 * Bounded Knapsack Problem
 * Unbounded Knapsack problem
     * [518. Coin Change 2](https://github.com/cocoder39/coco39_LC/wiki/518.-Coin-Change-2)
