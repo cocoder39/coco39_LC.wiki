@@ -4,6 +4,7 @@ Merge intervals
 * [56. Merge Intervals](https://github.com/cocoder39/coco39_LC/wiki/56.-Merge-Intervals)
 * [57. Insert Interval](https://github.com/cocoder39/coco39_LC/wiki/57.-Insert-Interval)
 * [759. Employee Free Time](https://github.com/cocoder39/coco39_LC/wiki/759.-Employee-Free-Time)
+* [1229. Meeting Scheduler](https://github.com/cocoder39/coco39_LC/wiki/1229.-Meeting-Scheduler)
 
 intersection
 * [986. Interval List Intersections](https://github.com/cocoder39/coco39_LC/wiki/986.-Interval-List-Intersections)
