@@ -2,6 +2,7 @@
 * [212. Word Search II](https://github.com/cocoder39/coco39_LC/wiki/212.-Word-Search-II) (use trie to prune in backtracking)
 * [642. Design Search Autocomplete System](https://github.com/cocoder39/coco39_LC/wiki/642.-Design-Search-Autocomplete-System)
 * [1268. Search Suggestions System](https://github.com/cocoder39/coco39_LC/wiki/1268.-Search-Suggestions-System)
+* [1166. Design File System](https://github.com/cocoder39/coco39_LC/wiki/1166.-Design-File-System)
 
 
 bit prefix
