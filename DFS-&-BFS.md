@@ -16,6 +16,7 @@ shortest path
 * [847. Shortest Path Visiting All Nodes](https://github.com/cocoder39/coco39_LC/wiki/847.-Shortest-Path-Visiting-All-Nodes)
 * [815. Bus Routes](https://github.com/cocoder39/coco39_LC/wiki/815.-Bus-Routes)
 * [286. Walls and Gates](https://github.com/cocoder39/coco39_LC/wiki/286.-Walls-and-Gates)
+* [854. K Similar Strings](https://github.com/cocoder39/coco39_LC/wiki/854.-K-Similar-Strings)
 
 dfs
 
