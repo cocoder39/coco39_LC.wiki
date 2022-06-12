@@ -83,4 +83,4 @@ recursion
 * [341. Flatten Nested List Iterator](https://github.com/cocoder39/coco39_LC/wiki/341.-Flatten-Nested-List-Iterator)
 
 backtrack
-* [37. Sudoku Solver](https://github.com/cocoder39/coco39_LC/wiki/37.-Sudoku-Solver)
+* [37. Sudoku Solver](https://github.com/cocoder39/coco39_LC/wiki/37.-Sudoku-Solver) ([36. Valid Sudoku](https://github.com/cocoder39/coco39_LC/wiki/36.-Valid-Sudoku))
