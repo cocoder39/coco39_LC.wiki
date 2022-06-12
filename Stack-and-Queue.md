@@ -12,6 +12,7 @@ stack
 * [739. Daily Temperatures](https://github.com/cocoder39/coco39_LC/wiki/739.-Daily-Temperatures)
 * [921. Minimum Add to Make Parentheses Valid](https://github.com/cocoder39/coco39_LC/wiki/921.-Minimum-Add-to-Make-Parentheses-Valid)
 * [735. Asteroid Collision](https://github.com/cocoder39/coco39_LC/wiki/735.-Asteroid-Collision)
+* [1472. Design Browser History](https://github.com/cocoder39/coco39_LC/wiki/1472.-Design-Browser-History)
 
 Using stack to parse expression (logical & maintainable)
 * [394. Decode String](https://github.com/cocoder39/coco39_LC/wiki/394.-Decode-String)
