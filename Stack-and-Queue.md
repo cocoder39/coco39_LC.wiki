@@ -16,12 +16,10 @@ stack
 
 Using stack to parse expression (logical & maintainable)
 * [394. Decode String](https://github.com/cocoder39/coco39_LC/wiki/394.-Decode-String)
+* [224. Basic Calculator](https://github.com/cocoder39/coco39_LC/wiki/224.-Basic-Calculator)
+* [227. Basic Calculator II](https://github.com/cocoder39/coco39_LC/wiki/227.-Basic-Calculator-II)
+* [772. Basic Calculator III](https://github.com/cocoder39/coco39_LC/wiki/772.-Basic-Calculator-III)
 
 Parser
 * [341. Flatten Nested List Iterator](https://github.com/cocoder39/coco39_LC/wiki/341.-Flatten-Nested-List-Iterator)
 * [385. Mini Parser](https://github.com/cocoder39/coco39_LC/wiki/385.-Mini-Parser)
-
-Evaluate Expression
-* [224. Basic Calculator](https://github.com/cocoder39/coco39_LC/wiki/224.-Basic-Calculator)
-* [227. Basic Calculator II](https://github.com/cocoder39/coco39_LC/wiki/227.-Basic-Calculator-II)
-* [772. Basic Calculator III](https://github.com/cocoder39/coco39_LC/wiki/772.-Basic-Calculator-III)
