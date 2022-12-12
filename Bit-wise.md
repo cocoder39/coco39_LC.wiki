@@ -13,3 +13,4 @@ prefix1 ^ prefix2 = substring
 
 AND
 * [2275. Largest Combination With Bitwise AND Greater Than Zero](https://github.com/cocoder39/coco39_LC/wiki/2275.-Largest-Combination-With-Bitwise-AND-Greater-Than-Zero)
+* [1386. Cinema Seat Allocation](https://github.com/cocoder39/coco39_LC/wiki/1386.-Cinema-Seat-Allocation)
