@@ -47,3 +47,6 @@ interval
 intersection
 * [349. Intersection of Two Arrays](https://github.com/PuChen0211/leetcodeNote/wiki/349.-Intersection-of-Two-Arrays)
 * [350. Intersection of Two Arrays II](https://github.com/PuChen0211/leetcodeNote/wiki/350.-Intersection-of-Two-Arrays-II)
+
+Misc
+* [945. Minimum Increment to Make Array Unique](https://github.com/cocoder39/coco39_LC/wiki/945.-Minimum-Increment-to-Make-Array-Unique)
