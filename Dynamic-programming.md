@@ -69,6 +69,7 @@ range sum
 max subarray
 * [53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray) (Kadane algorithm)
 * [152. Maximum Product Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/152.-Maximum-Product-Subarray)
+* [1352. Product of the Last K Numbers](https://github.com/cocoder39/coco39_LC/wiki/1352.-Product-of-the-Last-K-Numbers)
 
 stock
 * [121. Best Time to Buy and Sell Stock](https://github.com/PuChen0211/leetcodeNote/wiki/121.-Best-Time-to-Buy-and-Sell-Stock) ([53. Maximum Subarray](https://github.com/PuChen0211/leetcodeNote/wiki/53.-Maximum-Subarray))
