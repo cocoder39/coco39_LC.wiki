@@ -8,6 +8,7 @@
 * [287. Find the Duplicate Number](https://github.com/PuChen0211/Pu211_LC/wiki/287.-Find-the-Duplicate-Number)
 * [275. H Index II](https://github.com/PuChen0211/Pu211_LC/wiki/275.-H-Index-II)
 * [302. Smallest Rectangle Enclosing Black Pixels](https://github.com/PuChen0211/Pu211_LC/wiki/302.-Smallest-Rectangle-Enclosing-Black-Pixels)
+* [1712. Ways to Split Array Into Three Subarrays](https://github.com/cocoder39/coco39_LC/wiki/1712.-Ways-to-Split-Array-Into-Three-Subarrays)
 
 double
 * [50. Pow(x, n)](https://github.com/PuChen0211/Pu211_LC/wiki/50.-Pow(x,-n))
