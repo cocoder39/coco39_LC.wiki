@@ -4,8 +4,10 @@ Interview problem: this solution can be used to solve a variant of LC Course Sch
 
 tradeoffs between topological sort vs dfs: topological sort is good at inferring the ordering for all courses while dfs is efficient to infer the ordering for a specific course
 
-subproblem 1 - get ordering: which can be solved by regular DFS
-subproblem 2 - loop detection: 
+subproblem 1 - get ordering: which can be solved by regular DFS with a visited set
+subproblem 2 - loop detection: check if next node to be visited is already in recursion path (indicating a loop is formed)
+
+visited set is superset of recursion path. all nodes in recursion path should be in visited set but visited set could contain nodes in other recursion paths
 ```
 # Python program to detect cycle
 # in a graph
