@@ -20,6 +20,7 @@ heap sort
 * [295. Find Median from Data Stream](https://github.com/cocoder39/coco39_LC/wiki/295.-Find-Median-from-Data-Stream)
 * [1882. Process Tasks Using Servers](https://github.com/cocoder39/coco39_LC/wiki/1882.-Process-Tasks-Using-Servers)
 * [1801. Number of Orders in the Backlog](https://github.com/cocoder39/coco39_LC/wiki/1801.-Number-of-Orders-in-the-Backlog)
+* [1405. Longest Happy String](https://github.com/cocoder39/coco39_LC/wiki/1405.-Longest-Happy-String)
 
 bucket sort (linear time and space)
 * [49. Group Anagrams](https://github.com/PuChen0211/Pu211_LC/wiki/49.-Group-Anagrams)
