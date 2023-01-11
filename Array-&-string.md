@@ -65,3 +65,4 @@ Misc
 * [755. Pour Water](https://github.com/cocoder39/coco39_LC/wiki/755.-Pour-Water)
 * [336. Palindrome Pairs](https://github.com/cocoder39/coco39_LC/wiki/336.-Palindrome-Pairs)
 * [1257. Smallest Common Region](https://github.com/cocoder39/coco39_LC/wiki/1257.-Smallest-Common-Region)
+* [1404. Number of Steps to Reduce a Number in Binary Representation to One](https://github.com/cocoder39/coco39_LC/wiki/1404.-Number-of-Steps-to-Reduce-a-Number-in-Binary-Representation-to-One)
