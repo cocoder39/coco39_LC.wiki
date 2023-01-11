@@ -1,6 +1,8 @@
 Reference: https://www.geeksforgeeks.org/detect-cycle-in-a-graph/
 
-Interview problem: this solution can be used to solve a variant of LC Course Schedule problem. Eg, given prerequisites, and a target course, find the ordering to get the course and detect loop if there exists loop. 
+Option 1: DFS
+
+Snap interview problem: this solution can be used to solve a variant of LC Course Schedule problem. Eg, given prerequisites, and a target course, find the ordering to get the course and detect loop if there exists loop. 
 
 tradeoffs between topological sort vs dfs: topological sort is good at inferring the ordering for all courses while dfs is efficient to infer the ordering for a specific course
 
@@ -69,3 +71,15 @@ else:
 # Thanks to Divyanshu Mehta for contributing this code
 
 ```
+
+Option 2: topological sort
+
+check in-degree
+
+Option 3: BFS
+
+EG given a directed graph and a target node, find shorted cycle that includes target (Google interview)
+
+bfs traversal + assign a rank to each layer -> once rank collision -> cycle
+
+
