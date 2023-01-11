@@ -15,6 +15,7 @@ tree property
 path
 * [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (dfs)
 * [113. Path Sum II](https://github.com/PuChen0211/Leetcode-Note/wiki/113.-Path-Sum-II) (dfs + backtracking)
+* [2246. Longest Path With Different Adjacent Characters](https://github.com/cocoder39/coco39_LC/wiki/2246.-Longest-Path-With-Different-Adjacent-Characters)
 * [129. Sum Root to Leaf Numbers](https://github.com/PuChen0211/Leetcode-Note/wiki/129.-Sum-Root-to-Leaf-Numbers) (dfs)
 * [257. Binary Tree Paths](https://github.com/PuChen0211/Leetcode-Note/wiki/257.-Binary-Tree-Paths) (dfs)
 * [124. Binary Tree Maximum Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/124.-Binary-Tree-Maximum-Path-Sum) (dfs)
