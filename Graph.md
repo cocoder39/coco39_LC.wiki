@@ -38,6 +38,7 @@ dfs/bfs
   * [323. Number of Connected Components in an Undirected Graph](https://github.com/cocoder39/coco39_LC/wiki/323.-Number-of-Connected-Components-in-an-Undirected-Graph)
 * cycle
   * [1192. Critical Connections in a Network](https://github.com/cocoder39/coco39_LC/wiki/1192.-Critical-Connections-in-a-Network)
+  * [Cycle detection in directed graph](https://github.com/cocoder39/coco39_LC/wiki/Cycle-detection-in-directed-graph) (can be applied to solve LC 207)
 * [797. All Paths From Source to Target](https://github.com/cocoder39/coco39_LC/wiki/797.-All-Paths-From-Source-to-Target)
 * [133. Clone Graph](https://github.com/cocoder39/coco39_LC/wiki/133.-Clone-Graph)
 * [959. Regions Cut By Slashes](https://github.com/cocoder39/coco39_LC/wiki/959.-Regions-Cut-By-Slashes) (upscale grid to convert the problem to number of islands)
