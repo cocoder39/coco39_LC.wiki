@@ -55,6 +55,7 @@ preorder
 
 postorder
 * [145. Binary Tree Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/145.-Binary-Tree-Postorder-Traversal) 
+* [1443. Minimum Time to Collect All Apples in a Tree](https://github.com/cocoder39/coco39_LC/wiki/1443.-Minimum-Time-to-Collect-All-Apples-in-a-Tree)
 
 construct tree
 * [108. Convert Sorted Array to Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/108.-Convert-Sorted-Array-to-Binary-Search-Tree) (dfs + binary search)
