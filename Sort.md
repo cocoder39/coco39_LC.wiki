@@ -39,6 +39,7 @@ wiggle sort
 
 customize comparator
 * [179. Largest Number](https://github.com/PuChen0211/leetcodeNote/wiki/179.-Largest-Number)
+* [791. Custom Sort String](https://github.com/cocoder39/coco39_LC/wiki/791.-Custom-Sort-String)
 
 interval
 * [252. Meeting Rooms](https://github.com/PuChen0211/leetcodeNote/wiki/252.-Meeting-Rooms) (greedy)
