@@ -17,6 +17,7 @@ shortest path
 * [815. Bus Routes](https://github.com/cocoder39/coco39_LC/wiki/815.-Bus-Routes)
 * [286. Walls and Gates](https://github.com/cocoder39/coco39_LC/wiki/286.-Walls-and-Gates)
 * [854. K Similar Strings](https://github.com/cocoder39/coco39_LC/wiki/854.-K-Similar-Strings)
+* [1091. Shortest Path in Binary Matrix](https://github.com/cocoder39/coco39_LC/wiki/1091.-Shortest-Path-in-Binary-Matrix)
 
 dfs
 
