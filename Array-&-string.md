@@ -24,6 +24,7 @@ intersection
 matrix
 * [73. Set Matrix Zeroes](https://github.com/PuChen0211/Pu211_LC/wiki/73.-Set-Matrix-Zeroes)
 * [48. Rotate Image](https://github.com/cocoder39/coco39_LC/wiki/48.-Rotate-Image)
+* [498. Diagonal Traverse](https://github.com/cocoder39/coco39_LC/wiki/498.-Diagonal-Traverse)
 * Spiral Matrix
     * [54. Spiral Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/54.-Spiral-Matrix)
     * [59. Spiral Matrix II](https://github.com/cocoder39/coco39_LC/wiki/59.-Spiral-Matrix-II)
