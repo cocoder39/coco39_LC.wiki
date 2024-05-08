@@ -11,6 +11,7 @@ sliding window
 * [1838. Frequency of the Most Frequent Element](https://github.com/cocoder39/coco39_LC/wiki/1838.-Frequency-of-the-Most-Frequent-Element)
 * [1888. Minimum Number of Flips to Make the Binary String Alternating](https://github.com/cocoder39/coco39_LC/wiki/1888.-Minimum-Number-of-Flips-to-Make-the-Binary-String-Alternating)
 * [438. Find All Anagrams in a String](https://github.com/cocoder39/coco39_LC/wiki/438.-Find-All-Anagrams-in-a-String)
+* [1004. Max Consecutive Ones III](https://github.com/cocoder39/coco39_LC/wiki/1004.-Max-Consecutive-Ones-III)
 
 delete
 * [27. Remove Element](https://leetcode.com/problems/remove-element/)
