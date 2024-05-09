@@ -33,3 +33,6 @@ Misc
 left-right 2 points
 * [42. Trapping Rain Water](https://github.com/cocoder39/coco39_LC/wiki/42.-Trapping-Rain-Water)
 * [680. Valid Palindrome II](https://github.com/cocoder39/coco39_LC/wiki/680.-Valid-Palindrome-II)
+
+2 points to 2 arrays
+* [1868. Product of Two Run‐Length Encoded Arrays](https://github.com/cocoder39/coco39_LC/wiki/1868.-Product-of-Two-Run%E2%80%90Length-Encoded-Arrays)
