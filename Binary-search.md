@@ -3,7 +3,7 @@
 * [374. Guess Number Higher or Lower](https://github.com/PuChen0211/Pu211_LC/wiki/374.-Guess-Number-Higher-or-Lower)
 * [69. Sqrt(x)](https://github.com/PuChen0211/Pu211_LC/wiki/69.-Sqrt(x))
 * [34. Search for a Range](https://github.com/PuChen0211/Pu211_LC/wiki/34.-Search-for-a-Range)
-* [162. Find Peak Element](https://github.com/PuChen0211/Pu211_LC/wiki/162.-Find-Peak-Element)
+* [162. Find Peak Element](https://github.com/PuChen0211/Pu211_LC/wiki/162.-Find-Peak-Element) (input is not sorted, but search space can be reduced by half)
 * [35. Search Insert Position](https://github.com/PuChen0211/Pu211_LC/wiki/35.-Search-Insert-Position)
 * [287. Find the Duplicate Number](https://github.com/PuChen0211/Pu211_LC/wiki/287.-Find-the-Duplicate-Number)
 * [275. H Index II](https://github.com/PuChen0211/Pu211_LC/wiki/275.-H-Index-II)
