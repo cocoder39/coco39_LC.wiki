@@ -15,6 +15,7 @@ reverse
 range
 * [163. Missing Ranges](https://github.com/PuChen0211/Pu211_LC/wiki/163.-Missing-Ranges) (dirty)
 * [228. Summary Ranges](https://github.com/PuChen0211/Pu211_LC/wiki/228.-Summary-Ranges) (dirty)
+* [523. Continuous Subarray Sum](https://github.com/cocoder39/coco39_LC/wiki/523.-Continuous-Subarray-Sum)
 
 intersection
 * [14. Longest Common Prefix](https://github.com/PuChen0211/Pu211_LC/wiki/14.-Longest-Common-Prefix)
