@@ -45,3 +45,4 @@ Enumerate potential results with using binary search to reduce search space
 * [1760. Minimum Limit of Balls in a Bag](https://github.com/cocoder39/coco39_LC/wiki/1760.-Minimum-Limit-of-Balls-in-a-Bag)
 * [1802. Maximum Value at a Given Index in a Bounded Array](https://github.com/cocoder39/coco39_LC/wiki/1802.-Maximum-Value-at-a-Given-Index-in-a-Bounded-Array)
 * [1838. Frequency of the Most Frequent Element](https://github.com/cocoder39/coco39_LC/wiki/1838.-Frequency-of-the-Most-Frequent-Element)
+* [1891. Cutting Ribbons](https://github.com/cocoder39/coco39_LC/wiki/1891.-Cutting-Ribbons)
