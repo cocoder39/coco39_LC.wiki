@@ -6,7 +6,7 @@ It depends on the **structure of the search tree** and **the number and location
 
 bfs
 
-shortest path
+shortest path ([BFS Shortest Path Template](https://github.com/cocoder39/coco39_LC/wiki/BFS-Shortest-Path-Template))
 * [127. Word Ladder](https://github.com/PuChen0211/Pu211_LC/wiki/127.-Word-Ladder)
 * [126. Word Ladder II](https://github.com/PuChen0211/Pu211_LC/wiki/126.-Word-Ladder-II)
 * [1197. Minimum Knight Moves](https://github.com/cocoder39/coco39_LC/wiki/1197.-Minimum-Knight-Moves)
