@@ -8,6 +8,7 @@ Key capabilities to demonstrate:
 * [423. Reconstruct Original Digits from English](https://github.com/cocoder39/coco39_LC/wiki/423.-Reconstruct-Original-Digits-from-English)
 * [71. Simplify Path](https://github.com/cocoder39/coco39_LC/wiki/71.-Simplify-Path)
 * [408. Valid Word Abbreviation](https://github.com/cocoder39/coco39_LC/wiki/408.-Valid-Word-Abbreviation)
+* [65. Valid Number](https://github.com/cocoder39/coco39_LC/wiki/65.-Valid-Number)
 
 Duplication handling
 * [923. 3Sum With Multiplicity](https://github.com/cocoder39/coco39_LC/wiki/923.-3Sum-With-Multiplicity)
