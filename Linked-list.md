@@ -42,3 +42,6 @@ deep copy
 
 insertion
 * [708. Insert into a Sorted Circular Linked List](https://github.com/cocoder39/coco39_LC/wiki/708.-Insert-into-a-Sorted-Circular-Linked-List)
+
+skip list
+* [1206. Design Skiplist](https://github.com/cocoder39/coco39_LC/wiki/1206.-Design-Skiplist)
