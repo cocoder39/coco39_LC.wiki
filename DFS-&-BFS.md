@@ -86,3 +86,4 @@ recursion
 
 backtrack
 * [37. Sudoku Solver](https://github.com/cocoder39/coco39_LC/wiki/37.-Sudoku-Solver) ([36. Valid Sudoku](https://github.com/cocoder39/coco39_LC/wiki/36.-Valid-Sudoku))
+* [301. Remove Invalid Parentheses](https://github.com/cocoder39/coco39_LC/wiki/301.-Remove-Invalid-Parentheses) (backtrack with optimization)
