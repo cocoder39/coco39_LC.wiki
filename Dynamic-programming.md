@@ -106,6 +106,7 @@ string match
 * [712. Minimum ASCII Delete Sum for Two Strings](https://github.com/PuChen0211/Pu211_LC/wiki/712.-Minimum-ASCII-Delete-Sum-for-Two-Strings)
 * [718. Maximum Length of Repeated Subarray](https://github.com/cocoder39/coco39_LC/wiki/718.-Maximum-Length-of-Repeated-Subarray)
 * [1143. Longest Common Subsequence](https://github.com/cocoder39/coco39_LC/wiki/1143.-Longest-Common-Subsequence)
+* [2060. Check if an Original String Exists Given Two Encoded Strings](https://github.com/cocoder39/coco39_LC/wiki/2060.-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings)
 
 matrix
 * [62. Unique Paths](https://github.com/PuChen0211/leetcodeNote/wiki/62.-Unique-Paths) (rolling array, combination number) (path)
