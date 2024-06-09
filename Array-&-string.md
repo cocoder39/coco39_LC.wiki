@@ -69,3 +69,4 @@ Misc
 * [336. Palindrome Pairs](https://github.com/cocoder39/coco39_LC/wiki/336.-Palindrome-Pairs)
 * [1257. Smallest Common Region](https://github.com/cocoder39/coco39_LC/wiki/1257.-Smallest-Common-Region)
 * [1404. Number of Steps to Reduce a Number in Binary Representation to One](https://github.com/cocoder39/coco39_LC/wiki/1404.-Number-of-Steps-to-Reduce-a-Number-in-Binary-Representation-to-One)
+* [468. Validate IP Address](https://github.com/cocoder39/coco39_LC/wiki/468.-Validate-IP-Address)
