@@ -53,6 +53,7 @@ matrix
     * number-of-distinct-islands
     * 695. Max Area of Island
 * [694. Number of Distinct Islands](https://github.com/cocoder39/coco39_LC/wiki/694.-Number-of-Distinct-Islands)
+* [529. Minesweeper](https://github.com/cocoder39/coco39_LC/wiki/529.-Minesweeper)
 
 combination
 * [17. Letter Combinations of a Phone Number](https://github.com/PuChen0211/Pu211_LC/wiki/17.-Letter-Combinations-of-a-Phone-Number)
