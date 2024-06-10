@@ -42,6 +42,7 @@ tree (divide-and-conquer)
 * [111. Minimum Depth of Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/111.-Minimum-Depth-of-Binary-Tree) (dfs or bfs)
 * [110. Balanced Binary Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/110.-Balanced-Binary-Tree) (top-down dfs or bottom-up dfs)
 * [100. Same Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/100.-Same-Tree) (recursion + dfs or iteration + stack)
+* [1443. Minimum Time to Collect All Apples in a Tree](https://github.com/cocoder39/coco39_LC/wiki/1443.-Minimum-Time-to-Collect-All-Apples-in-a-Tree)
 
 matrix
 * [200. Number of Islands](https://github.com/PuChen0211/Pu211_LC/wiki/200.-Number-of-Islands) ([305. Number of Islands II](https://github.com/PuChen0211/Pu211_LC/wiki/305.-Number-of-Islands-II))
