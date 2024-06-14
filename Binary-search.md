@@ -40,6 +40,7 @@ longest increasing sequence DP
 find Kth
 * [4. Median of Two Sorted Arrays](https://github.com/PuChen0211/Pu211_LC/wiki/4.-Median-of-Two-Sorted-Arrays)
 * [295. Find Median from Data Stream](https://github.com/PuChen0211/Pu211_LC/wiki/295.-Find-Median-from-Data-Stream)
+* [1060. Missing Element in Sorted Array](https://github.com/cocoder39/coco39_LC/wiki/1060.-Missing-Element-in-Sorted-Array)
 
 Enumerate potential results with using binary search to reduce search space 
 * [1760. Minimum Limit of Balls in a Bag](https://github.com/cocoder39/coco39_LC/wiki/1760.-Minimum-Limit-of-Balls-in-a-Bag)
