@@ -9,7 +9,7 @@ stack & queue
 * [232. Implement Queue using Stacks](https://github.com/PuChen0211/Pu211_LC/wiki/232.-Implement-Queue-using-Stacks)
 * [225. Implement Stack using Queues](https://github.com/PuChen0211/Pu211_LC/wiki/225.-Implement-Stack-using-Queues)
 * [155. Min Stack](https://github.com/PuChen0211/Pu211_LC/wiki/155.-Min-Stack) (implement min queue with min stack)
-* [895. Maximum Frequency Stack](https://github.com/cocoder39/coco39_LC/wiki/895.-Maximum-Frequency-Stack) (similar technique is used in 146 LFU cache)
+* [895. Maximum Frequency Stack](https://github.com/cocoder39/coco39_LC/wiki/895.-Maximum-Frequency-Stack) (similar technique is used in 146 LFU cache to identify min or max frequency in O(1))
 
 monotonic stack
 * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (monotonic stack, vector mimics stack) 
@@ -26,4 +26,4 @@ array
 
 hashtable (O(1) indexing) + Doubly linked list (maintain order + O(1) insertion and deletion)
 * [460. LFU Cache](https://github.com/cocoder39/coco39_LC/wiki/460.-LFU-Cache)
-* [146. LRU Cache](https://github.com/PuChen0211/Pu211_LC/wiki/146.-LRU-Cache) (record min freq O(1) instead of maintaining freq in sorted data structure O(log N), similar technique is used in 895. Maximum Frequency Stack))
+* [146. LRU Cache](https://github.com/PuChen0211/Pu211_LC/wiki/146.-LRU-Cache) (record min freq O(1) instead of maintaining freq in sorted data structure O(log N), similar technique is used in 895. Maximum Frequency Stack to identify min or max frequency in O(1)))
