@@ -74,7 +74,7 @@ reshape
 Serialization/De-serialization
 * [297. Serialize and Deserialize Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/297.-Serialize-and-Deserialize-Binary-Tree) (pre-order, construct, reshape)
 * [428. Serialize and Deserialize N ary Tree](https://github.com/cocoder39/coco39_LC/wiki/428.-Serialize-and-Deserialize-N-ary-Tree)
-* [449. Serialize and Deserialize BST](https://leetcode.com/problems/serialize-and-deserialize-bst/)
+* [449. Serialize and Deserialize BST](https://github.com/cocoder39/coco39_LC/wiki/449.-Serialize-and-Deserialize-BST)
 * [536. Construct Binary Tree from String](https://github.com/cocoder39/coco39_LC/wiki/536.-Construct-Binary-Tree-from-String)
 
 divide-and-conquer
