@@ -23,6 +23,6 @@ monotonic queue
 array
 * [348. Design Tic-Tac-Toe](https://github.com/PuChen0211/Pu211_LC/wiki/348.-Design-Tic-Tac-Toe)
 
-hashtable + Doubly linked list
+hashtable (O(1) indexing) + Doubly linked list (maintain order + O(1) insertion and deletion)
 * [460. LFU Cache](https://github.com/cocoder39/coco39_LC/wiki/460.-LFU-Cache)
 * [146. LRU Cache](https://github.com/PuChen0211/Pu211_LC/wiki/146.-LRU-Cache) (to be continue)
