@@ -25,4 +25,4 @@ array
 
 hashtable (O(1) indexing) + Doubly linked list (maintain order + O(1) insertion and deletion)
 * [460. LFU Cache](https://github.com/cocoder39/coco39_LC/wiki/460.-LFU-Cache)
-* [146. LRU Cache](https://github.com/PuChen0211/Pu211_LC/wiki/146.-LRU-Cache) (to be continue)
+* [146. LRU Cache](https://github.com/PuChen0211/Pu211_LC/wiki/146.-LRU-Cache) (record min freq O(1) instead of maintaining freq in sorted data structure O(log N))
