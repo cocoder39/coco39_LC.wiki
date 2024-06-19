@@ -39,25 +39,28 @@ populating next right pointers
 * [116. Populating Next Right Pointers in Each Node](https://github.com/PuChen0211/Leetcode-Note/wiki/116.-Populating-Next-Right-Pointers-in-Each-Node) (bfs)
 * [117. Populating Next Right Pointers in Each Node II](https://github.com/PuChen0211/Leetcode-Note/wiki/117.-Populating-Next-Right-Pointers-in-Each-Node-II) (bfs + dummy)
 
-inorder
-* [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (iteration / morris)
-* [99. Recover Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/99.-Recover-Binary-Search-Tree) (morris)
-* [98. Validate Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (iteration)
-* [173. Binary Search Tree Iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/173.-Binary-Search-Tree-Iterator) (iteration)
-* [285. Inorder Successor in BST](https://github.com/PuChen0211/Leetcode-Note/wiki/285.-Inorder-Successor-in-BST) (recursion / iteration)
-* [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (iteration+deque / stack)
-* [270. Closest Binary Search Tree Value](https://github.com/PuChen0211/Leetcode-Note/wiki/270.-Closest-Binary-Search-Tree-Value) ([272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
-* [230. Kth Smallest Element in a BST](https://github.com/PuChen0211/Leetcode-Note/wiki/230.-Kth-Smallest-Element-in-a-BST) (iteration / [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
-* [426. Convert Binary Search Tree to Sorted Doubly Linked List](https://github.com/cocoder39/coco39_LC/wiki/426.-Convert-Binary-Search-Tree-to-Sorted-Doubly-Linked-List)
+* Iterative
+    * inorder
+        * [94. Binary Tree Inorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/94.-Binary-Tree-Inorder-Traversal) (iteration / morris)
+        * [99. Recover Binary Search Tree](https://github.com/PuChen0211/leetcodeNote/wiki/99.-Recover-Binary-Search-Tree) (morris)
+        * [98. Validate Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/98.-Validate-Binary-Search-Tree) (iteration)
+        * [173. Binary Search Tree Iterator](https://github.com/PuChen0211/Leetcode-Note/wiki/173.-Binary-Search-Tree-Iterator) (iteration)
+        * [285. Inorder Successor in BST](https://github.com/PuChen0211/Leetcode-Note/wiki/285.-Inorder-Successor-in-BST) (recursion / iteration)
+        * [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II) (iteration+deque / stack)
+        * [270. Closest Binary Search Tree Value](https://github.com/PuChen0211/Leetcode-Note/wiki/270.-Closest-Binary-Search-Tree-Value) ([272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
+        * [230. Kth Smallest Element in a BST](https://github.com/PuChen0211/Leetcode-Note/wiki/230.-Kth-Smallest-Element-in-a-BST) (iteration / [272. Closest Binary Search Tree Value II](https://github.com/PuChen0211/Leetcode-Note/wiki/272.-Closest-Binary-Search-Tree-Value-II))
+        * [426. Convert Binary Search Tree to Sorted Doubly Linked List](https://github.com/cocoder39/coco39_LC/wiki/426.-Convert-Binary-Search-Tree-to-Sorted-Doubly-Linked-List)
 
-preorder
-* [144. Binary Tree Preorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/144.-Binary-Tree-Preorder-Traversal)
-* [331. Verify Preorder Serialization of a Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/331.-Verify-Preorder-Serialization-of-a-Binary-Tree)
-* [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (monotonic stack, vector mimics stack) 
+    * preorder
+        * [144. Binary Tree Preorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/144.-Binary-Tree-Preorder-Traversal)
+        * [331. Verify Preorder Serialization of a Binary Tree](https://github.com/PuChen0211/leetcodeNote/wiki/331.-Verify-Preorder-Serialization-of-a-Binary-Tree)
+        * [255. Verify Preorder Sequence in Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/255.-Verify-Preorder-Sequence-in-Binary-Search-Tree) (monotonic stack, vector mimics stack) 
 
-postorder
-* [145. Binary Tree Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/145.-Binary-Tree-Postorder-Traversal) 
-* [1443. Minimum Time to Collect All Apples in a Tree](https://github.com/cocoder39/coco39_LC/wiki/1443.-Minimum-Time-to-Collect-All-Apples-in-a-Tree)
+    * postorder
+        * [145. Binary Tree Postorder Traversal](https://github.com/PuChen0211/Leetcode-Note/wiki/145.-Binary-Tree-Postorder-Traversal) 
+        * [1443. Minimum Time to Collect All Apples in a Tree](https://github.com/cocoder39/coco39_LC/wiki/1443.-Minimum-Time-to-Collect-All-Apples-in-a-Tree)
+    * misc
+        * [872. Leaf‐Similar Trees](https://github.com/cocoder39/coco39_LC/wiki/872.-Leaf%E2%80%90Similar-Trees)
 
 construct tree
 * [108. Convert Sorted Array to Binary Search Tree](https://github.com/PuChen0211/Leetcode-Note/wiki/108.-Convert-Sorted-Array-to-Binary-Search-Tree) (dfs + binary search)
