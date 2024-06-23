@@ -62,6 +62,8 @@ Permutation
 * [1850. Minimum Adjacent Swaps to Reach the Kth Smallest Number](https://github.com/cocoder39/coco39_LC/wiki/1850.-Minimum-Adjacent-Swaps-to-Reach-the-Kth-Smallest-Number)
 * [60. Permutation Sequence](https://github.com/cocoder39/coco39_LC/wiki/60.-Permutation-Sequence)
 
+Matching
+* [777. Swap Adjacent in LR String](https://github.com/cocoder39/coco39_LC/wiki/777.-Swap-Adjacent-in-LR-String)
 
 Misc
 * [287. Find the Duplicate Number](https://github.com/cocoder39/coco39_LC/wiki/287.-Find-the-Duplicate-Number) (in-place modification, fast-slow pointers, binary search)
