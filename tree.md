@@ -12,6 +12,8 @@ tree property
 * [250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees) (dfs + bottom-up)
 * [333. Largest BST Subtree](https://github.com/PuChen0211/Leetcode-Note/wiki/333.-Largest-BST-Subtree) ([250. Count Univalue Subtrees](https://github.com/PuChen0211/leetcodeNote/wiki/250.-Count-Univalue-Subtrees))
 * [1361. Validate Binary Tree Nodes](https://github.com/cocoder39/coco39_LC/wiki/1361.-Validate-Binary-Tree-Nodes)
+* bsf
+    * [938. Range Sum of BST](https://github.com/cocoder39/coco39_LC/wiki/938.-Range-Sum-of-BST)
 
 path
 * [112. Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/112.-Path-Sum) (dfs)
