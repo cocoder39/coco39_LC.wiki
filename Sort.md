@@ -3,6 +3,7 @@
 * [75. Sort Colors](https://github.com/PuChen0211/leetcodeNote/wiki/75.-Sort-Colors) (three-way partition, repeated elements)
 * [215. Kth Largest Element in an Array](https://github.com/PuChen0211/leetcodeNote/wiki/215.-Kth-Largest-Element-in-an-Array) (two-way partition, binary search, heap) template of quick select
 * [347. Top K Frequent Elements](https://github.com/cocoder39/coco39_LC/wiki/347.-Top-K-Frequent-Elements)
+* [973. K Closest Points to Origin](https://github.com/cocoder39/coco39_LC/wiki/973.-K-Closest-Points-to-Origin)
 
 [merge sort](https://github.com/PuChen0211/leetcodeNote/wiki/merge-sort)
 * [21. Merge Two Sorted Lists](https://github.com/PuChen0211/Leetcode-Note/wiki/21.-Merge-Two-Sorted-Lists) (merge)
