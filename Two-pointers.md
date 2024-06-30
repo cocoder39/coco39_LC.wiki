@@ -1,4 +1,6 @@
 sliding window
+* left should point to first validate element in the window
+    * while loop is to find next invalid element and evict it so left should not point to an invalid element in the first place
 * [3. Longest Substring Without Repeating Characters](https://github.com/cocoder39/coco39_LC/wiki/3.-Longest-Substring-Without-Repeating-Characters)
 * [28. Implement strStr()](https://github.com/PuChen0211/Pu211_LC/wiki/28.-Implement-strStr())
 * [209. Minimum Size Subarray Sum](https://github.com/PuChen0211/Pu211_LC/wiki/209.-Minimum-Size-Subarray-Sum)
