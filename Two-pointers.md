@@ -36,3 +36,6 @@ left-right 2 points
 
 2 points to 2 arrays
 * [1868. Product of Two Run‐Length Encoded Arrays](https://github.com/cocoder39/coco39_LC/wiki/1868.-Product-of-Two-Run%E2%80%90Length-Encoded-Arrays)
+
+intersection
+* [986. Interval List Intersections](https://github.com/cocoder39/coco39_LC/wiki/986.-Interval-List-Intersections)
