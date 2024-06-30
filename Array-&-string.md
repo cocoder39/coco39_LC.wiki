@@ -32,6 +32,8 @@ matrix
     * [54. Spiral Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/54.-Spiral-Matrix)
     * [59. Spiral Matrix II](https://github.com/cocoder39/coco39_LC/wiki/59.-Spiral-Matrix-II)
     * [885. Spiral Matrix III](https://github.com/cocoder39/coco39_LC/wiki/885.-Spiral-Matrix-III)
+* diagonal
+    * [766. Toeplitz Matrix](https://github.com/cocoder39/coco39_LC/wiki/766.-Toeplitz-Matrix)
 
 read4
 * [157. Read N Characters Given Read4](https://github.com/PuChen0211/Pu211_LC/wiki/157.-Read-N-Characters-Given-Read4)
