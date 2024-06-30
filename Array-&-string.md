@@ -26,7 +26,6 @@ intersection
 matrix
 * [73. Set Matrix Zeroes](https://github.com/PuChen0211/Pu211_LC/wiki/73.-Set-Matrix-Zeroes)
 * [48. Rotate Image](https://github.com/cocoder39/coco39_LC/wiki/48.-Rotate-Image)
-* [498. Diagonal Traverse](https://github.com/cocoder39/coco39_LC/wiki/498.-Diagonal-Traverse)
 * [1428. Leftmost Column with at Least a One](https://github.com/cocoder39/coco39_LC/wiki/1428.-Leftmost-Column-with-at-Least-a-One)
 * Spiral Matrix
     * [54. Spiral Matrix](https://github.com/PuChen0211/Pu211_LC/wiki/54.-Spiral-Matrix)
@@ -34,6 +33,9 @@ matrix
     * [885. Spiral Matrix III](https://github.com/cocoder39/coco39_LC/wiki/885.-Spiral-Matrix-III)
 * diagonal
     * [766. Toeplitz Matrix](https://github.com/cocoder39/coco39_LC/wiki/766.-Toeplitz-Matrix)
+    * [498. Diagonal Traverse](https://github.com/cocoder39/coco39_LC/wiki/498.-Diagonal-Traverse)
+    * [1424. Diagonal Traverse II](https://github.com/cocoder39/coco39_LC/wiki/1424.-Diagonal-Traverse-II)
+
 
 read4
 * [157. Read N Characters Given Read4](https://github.com/PuChen0211/Pu211_LC/wiki/157.-Read-N-Characters-Given-Read4)
