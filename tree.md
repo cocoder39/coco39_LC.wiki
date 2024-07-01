@@ -24,6 +24,7 @@ path
 * [257. Binary Tree Paths](https://github.com/PuChen0211/Leetcode-Note/wiki/257.-Binary-Tree-Paths) (dfs)
 * [124. Binary Tree Maximum Path Sum](https://github.com/PuChen0211/Leetcode-Note/wiki/124.-Binary-Tree-Maximum-Path-Sum) (dfs)
 * [543. Diameter of Binary Tree](https://github.com/cocoder39/coco39_LC/wiki/543.-Diameter-of-Binary-Tree) (similar to 124)
+* [1522. Diameter of N‐Ary Tree](https://github.com/cocoder39/coco39_LC/wiki/1522.-Diameter-of-N%E2%80%90Ary-Tree)
 * [298. Binary Tree Longest Consecutive Sequence](https://github.com/PuChen0211/leetcodeNote/wiki/298.-Binary-Tree-Longest-Consecutive-Sequence) (dfs)
 
 LCA
