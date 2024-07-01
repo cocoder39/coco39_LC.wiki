@@ -69,6 +69,10 @@ Permutation
 Matching
 * [777. Swap Adjacent in LR String](https://github.com/cocoder39/coco39_LC/wiki/777.-Swap-Adjacent-in-LR-String)
 
+str to int
+* [65. Valid Number](https://github.com/cocoder39/coco39_LC/wiki/65.-Valid-Number)
+* [8. String to Integer (atoi)](https://github.com/cocoder39/coco39_LC/wiki/8.-String-to-Integer-(atoi))
+
 Misc
 * [287. Find the Duplicate Number](https://github.com/cocoder39/coco39_LC/wiki/287.-Find-the-Duplicate-Number) (in-place modification, fast-slow pointers, binary search)
 * [1146. Snapshot Array](https://github.com/cocoder39/coco39_LC/wiki/1146.-Snapshot-Array)
