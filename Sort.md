@@ -24,7 +24,7 @@ heap sort
 * [1405. Longest Happy String](https://github.com/cocoder39/coco39_LC/wiki/1405.-Longest-Happy-String)
 * [215. Kth Largest Element in an Array](https://github.com/cocoder39/coco39_LC/wiki/215.-Kth-Largest-Element-in-an-Array)
 
-bucket sort (linear time and space)
+bucket sort (bucket for int and trie for string)
 * [49. Group Anagrams](https://github.com/PuChen0211/Pu211_LC/wiki/49.-Group-Anagrams)
 * [274. H-Index](https://github.com/PuChen0211/leetcodeNote/wiki/274.-H-Index)
 * [164. Maximum Gap](https://github.com/PuChen0211/leetcodeNote/wiki/164.-Maximum-Gap)
