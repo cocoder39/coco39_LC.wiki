@@ -13,6 +13,7 @@ stack
 * [636. Exclusive Time of Functions](https://github.com/cocoder39/coco39_LC/wiki/636.-Exclusive-Time-of-Functions)
 * [1209. Remove All Adjacent Duplicates in String II](https://github.com/cocoder39/coco39_LC/wiki/1209.-Remove-All-Adjacent-Duplicates-in-String-II)
 * [921. Minimum Add to Make Parentheses Valid](https://github.com/cocoder39/coco39_LC/wiki/921.-Minimum-Add-to-Make-Parentheses-Valid)
+* [1249. Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/description/?source=submission-ac)
 * [735. Asteroid Collision](https://github.com/cocoder39/coco39_LC/wiki/735.-Asteroid-Collision)
 * [1472. Design Browser History](https://github.com/cocoder39/coco39_LC/wiki/1472.-Design-Browser-History)
 * [1047. Remove All Adjacent Duplicates In String](https://github.com/cocoder39/coco39_LC/wiki/1047.-Remove-All-Adjacent-Duplicates-In-String)
